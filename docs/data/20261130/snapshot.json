@@ -1,0 +1,587 @@
+{
+  "date": "20261130",
+  "generated_at": "2026-11-30 06:38:37",
+  "requested_timeframe": "last-3-d",
+  "resolved_timeframe": "2026-11-27 2026-11-30",
+  "region": "Global",
+  "source_directory": "data_20261130",
+  "snapshots": [
+    {
+      "keyword": "Maker",
+      "timestamp": "2026-11-30 06:17:53",
+      "filename": "related_queries_Maker_20261130_061753.json",
+      "top": [
+        {
+          "query": "coffee maker",
+          "value": 100
+        },
+        {
+          "query": "best coffee maker",
+          "value": 83
+        },
+        {
+          "query": "the maker",
+          "value": 21
+        },
+        {
+          "query": "website maker",
+          "value": 19
+        },
+        {
+          "query": "ice maker",
+          "value": 17
+        },
+        {
+          "query": "pizza maker",
+          "value": 13
+        },
+        {
+          "query": "best office chair",
+          "value": 13
+        },
+        {
+          "query": "best laptops",
+          "value": 13
+        },
+        {
+          "query": "best pizza recipe",
+          "value": 13
+        },
+        {
+          "query": "best running shoes",
+          "value": 13
+        },
+        {
+          "query": "best budget phone",
+          "value": 13
+        },
+        {
+          "query": "best travel backpack",
+          "value": 13
+        },
+        {
+          "query": "best hiking boots",
+          "value": 12
+        },
+        {
+          "query": "video maker",
+          "value": 8
+        },
+        {
+          "query": "ninja",
+          "value": 6
+        },
+        {
+          "query": "ice cream maker",
+          "value": 5
+        },
+        {
+          "query": "waffle maker",
+          "value": 4
+        },
+        {
+          "query": "game maker",
+          "value": 3
+        },
+        {
+          "query": "maker world",
+          "value": 3
+        },
+        {
+          "query": "instagram video download without water maker",
+          "value": 3
+        },
+        {
+          "query": "bread maker",
+          "value": 3
+        },
+        {
+          "query": "ninja coffee maker",
+          "value": 3
+        },
+        {
+          "query": "cricut maker",
+          "value": 3
+        },
+        {
+          "query": "cricut",
+          "value": 3
+        },
+        {
+          "query": "keurig",
+          "value": 2
+        }
+      ],
+      "rising": [
+        {
+          "query": "7ever",
+          "value": 17000
+        },
+        {
+          "query": "maker 7ever",
+          "value": 16950
+        },
+        {
+          "query": "maker van 7ever",
+          "value": 5050
+        },
+        {
+          "query": "7ever serie maker",
+          "value": 3900
+        },
+        {
+          "query": "wie is de maker van 7ever",
+          "value": 2400
+        },
+        {
+          "query": "7ever cast",
+          "value": 2150
+        },
+        {
+          "query": "naim mans",
+          "value": 1850
+        },
+        {
+          "query": "best laptops",
+          "value": 120
+        },
+        {
+          "query": "best running shoes",
+          "value": 120
+        },
+        {
+          "query": "best office chair",
+          "value": 110
+        },
+        {
+          "query": "best travel backpack",
+          "value": 100
+        },
+        {
+          "query": "best pizza recipe",
+          "value": 100
+        },
+        {
+          "query": "best hiking boots",
+          "value": 100
+        },
+        {
+          "query": "best budget phone",
+          "value": 100
+        },
+        {
+          "query": "sims 4 free maker drops",
+          "value": 100
+        },
+        {
+          "query": "best coffee maker",
+          "value": 90
+        },
+        {
+          "query": "pizza maker",
+          "value": 90
+        },
+        {
+          "query": "moist maker sandwich",
+          "value": 70
+        },
+        {
+          "query": "nugget ice maker black friday",
+          "value": 60
+        },
+        {
+          "query": "opal mini nugget ice maker",
+          "value": 60
+        },
+        {
+          "query": "coffee maker",
+          "value": 60
+        },
+        {
+          "query": "moist maker",
+          "value": 50
+        },
+        {
+          "query": "ge opal mini ice maker",
+          "value": 50
+        },
+        {
+          "query": "website maker",
+          "value": 50
+        },
+        {
+          "query": "ice maker black friday",
+          "value": 50
+        }
+      ]
+    }
+  ],
+  "grouped_snapshots": [
+    {
+      "name": "Translation And Creation",
+      "slug": "translation-and-creation",
+      "snapshots": [
+        {
+          "keyword": "Maker",
+          "timestamp": "2026-11-30 06:17:53",
+          "filename": "related_queries_Maker_20261130_061753.json",
+          "top": [
+            {
+              "query": "coffee maker",
+              "value": 100
+            },
+            {
+              "query": "best coffee maker",
+              "value": 83
+            },
+            {
+              "query": "the maker",
+              "value": 21
+            },
+            {
+              "query": "website maker",
+              "value": 19
+            },
+            {
+              "query": "ice maker",
+              "value": 17
+            },
+            {
+              "query": "pizza maker",
+              "value": 13
+            },
+            {
+              "query": "best office chair",
+              "value": 13
+            },
+            {
+              "query": "best laptops",
+              "value": 13
+            },
+            {
+              "query": "best pizza recipe",
+              "value": 13
+            },
+            {
+              "query": "best running shoes",
+              "value": 13
+            },
+            {
+              "query": "best budget phone",
+              "value": 13
+            },
+            {
+              "query": "best travel backpack",
+              "value": 13
+            },
+            {
+              "query": "best hiking boots",
+              "value": 12
+            },
+            {
+              "query": "video maker",
+              "value": 8
+            },
+            {
+              "query": "ninja",
+              "value": 6
+            },
+            {
+              "query": "ice cream maker",
+              "value": 5
+            },
+            {
+              "query": "waffle maker",
+              "value": 4
+            },
+            {
+              "query": "game maker",
+              "value": 3
+            },
+            {
+              "query": "maker world",
+              "value": 3
+            },
+            {
+              "query": "instagram video download without water maker",
+              "value": 3
+            },
+            {
+              "query": "bread maker",
+              "value": 3
+            },
+            {
+              "query": "ninja coffee maker",
+              "value": 3
+            },
+            {
+              "query": "cricut maker",
+              "value": 3
+            },
+            {
+              "query": "cricut",
+              "value": 3
+            },
+            {
+              "query": "keurig",
+              "value": 2
+            }
+          ],
+          "rising": [
+            {
+              "query": "7ever",
+              "value": 17000
+            },
+            {
+              "query": "maker 7ever",
+              "value": 16950
+            },
+            {
+              "query": "maker van 7ever",
+              "value": 5050
+            },
+            {
+              "query": "7ever serie maker",
+              "value": 3900
+            },
+            {
+              "query": "wie is de maker van 7ever",
+              "value": 2400
+            },
+            {
+              "query": "7ever cast",
+              "value": 2150
+            },
+            {
+              "query": "naim mans",
+              "value": 1850
+            },
+            {
+              "query": "best laptops",
+              "value": 120
+            },
+            {
+              "query": "best running shoes",
+              "value": 120
+            },
+            {
+              "query": "best office chair",
+              "value": 110
+            },
+            {
+              "query": "best travel backpack",
+              "value": 100
+            },
+            {
+              "query": "best pizza recipe",
+              "value": 100
+            },
+            {
+              "query": "best hiking boots",
+              "value": 100
+            },
+            {
+              "query": "best budget phone",
+              "value": 100
+            },
+            {
+              "query": "sims 4 free maker drops",
+              "value": 100
+            },
+            {
+              "query": "best coffee maker",
+              "value": 90
+            },
+            {
+              "query": "pizza maker",
+              "value": 90
+            },
+            {
+              "query": "moist maker sandwich",
+              "value": 70
+            },
+            {
+              "query": "nugget ice maker black friday",
+              "value": 60
+            },
+            {
+              "query": "opal mini nugget ice maker",
+              "value": 60
+            },
+            {
+              "query": "coffee maker",
+              "value": 60
+            },
+            {
+              "query": "moist maker",
+              "value": 50
+            },
+            {
+              "query": "ge opal mini ice maker",
+              "value": 50
+            },
+            {
+              "query": "website maker",
+              "value": 50
+            },
+            {
+              "query": "ice maker black friday",
+              "value": 50
+            }
+          ]
+        }
+      ],
+      "missing_keywords": [
+        "Translator",
+        "Generator",
+        "Example",
+        "Convert",
+        "Online",
+        "Downloader",
+        "Creator",
+        "Editor",
+        "Processor"
+      ],
+      "configured_keywords": 10,
+      "successful_keywords": 1
+    },
+    {
+      "name": "Design And Delivery",
+      "slug": "design-and-delivery",
+      "snapshots": [],
+      "missing_keywords": [
+        "Designer",
+        "Compiler",
+        "Analyzer",
+        "Evaluator",
+        "Sender",
+        "Receiver",
+        "Interpreter",
+        "Uploader",
+        "Calculator",
+        "Sample"
+      ],
+      "configured_keywords": 10,
+      "successful_keywords": 0
+    },
+    {
+      "name": "Templates And Discovery",
+      "slug": "templates-and-discovery",
+      "snapshots": [],
+      "missing_keywords": [
+        "Template",
+        "Format",
+        "Builder",
+        "Scheme",
+        "Pattern",
+        "Checker",
+        "Detector",
+        "Scraper",
+        "Manager",
+        "Explorer"
+      ],
+      "configured_keywords": 10,
+      "successful_keywords": 0
+    },
+    {
+      "name": "Planning And Tracking",
+      "slug": "planning-and-tracking",
+      "snapshots": [],
+      "missing_keywords": [
+        "Dashboard",
+        "Planner",
+        "Tracker",
+        "Recorder",
+        "Optimizer"
+      ],
+      "configured_keywords": 5,
+      "successful_keywords": 0
+    },
+    {
+      "name": "Automation And Monitoring",
+      "slug": "automation-and-monitoring",
+      "snapshots": [],
+      "missing_keywords": [
+        "Scheduler",
+        "Converter",
+        "Viewer",
+        "Extractor",
+        "Monitor",
+        "Notifier",
+        "Verifier",
+        "Simulator",
+        "Assistant",
+        "Constructor"
+      ],
+      "configured_keywords": 10,
+      "successful_keywords": 0
+    },
+    {
+      "name": "Navigation And Response",
+      "slug": "navigation-and-response",
+      "snapshots": [],
+      "missing_keywords": [
+        "Comparator",
+        "Navigator",
+        "Syncer",
+        "Connector",
+        "Cataloger",
+        "Responder"
+      ],
+      "configured_keywords": 6,
+      "successful_keywords": 0
+    }
+  ],
+  "high_rising_trends": [
+    {
+      "keyword": "Maker",
+      "query": "7ever",
+      "value": 17000
+    },
+    {
+      "keyword": "Maker",
+      "query": "maker 7ever",
+      "value": 16950
+    },
+    {
+      "keyword": "Maker",
+      "query": "maker van 7ever",
+      "value": 5050
+    },
+    {
+      "keyword": "Maker",
+      "query": "7ever serie maker",
+      "value": 3900
+    },
+    {
+      "keyword": "Maker",
+      "query": "wie is de maker van 7ever",
+      "value": 2400
+    },
+    {
+      "keyword": "Maker",
+      "query": "7ever cast",
+      "value": 2150
+    },
+    {
+      "keyword": "Maker",
+      "query": "naim mans",
+      "value": 1850
+    }
+  ],
+  "summary": {
+    "configured_keywords": 51,
+    "successful_keywords": 1,
+    "failed_keywords": 50,
+    "high_rising_count": 7
+  },
+  "files": {
+    "csv": "data/20261130/daily_report_20261130.csv",
+    "json": "data/20261130/snapshot.json",
+    "history": "data/history.json",
+    "assets": [
+      "data/20261130/daily_report_20261130.csv",
+      "data/20261130/related_queries_Maker_20261130_061753.json"
+    ]
+  }
+}
