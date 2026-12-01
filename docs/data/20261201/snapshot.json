@@ -1,0 +1,4562 @@
+{
+  "date": "20261201",
+  "generated_at": "2026-12-01 14:14:22",
+  "requested_timeframe": "last-3-d",
+  "resolved_timeframe": "2026-11-28 2026-12-01",
+  "region": "Global",
+  "source_directory": "data_20261201",
+  "snapshots": [
+    {
+      "keyword": "Generator",
+      "timestamp": "2026-12-01 13:55:00",
+      "filename": "related_queries_Generator_20261201_135500.json",
+      "top": [
+        {
+          "query": "ai generator",
+          "value": 100
+        },
+        {
+          "query": "video generator",
+          "value": 45
+        },
+        {
+          "query": "random generator",
+          "value": 36
+        },
+        {
+          "query": "video generator ai",
+          "value": 35
+        },
+        {
+          "query": "image generator",
+          "value": 30
+        },
+        {
+          "query": "font",
+          "value": 28
+        },
+        {
+          "query": "number generator",
+          "value": 28
+        },
+        {
+          "query": "name generator",
+          "value": 28
+        },
+        {
+          "query": "font generator",
+          "value": 28
+        },
+        {
+          "query": "qr generator",
+          "value": 26
+        },
+        {
+          "query": "qr code generator",
+          "value": 24
+        },
+        {
+          "query": "qr code",
+          "value": 23
+        },
+        {
+          "query": "ai image generator",
+          "value": 22
+        },
+        {
+          "query": "random number generator",
+          "value": 19
+        },
+        {
+          "query": "free video generator",
+          "value": 19
+        },
+        {
+          "query": "text generator",
+          "value": 18
+        },
+        {
+          "query": "ai video generator free",
+          "value": 18
+        },
+        {
+          "query": "citation generator",
+          "value": 16
+        },
+        {
+          "query": "barcode generator",
+          "value": 14
+        },
+        {
+          "query": "password generator",
+          "value": 12
+        },
+        {
+          "query": "apa generator",
+          "value": 10
+        },
+        {
+          "query": "solar generator",
+          "value": 9
+        },
+        {
+          "query": "inverter generator",
+          "value": 8
+        },
+        {
+          "query": "secret santa",
+          "value": 8
+        },
+        {
+          "query": "secret santa generator",
+          "value": 8
+        }
+      ],
+      "rising": [
+        {
+          "query": "sensitivity generator",
+          "value": 160
+        },
+        {
+          "query": "mla format",
+          "value": 100
+        },
+        {
+          "query": "mla format generator",
+          "value": 100
+        },
+        {
+          "query": "mla format citation generator",
+          "value": 90
+        },
+        {
+          "query": "works cited generator",
+          "value": 90
+        },
+        {
+          "query": "work cited generator",
+          "value": 80
+        },
+        {
+          "query": "mla citation generator",
+          "value": 70
+        },
+        {
+          "query": "apa format",
+          "value": 60
+        },
+        {
+          "query": "apa format generator",
+          "value": 60
+        },
+        {
+          "query": "citation generator",
+          "value": 50
+        },
+        {
+          "query": "cite generator",
+          "value": 50
+        },
+        {
+          "query": "apa citation generator",
+          "value": 50
+        },
+        {
+          "query": "apa citation",
+          "value": 50
+        },
+        {
+          "query": "citation machine",
+          "value": 50
+        }
+      ]
+    },
+    {
+      "keyword": "Convert",
+      "timestamp": "2026-12-01 13:55:00",
+      "filename": "related_queries_Convert_20261201_135500.json",
+      "top": [
+        {
+          "query": "pdf convert",
+          "value": 100
+        },
+        {
+          "query": "convert to pdf",
+          "value": 89
+        },
+        {
+          "query": "convert to word",
+          "value": 48
+        },
+        {
+          "query": "word to pdf",
+          "value": 43
+        },
+        {
+          "query": "pdf to word convert",
+          "value": 43
+        },
+        {
+          "query": "word convert to pdf",
+          "value": 43
+        },
+        {
+          "query": "convert to pdf to word",
+          "value": 42
+        },
+        {
+          "query": "free convert",
+          "value": 31
+        },
+        {
+          "query": "convert jpg",
+          "value": 31
+        },
+        {
+          "query": "convert mp3",
+          "value": 29
+        },
+        {
+          "query": "convert to jpg",
+          "value": 28
+        },
+        {
+          "query": "online convert",
+          "value": 27
+        },
+        {
+          "query": "convert to mp3",
+          "value": 21
+        },
+        {
+          "query": "convert youtube",
+          "value": 21
+        },
+        {
+          "query": "jpg to pdf convert",
+          "value": 19
+        },
+        {
+          "query": "convert to pdf free",
+          "value": 16
+        },
+        {
+          "query": "convert video",
+          "value": 16
+        },
+        {
+          "query": "youtube convert mp3",
+          "value": 14
+        },
+        {
+          "query": "convert mp4",
+          "value": 13
+        },
+        {
+          "query": "convert pdf to word free",
+          "value": 11
+        },
+        {
+          "query": "convert to mp4",
+          "value": 11
+        },
+        {
+          "query": "convert youtube to mp3",
+          "value": 11
+        },
+        {
+          "query": "youtube convert to mp3",
+          "value": 11
+        },
+        {
+          "query": "youtube to mp3",
+          "value": 11
+        },
+        {
+          "query": "convert word to pdf online",
+          "value": 10
+        }
+      ],
+      "rising": [
+        {
+          "query": "siaga pendis",
+          "value": 600
+        },
+        {
+          "query": "how to convert ggives to cash",
+          "value": 300
+        },
+        {
+          "query": "youtube mp3 song convert to audio",
+          "value": 150
+        },
+        {
+          "query": "youtube convert to mp3 player online free",
+          "value": 80
+        },
+        {
+          "query": "convert youtube to mp3 player",
+          "value": 60
+        },
+        {
+          "query": "youtube convert mp3 player",
+          "value": 50
+        }
+      ]
+    },
+    {
+      "keyword": "Online",
+      "timestamp": "2026-12-01 13:55:00",
+      "filename": "related_queries_Online_20261201_135500.json",
+      "top": [
+        {
+          "query": "casino online",
+          "value": 100
+        },
+        {
+          "query": "online games",
+          "value": 9
+        },
+        {
+          "query": "game online",
+          "value": 8
+        },
+        {
+          "query": "gta 6 online",
+          "value": 5
+        },
+        {
+          "query": "casino online 🇩🇪 bernardscasinos.com",
+          "value": 5
+        },
+        {
+          "query": "online casino 🇩🇪 spieltresor.one",
+          "value": 4
+        },
+        {
+          "query": "online casino 🇩🇪 uncaged.best",
+          "value": 4
+        },
+        {
+          "query": "word online",
+          "value": 3
+        },
+        {
+          "query": "online casinos 🇩🇪 bernardscasinos.com",
+          "value": 3
+        },
+        {
+          "query": "online casino ohne oasis 🇩🇪 www.orcalerocasino.blog",
+          "value": 3
+        },
+        {
+          "query": "whatsapp online",
+          "value": 3
+        },
+        {
+          "query": "online casinos 🇪🇸 www.orcalerocasino.blog",
+          "value": 3
+        },
+        {
+          "query": "online casino 🇩🇪 stefancasino.cfd",
+          "value": 3
+        },
+        {
+          "query": "sbi online",
+          "value": 2
+        },
+        {
+          "query": "radio online",
+          "value": 2
+        },
+        {
+          "query": "online casinos 🇬🇧 www.orcalerocasino.blog",
+          "value": 2
+        },
+        {
+          "query": "online casino echtgeld 🇩🇪 casikrone.top",
+          "value": 2
+        },
+        {
+          "query": "casino online 🇳🇿 uncaged.best",
+          "value": 2
+        },
+        {
+          "query": "online casino ohne oasis 🇩🇪 bernardscasinos.com",
+          "value": 2
+        },
+        {
+          "query": "slotuin.trade",
+          "value": 2
+        },
+        {
+          "query": "casino online non aams 🇮🇹 www.orcalerocasino.blog",
+          "value": 2
+        },
+        {
+          "query": "nv casino",
+          "value": 2
+        },
+        {
+          "query": "online casino 🇦🇺 casinoreceptor.sbs",
+          "value": 2
+        },
+        {
+          "query": "online casino 🇳🇱 jeroencasino.cfd",
+          "value": 2
+        },
+        {
+          "query": "online casino boni casinod.icu 🇩🇪",
+          "value": 2
+        }
+      ],
+      "rising": [
+        {
+          "query": "online casino 🇩🇪 spieltresor.one",
+          "value": 86500
+        },
+        {
+          "query": "online casino 🇩🇪 uncaged.best",
+          "value": 82700
+        },
+        {
+          "query": "online casinos 🇪🇸 www.orcalerocasino.blog",
+          "value": 51700
+        },
+        {
+          "query": "online casino 🇩🇪 stefancasino.cfd",
+          "value": 50450
+        },
+        {
+          "query": "casino online 🇳🇿 uncaged.best",
+          "value": 49350
+        },
+        {
+          "query": "slotuin.trade",
+          "value": 49200
+        },
+        {
+          "query": "casino online non aams 🇮🇹 www.orcalerocasino.blog",
+          "value": 46750
+        },
+        {
+          "query": "online casino 🇦🇺 casinoreceptor.sbs",
+          "value": 39250
+        },
+        {
+          "query": "online casino 🇳🇱 jeroencasino.cfd",
+          "value": 38350
+        },
+        {
+          "query": "online casino boni casinod.icu 🇩🇪",
+          "value": 37100
+        },
+        {
+          "query": "online casinos 🇦🇺 www.orcalerocasino.blog",
+          "value": 31500
+        },
+        {
+          "query": "online casino ohne oasis 🇩🇪 spieltresor.one",
+          "value": 31450
+        },
+        {
+          "query": "online casino ohne oasis 🇩🇪 www.spieltresor.one",
+          "value": 31100
+        },
+        {
+          "query": "casino ohne oasis 🇩🇪 spieltresor.one",
+          "value": 30350
+        },
+        {
+          "query": "casino utan svensk licens 🇸🇪 casinomarre.sbs",
+          "value": 29550
+        },
+        {
+          "query": "online casinos 🇩🇪 www.casinobernard.com",
+          "value": 28000
+        },
+        {
+          "query": "online casino boni 🇩🇪 uncaged.best",
+          "value": 27700
+        },
+        {
+          "query": "online casino ohne oasis 🇩🇪 www.orcalerocasino.blog",
+          "value": 3100
+        },
+        {
+          "query": "online casinos 🇬🇧 www.orcalerocasino.blog",
+          "value": 1800
+        },
+        {
+          "query": "online casino echtgeld 🇩🇪 casikrone.top",
+          "value": 250
+        },
+        {
+          "query": "online casino ohne oasis 🇩🇪 bernardscasinos.com",
+          "value": 70
+        },
+        {
+          "query": "casino online 🇩🇪 bernardscasinos.com",
+          "value": 50
+        }
+      ]
+    },
+    {
+      "keyword": "Downloader",
+      "timestamp": "2026-12-01 13:55:00",
+      "filename": "related_queries_Downloader_20261201_135500.json",
+      "top": [
+        {
+          "query": "downloader video",
+          "value": 100
+        },
+        {
+          "query": "video",
+          "value": 98
+        },
+        {
+          "query": "downloader youtube",
+          "value": 42
+        },
+        {
+          "query": "downloader instagram",
+          "value": 30
+        },
+        {
+          "query": "downloader tiktok",
+          "value": 30
+        },
+        {
+          "query": "downloader facebook",
+          "value": 21
+        },
+        {
+          "query": "download",
+          "value": 21
+        },
+        {
+          "query": "video downloader youtube",
+          "value": 18
+        },
+        {
+          "query": "mp3",
+          "value": 17
+        },
+        {
+          "query": "mp3 downloader",
+          "value": 15
+        },
+        {
+          "query": "facebook downloader video",
+          "value": 13
+        },
+        {
+          "query": "video downloader tiktok",
+          "value": 13
+        },
+        {
+          "query": "pinterest downloader",
+          "value": 13
+        },
+        {
+          "query": "instagram video downloader",
+          "value": 12
+        },
+        {
+          "query": "pinterest video downloader",
+          "value": 10
+        },
+        {
+          "query": "music downloader",
+          "value": 10
+        },
+        {
+          "query": "download video",
+          "value": 9
+        },
+        {
+          "query": "twitter downloader",
+          "value": 9
+        },
+        {
+          "query": "yt downloader",
+          "value": 8
+        },
+        {
+          "query": "downloader app",
+          "value": 8
+        },
+        {
+          "query": "mp4 downloader",
+          "value": 6
+        },
+        {
+          "query": "online video downloader",
+          "value": 6
+        },
+        {
+          "query": "downloader fb",
+          "value": 6
+        },
+        {
+          "query": "video downloader free",
+          "value": 6
+        },
+        {
+          "query": "video downloader without watermark",
+          "value": 6
+        }
+      ],
+      "rising": [
+        {
+          "query": "youtube downloader & mp3 android app",
+          "value": 50
+        },
+        {
+          "query": "twitter gif downloader hd",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "keyword": "Maker",
+      "timestamp": "2026-12-01 13:55:00",
+      "filename": "related_queries_Maker_20261201_135500.json",
+      "top": [
+        {
+          "query": "coffee maker",
+          "value": 100
+        },
+        {
+          "query": "best coffee maker",
+          "value": 90
+        },
+        {
+          "query": "ice maker",
+          "value": 18
+        },
+        {
+          "query": "website maker",
+          "value": 17
+        },
+        {
+          "query": "pizza maker",
+          "value": 16
+        },
+        {
+          "query": "best hiking boots",
+          "value": 15
+        },
+        {
+          "query": "best pizza recipe",
+          "value": 15
+        },
+        {
+          "query": "best budget phone",
+          "value": 15
+        },
+        {
+          "query": "best office chair",
+          "value": 15
+        },
+        {
+          "query": "best laptops",
+          "value": 15
+        },
+        {
+          "query": "best running shoes",
+          "value": 15
+        },
+        {
+          "query": "best travel backpack",
+          "value": 15
+        },
+        {
+          "query": "video maker",
+          "value": 9
+        },
+        {
+          "query": "ninja",
+          "value": 6
+        },
+        {
+          "query": "ice cream maker",
+          "value": 5
+        },
+        {
+          "query": "game maker",
+          "value": 4
+        },
+        {
+          "query": "waffle maker",
+          "value": 4
+        },
+        {
+          "query": "maker world",
+          "value": 4
+        },
+        {
+          "query": "instagram video download without water maker",
+          "value": 4
+        },
+        {
+          "query": "bread maker",
+          "value": 3
+        },
+        {
+          "query": "espresso maker",
+          "value": 3
+        },
+        {
+          "query": "cricut",
+          "value": 3
+        },
+        {
+          "query": "keurig",
+          "value": 3
+        },
+        {
+          "query": "ninja coffee maker",
+          "value": 3
+        },
+        {
+          "query": "music maker",
+          "value": 3
+        }
+      ],
+      "rising": [
+        {
+          "query": "7ever maker",
+          "value": 17650
+        },
+        {
+          "query": "7ever",
+          "value": 12800
+        },
+        {
+          "query": "7ever serie maker",
+          "value": 4200
+        },
+        {
+          "query": "taiwanese laptop maker",
+          "value": 1400
+        },
+        {
+          "query": "pancake maker machine",
+          "value": 60
+        },
+        {
+          "query": "best laptops",
+          "value": 60
+        },
+        {
+          "query": "best hiking boots",
+          "value": 60
+        },
+        {
+          "query": "best office chair",
+          "value": 60
+        },
+        {
+          "query": "best budget phone",
+          "value": 60
+        },
+        {
+          "query": "best pizza recipe",
+          "value": 50
+        },
+        {
+          "query": "best running shoes",
+          "value": 50
+        },
+        {
+          "query": "best travel backpack",
+          "value": 50
+        },
+        {
+          "query": "pizza maker",
+          "value": 40
+        },
+        {
+          "query": "best coffee maker",
+          "value": 40
+        },
+        {
+          "query": "pancake maker",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "keyword": "Creator",
+      "timestamp": "2026-12-01 13:55:00",
+      "filename": "related_queries_Creator_20261201_135500.json",
+      "top": [
+        {
+          "query": "the creator",
+          "value": 100
+        },
+        {
+          "query": "content creator",
+          "value": 40
+        },
+        {
+          "query": "creator lego",
+          "value": 26
+        },
+        {
+          "query": "tyler the creator",
+          "value": 24
+        },
+        {
+          "query": "ai creator",
+          "value": 23
+        },
+        {
+          "query": "creator roblox",
+          "value": 16
+        },
+        {
+          "query": "video creator",
+          "value": 16
+        },
+        {
+          "query": "youtube creator",
+          "value": 12
+        },
+        {
+          "query": "tiktok creator",
+          "value": 11
+        },
+        {
+          "query": "creator studio",
+          "value": 11
+        },
+        {
+          "query": "image creator",
+          "value": 10
+        },
+        {
+          "query": "creator hub",
+          "value": 8
+        },
+        {
+          "query": "dji",
+          "value": 8
+        },
+        {
+          "query": "ugc creator",
+          "value": 8
+        },
+        {
+          "query": "character creator",
+          "value": 7
+        },
+        {
+          "query": "ugc",
+          "value": 7
+        },
+        {
+          "query": "flashforge",
+          "value": 7
+        },
+        {
+          "query": "flashforge creator 5",
+          "value": 7
+        },
+        {
+          "query": "book creator",
+          "value": 7
+        },
+        {
+          "query": "walmart creator",
+          "value": 7
+        },
+        {
+          "query": "creator 5 pro",
+          "value": 7
+        },
+        {
+          "query": "google creator",
+          "value": 6
+        },
+        {
+          "query": "digital creator",
+          "value": 6
+        },
+        {
+          "query": "photo creator",
+          "value": 5
+        },
+        {
+          "query": "pdf creator",
+          "value": 5
+        }
+      ],
+      "rising": [
+        {
+          "query": "content creator with dramatic makeup",
+          "value": 9600
+        },
+        {
+          "query": "iit patna creator vs corporate salary",
+          "value": 4900
+        },
+        {
+          "query": "ロジクール マウス mx master 4 high performance wireless mouse special creator edition mx2400ser",
+          "value": 2150
+        },
+        {
+          "query": "content creator with dramatic makeup, perhaps",
+          "value": 2100
+        },
+        {
+          "query": "that really stinks nyt",
+          "value": 1200
+        },
+        {
+          "query": "creator of middle earth",
+          "value": 550
+        },
+        {
+          "query": "pie creator club",
+          "value": 300
+        },
+        {
+          "query": "creator of the stars of night",
+          "value": 140
+        },
+        {
+          "query": "mlbb creator camp",
+          "value": 110
+        },
+        {
+          "query": "stardew valley creator",
+          "value": 100
+        },
+        {
+          "query": "google creator page",
+          "value": 100
+        },
+        {
+          "query": "vtech kidizoom creator cam ultra",
+          "value": 90
+        },
+        {
+          "query": "marvel rivals creator awards",
+          "value": 60
+        },
+        {
+          "query": "walmart creator program",
+          "value": 60
+        },
+        {
+          "query": "creator supercell",
+          "value": 50
+        },
+        {
+          "query": "mlbb creator base",
+          "value": 50
+        },
+        {
+          "query": "vtech kidizoom creator cam",
+          "value": 50
+        },
+        {
+          "query": "pubg creator hub",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "keyword": "Processor",
+      "timestamp": "2026-12-01 13:55:00",
+      "filename": "related_queries_Processor_20261201_135500.json",
+      "top": [
+        {
+          "query": "food processor",
+          "value": 100
+        },
+        {
+          "query": "intel",
+          "value": 48
+        },
+        {
+          "query": "intel processor",
+          "value": 46
+        },
+        {
+          "query": "best processor",
+          "value": 38
+        },
+        {
+          "query": "amd processor",
+          "value": 33
+        },
+        {
+          "query": "laptop",
+          "value": 33
+        },
+        {
+          "query": "amd",
+          "value": 33
+        },
+        {
+          "query": "ryzen processor",
+          "value": 31
+        },
+        {
+          "query": "amd ryzen processor",
+          "value": 23
+        },
+        {
+          "query": "amd ryzen",
+          "value": 23
+        },
+        {
+          "query": "ram",
+          "value": 20
+        },
+        {
+          "query": "ninja",
+          "value": 17
+        },
+        {
+          "query": "ninja processor",
+          "value": 17
+        },
+        {
+          "query": "food processor ninja",
+          "value": 15
+        },
+        {
+          "query": "blender",
+          "value": 14
+        },
+        {
+          "query": "pc processor",
+          "value": 13
+        },
+        {
+          "query": "snapdragon",
+          "value": 13
+        },
+        {
+          "query": "snapdragon processor",
+          "value": 13
+        },
+        {
+          "query": "i7 processor",
+          "value": 13
+        },
+        {
+          "query": "blender food processor",
+          "value": 13
+        },
+        {
+          "query": "hp",
+          "value": 12
+        },
+        {
+          "query": "cuisinart food processor",
+          "value": 10
+        },
+        {
+          "query": "cuisinart",
+          "value": 10
+        },
+        {
+          "query": "amd ryzen 5",
+          "value": 10
+        },
+        {
+          "query": "ssd",
+          "value": 10
+        }
+      ],
+      "rising": [
+        {
+          "query": "food processor cyber monday",
+          "value": 900
+        },
+        {
+          "query": "bl770 mega kitchen system blender & food processor",
+          "value": 500
+        },
+        {
+          "query": "hp chromebook plus 14 2k touchscreen laptop intel core processor n series",
+          "value": 400
+        },
+        {
+          "query": "ninja bl770 mega kitchen system blender & food processor",
+          "value": 400
+        },
+        {
+          "query": "amd ryzen 9 9950x3d2 16-core processor",
+          "value": 300
+        },
+        {
+          "query": "lenovo ideapad slim 3i 15.3 2k touchscreen laptop intel core 5 processor 320",
+          "value": 100
+        },
+        {
+          "query": "ago film processor",
+          "value": 80
+        },
+        {
+          "query": "meat processor near me",
+          "value": 70
+        },
+        {
+          "query": "dell 15.6 touchscreen laptop intel core i5 processor",
+          "value": 60
+        },
+        {
+          "query": "akai professional mpc sample sequencer/sampler/effects processor",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "keyword": "Designer",
+      "timestamp": "2026-12-01 14:00:25",
+      "filename": "related_queries_Designer_20261201_140025.json",
+      "top": [
+        {
+          "query": "designer bag",
+          "value": 100
+        },
+        {
+          "query": "designer outlet",
+          "value": 89
+        },
+        {
+          "query": "mens designer",
+          "value": 82
+        },
+        {
+          "query": "designer sale",
+          "value": 76
+        },
+        {
+          "query": "designer bags",
+          "value": 70
+        },
+        {
+          "query": "graphic designer",
+          "value": 65
+        },
+        {
+          "query": "design",
+          "value": 64
+        },
+        {
+          "query": "fashion designer",
+          "value": 60
+        },
+        {
+          "query": "interior designer",
+          "value": 59
+        },
+        {
+          "query": "designer shoes",
+          "value": 55
+        },
+        {
+          "query": "shoes",
+          "value": 54
+        },
+        {
+          "query": "designer brands",
+          "value": 34
+        },
+        {
+          "query": "designer dress",
+          "value": 32
+        },
+        {
+          "query": "website designer",
+          "value": 32
+        },
+        {
+          "query": "designer clothes",
+          "value": 32
+        },
+        {
+          "query": "designer shirt",
+          "value": 29
+        },
+        {
+          "query": "designer jacket",
+          "value": 28
+        },
+        {
+          "query": "designer boots",
+          "value": 28
+        },
+        {
+          "query": "gucci",
+          "value": 25
+        },
+        {
+          "query": "home designer",
+          "value": 25
+        },
+        {
+          "query": "coach",
+          "value": 25
+        },
+        {
+          "query": "designer clothing",
+          "value": 25
+        },
+        {
+          "query": "web designer",
+          "value": 23
+        },
+        {
+          "query": "designer jeans",
+          "value": 21
+        },
+        {
+          "query": "designer purse",
+          "value": 20
+        }
+      ],
+      "rising": [
+        {
+          "query": "memorial designer maya",
+          "value": 10400
+        },
+        {
+          "query": "venus of urbino",
+          "value": 2300
+        },
+        {
+          "query": "venus of urbino painter",
+          "value": 2050
+        },
+        {
+          "query": "designer cyber monday deals",
+          "value": 1250
+        },
+        {
+          "query": "barbie sew chic designer sewing machine",
+          "value": 250
+        },
+        {
+          "query": "designer rain boots",
+          "value": 50
+        },
+        {
+          "query": "designer backpack",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "keyword": "Compiler",
+      "timestamp": "2026-12-01 14:00:25",
+      "filename": "related_queries_Compiler_20261201_140025.json",
+      "top": [
+        {
+          "query": "online compiler",
+          "value": 100
+        },
+        {
+          "query": "online",
+          "value": 97
+        },
+        {
+          "query": "python compiler",
+          "value": 38
+        },
+        {
+          "query": "python",
+          "value": 37
+        },
+        {
+          "query": "online python",
+          "value": 25
+        },
+        {
+          "query": "python online compiler",
+          "value": 25
+        },
+        {
+          "query": "online compiler c",
+          "value": 21
+        },
+        {
+          "query": "c++",
+          "value": 21
+        },
+        {
+          "query": "c++ compiler",
+          "value": 20
+        },
+        {
+          "query": "compiler java",
+          "value": 17
+        },
+        {
+          "query": "java",
+          "value": 17
+        },
+        {
+          "query": "online compiler java",
+          "value": 12
+        },
+        {
+          "query": "compiler c++ online",
+          "value": 12
+        },
+        {
+          "query": "compiler online c++",
+          "value": 12
+        },
+        {
+          "query": "c++ online",
+          "value": 12
+        },
+        {
+          "query": "one compiler",
+          "value": 7
+        },
+        {
+          "query": "html",
+          "value": 6
+        },
+        {
+          "query": "chatgpt online",
+          "value": 5
+        },
+        {
+          "query": "html compiler",
+          "value": 5
+        },
+        {
+          "query": "code compiler",
+          "value": 5
+        },
+        {
+          "query": "gdb compiler",
+          "value": 5
+        },
+        {
+          "query": "gdb",
+          "value": 5
+        },
+        {
+          "query": "programiz",
+          "value": 4
+        },
+        {
+          "query": "sql compiler",
+          "value": 4
+        },
+        {
+          "query": "sql",
+          "value": 4
+        }
+      ],
+      "rising": [
+        {
+          "query": "まんが 匠 三代 深川 大 家族 が 連載 され てい た の は",
+          "value": 800
+        },
+        {
+          "query": "programiz html online compiler",
+          "value": 70
+        },
+        {
+          "query": "abhyas ai",
+          "value": 60
+        },
+        {
+          "query": "leetcode login",
+          "value": 50
+        }
+      ]
+    },
+    {
+      "keyword": "Analyzer",
+      "timestamp": "2026-12-01 14:00:25",
+      "filename": "related_queries_Analyzer_20261201_140025.json",
+      "top": [
+        {
+          "query": "trade analyzer",
+          "value": 100
+        },
+        {
+          "query": "fantasy analyzer",
+          "value": 57
+        },
+        {
+          "query": "fantasy trade analyzer",
+          "value": 56
+        },
+        {
+          "query": "fantasy football analyzer",
+          "value": 25
+        },
+        {
+          "query": "fantasy football",
+          "value": 25
+        },
+        {
+          "query": "football fantasy trade analyzer",
+          "value": 23
+        },
+        {
+          "query": "ai analyzer",
+          "value": 20
+        },
+        {
+          "query": "spectrum analyzer",
+          "value": 20
+        },
+        {
+          "query": "wifi analyzer",
+          "value": 14
+        },
+        {
+          "query": "chess analyzer",
+          "value": 14
+        },
+        {
+          "query": "gas analyzer",
+          "value": 13
+        },
+        {
+          "query": "website analyzer",
+          "value": 12
+        },
+        {
+          "query": "network analyzer",
+          "value": 9
+        },
+        {
+          "query": "trade analyzer nba",
+          "value": 9
+        },
+        {
+          "query": "power analyzer",
+          "value": 9
+        },
+        {
+          "query": "seo analyzer",
+          "value": 9
+        },
+        {
+          "query": "logic analyzer",
+          "value": 9
+        },
+        {
+          "query": "faceit analyzer",
+          "value": 8
+        },
+        {
+          "query": "trade analyzer basketball",
+          "value": 7
+        },
+        {
+          "query": "hematology analyzer",
+          "value": 7
+        },
+        {
+          "query": "audio analyzer",
+          "value": 7
+        },
+        {
+          "query": "nfl trade analyzer",
+          "value": 6
+        },
+        {
+          "query": "trade analyzer fantasy basketball",
+          "value": 6
+        },
+        {
+          "query": "nba trade analyzer fantasy",
+          "value": 5
+        },
+        {
+          "query": "disk analyzer",
+          "value": 5
+        }
+      ],
+      "rising": [
+        {
+          "query": "growthscribe",
+          "value": 550
+        },
+        {
+          "query": "silksong save analyzer",
+          "value": 350
+        },
+        {
+          "query": "rec0ded88",
+          "value": 300
+        },
+        {
+          "query": "cybershoke",
+          "value": 200
+        },
+        {
+          "query": "voice pitch analyzer",
+          "value": 170
+        },
+        {
+          "query": "apk analyzer online",
+          "value": 120
+        },
+        {
+          "query": "chess board analyzer",
+          "value": 110
+        },
+        {
+          "query": "best golf swing analyzer app",
+          "value": 110
+        },
+        {
+          "query": "nba trade analyzer fantasy",
+          "value": 60
+        },
+        {
+          "query": "trade analyzer fantasy basketball",
+          "value": 60
+        },
+        {
+          "query": "trade analyzer basketball",
+          "value": 60
+        },
+        {
+          "query": "trade analyzer nba",
+          "value": 60
+        },
+        {
+          "query": "chess analyzer",
+          "value": 50
+        },
+        {
+          "query": "faceit analyzer",
+          "value": 40
+        },
+        {
+          "query": "dpi analyzer",
+          "value": 40
+        },
+        {
+          "query": "audio analyzer",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "keyword": "Evaluator",
+      "timestamp": "2026-12-01 14:00:25",
+      "filename": "related_queries_Evaluator_20261201_140025.json",
+      "top": [
+        {
+          "query": "the evaluator",
+          "value": 100
+        },
+        {
+          "query": "evaluator jobs",
+          "value": 58
+        },
+        {
+          "query": "trade evaluator",
+          "value": 29
+        },
+        {
+          "query": "ai evaluator jobs",
+          "value": 25
+        },
+        {
+          "query": "search engine evaluator",
+          "value": 20
+        },
+        {
+          "query": "program evaluator",
+          "value": 20
+        },
+        {
+          "query": "fantasy trade evaluator",
+          "value": 18
+        },
+        {
+          "query": "evaluator meaning",
+          "value": 17
+        },
+        {
+          "query": "home evaluator",
+          "value": 14
+        },
+        {
+          "query": "skill evaluator",
+          "value": 10
+        },
+        {
+          "query": "trade evaluator fantasy football",
+          "value": 10
+        },
+        {
+          "query": "property evaluator",
+          "value": 9
+        },
+        {
+          "query": "search engine evaluator jobs",
+          "value": 6
+        },
+        {
+          "query": "csp evaluator",
+          "value": 6
+        },
+        {
+          "query": "personal message to your evaluator",
+          "value": 5
+        },
+        {
+          "query": "coin evaluator",
+          "value": 4
+        },
+        {
+          "query": "appen",
+          "value": 4
+        },
+        {
+          "query": "walmart near me",
+          "value": 4
+        },
+        {
+          "query": "resume evaluator",
+          "value": 3
+        },
+        {
+          "query": "telus international",
+          "value": 3
+        },
+        {
+          "query": "forensic evaluator jobs",
+          "value": 3
+        },
+        {
+          "query": "pokemon card evaluator",
+          "value": 3
+        },
+        {
+          "query": "coin evaluator near me",
+          "value": 1
+        },
+        {
+          "query": "property evaluator near me",
+          "value": 1
+        }
+      ],
+      "rising": [
+        {
+          "query": "coin evaluator near me",
+          "value": 12350
+        },
+        {
+          "query": "property evaluator near me",
+          "value": 9350
+        },
+        {
+          "query": "walmart near me",
+          "value": 400
+        },
+        {
+          "query": "telus international",
+          "value": 200
+        },
+        {
+          "query": "forensic evaluator jobs",
+          "value": 190
+        },
+        {
+          "query": "coin evaluator",
+          "value": 140
+        },
+        {
+          "query": "personal message to your evaluator",
+          "value": 120
+        },
+        {
+          "query": "program evaluator",
+          "value": 60
+        },
+        {
+          "query": "appen",
+          "value": 50
+        },
+        {
+          "query": "pokemon card evaluator",
+          "value": 40
+        },
+        {
+          "query": "evaluator jobs",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "keyword": "Sender",
+      "timestamp": "2026-12-01 14:00:25",
+      "filename": "related_queries_Sender_20261201_140025.json",
+      "top": [
+        {
+          "query": "tv sender",
+          "value": 100
+        },
+        {
+          "query": "email sender",
+          "value": 82
+        },
+        {
+          "query": "alle sender",
+          "value": 82
+        },
+        {
+          "query": "return to sender",
+          "value": 78
+        },
+        {
+          "query": "message sender",
+          "value": 60
+        },
+        {
+          "query": "mail sender",
+          "value": 50
+        },
+        {
+          "query": "sender one",
+          "value": 46
+        },
+        {
+          "query": "fernsehprogramm",
+          "value": 44
+        },
+        {
+          "query": "radio sender",
+          "value": 36
+        },
+        {
+          "query": "sender whatsapp",
+          "value": 33
+        },
+        {
+          "query": "back to sender",
+          "value": 33
+        },
+        {
+          "query": "fuel sender",
+          "value": 31
+        },
+        {
+          "query": "fernsehprogramm heute",
+          "value": 29
+        },
+        {
+          "query": "package sender",
+          "value": 29
+        },
+        {
+          "query": "sender app",
+          "value": 27
+        },
+        {
+          "query": "fernsehprogramm heute 20.15 alle sender",
+          "value": 23
+        },
+        {
+          "query": "fernsehprogramm heute abend",
+          "value": 22
+        },
+        {
+          "query": "fernsehprogramm heute abend alle sender",
+          "value": 21
+        },
+        {
+          "query": "rossignol sender",
+          "value": 20
+        },
+        {
+          "query": "rossignol",
+          "value": 20
+        },
+        {
+          "query": "sms sender",
+          "value": 20
+        },
+        {
+          "query": "fernsehprogramm heute abend 20.15 alle sender",
+          "value": 19
+        },
+        {
+          "query": "ard sender",
+          "value": 18
+        },
+        {
+          "query": "agit kabayel",
+          "value": 18
+        },
+        {
+          "query": "how to return to sender",
+          "value": 18
+        }
+      ],
+      "rising": [
+        {
+          "query": "agit kabayel kampf heute",
+          "value": 12450
+        },
+        {
+          "query": "agit kabayel kampf uhrzeit",
+          "value": 10750
+        },
+        {
+          "query": "dfb pokal",
+          "value": 7900
+        },
+        {
+          "query": "agit kabayel kampf live",
+          "value": 5400
+        },
+        {
+          "query": "boxen heute",
+          "value": 4650
+        },
+        {
+          "query": "agit kabayel vs nelson hysa",
+          "value": 3750
+        },
+        {
+          "query": "sender coffee // emma's personal space",
+          "value": 3450
+        },
+        {
+          "query": "agit kabayel",
+          "value": 2700
+        },
+        {
+          "query": "boxen live heute zdf",
+          "value": 2550
+        },
+        {
+          "query": "agit kabayel kampf sender",
+          "value": 2350
+        },
+        {
+          "query": "agit kabayel welcher sender",
+          "value": 2350
+        },
+        {
+          "query": "agit kabayel kampf",
+          "value": 2200
+        },
+        {
+          "query": "agit kabayel kampf welcher sender",
+          "value": 1650
+        },
+        {
+          "query": "agit kabayel hangi kanalda",
+          "value": 1450
+        },
+        {
+          "query": "kabayel vs hysa",
+          "value": 1150
+        },
+        {
+          "query": "sender one playa vista",
+          "value": 250
+        },
+        {
+          "query": "tv jetzt alle sender",
+          "value": 120
+        },
+        {
+          "query": "tv programm jetzt alle sender",
+          "value": 110
+        },
+        {
+          "query": "heute im tv 20.15 alle sender",
+          "value": 100
+        },
+        {
+          "query": "fernsehprogramm jetzt alle sender",
+          "value": 50
+        }
+      ]
+    },
+    {
+      "keyword": "Receiver",
+      "timestamp": "2026-12-01 14:00:25",
+      "filename": "related_queries_Receiver_20261201_140025.json",
+      "top": [
+        {
+          "query": "wide receiver",
+          "value": 100
+        },
+        {
+          "query": "wireless receiver",
+          "value": 52
+        },
+        {
+          "query": "bluetooth receiver",
+          "value": 52
+        },
+        {
+          "query": "bluetooth",
+          "value": 51
+        },
+        {
+          "query": "av receiver",
+          "value": 44
+        },
+        {
+          "query": "tv receiver",
+          "value": 41
+        },
+        {
+          "query": "audio receiver",
+          "value": 36
+        },
+        {
+          "query": "receiver hitch",
+          "value": 34
+        },
+        {
+          "query": "stereo receiver",
+          "value": 30
+        },
+        {
+          "query": "receiver denon",
+          "value": 30
+        },
+        {
+          "query": "denon",
+          "value": 30
+        },
+        {
+          "query": "yamaha receiver",
+          "value": 29
+        },
+        {
+          "query": "yamaha",
+          "value": 28
+        },
+        {
+          "query": "upper receiver",
+          "value": 27
+        },
+        {
+          "query": "lower receiver",
+          "value": 27
+        },
+        {
+          "query": "usb receiver",
+          "value": 26
+        },
+        {
+          "query": "transmitter and receiver",
+          "value": 24
+        },
+        {
+          "query": "hdmi receiver",
+          "value": 23
+        },
+        {
+          "query": "radio receiver",
+          "value": 20
+        },
+        {
+          "query": "sony receiver",
+          "value": 20
+        },
+        {
+          "query": "wide receiver nfl",
+          "value": 17
+        },
+        {
+          "query": "onkyo receiver",
+          "value": 17
+        },
+        {
+          "query": "onkyo",
+          "value": 17
+        },
+        {
+          "query": "logitech",
+          "value": 17
+        },
+        {
+          "query": "pioneer receiver",
+          "value": 14
+        }
+      ],
+      "rising": [
+        {
+          "query": "last wide receiver to win the heisman",
+          "value": 3600
+        },
+        {
+          "query": "jauan jennings",
+          "value": 3000
+        },
+        {
+          "query": "why did the pittsburgh steelers cut wide receiver marquez valdes-scantling",
+          "value": 2500
+        },
+        {
+          "query": "bryce young stats",
+          "value": 1950
+        },
+        {
+          "query": "bucky irving stats",
+          "value": 1600
+        },
+        {
+          "query": "desmond howard",
+          "value": 800
+        },
+        {
+          "query": "bucky irving",
+          "value": 550
+        },
+        {
+          "query": "heisman odds",
+          "value": 450
+        },
+        {
+          "query": "jeremiah smith stats",
+          "value": 450
+        },
+        {
+          "query": "jeremiah smith",
+          "value": 400
+        },
+        {
+          "query": "ohio state wide receiver",
+          "value": 300
+        },
+        {
+          "query": "jalen coker",
+          "value": 300
+        },
+        {
+          "query": "oregon state wide receiver",
+          "value": 300
+        },
+        {
+          "query": "oregon state football",
+          "value": 300
+        },
+        {
+          "query": "ohio state receiver",
+          "value": 300
+        },
+        {
+          "query": "tetairoa mcmillan",
+          "value": 250
+        },
+        {
+          "query": "oregon state receiver",
+          "value": 250
+        }
+      ]
+    }
+  ],
+  "grouped_snapshots": [
+    {
+      "name": "Translation And Creation",
+      "slug": "translation-and-creation",
+      "snapshots": [
+        {
+          "keyword": "Generator",
+          "timestamp": "2026-12-01 13:55:00",
+          "filename": "related_queries_Generator_20261201_135500.json",
+          "top": [
+            {
+              "query": "ai generator",
+              "value": 100
+            },
+            {
+              "query": "video generator",
+              "value": 45
+            },
+            {
+              "query": "random generator",
+              "value": 36
+            },
+            {
+              "query": "video generator ai",
+              "value": 35
+            },
+            {
+              "query": "image generator",
+              "value": 30
+            },
+            {
+              "query": "font",
+              "value": 28
+            },
+            {
+              "query": "number generator",
+              "value": 28
+            },
+            {
+              "query": "name generator",
+              "value": 28
+            },
+            {
+              "query": "font generator",
+              "value": 28
+            },
+            {
+              "query": "qr generator",
+              "value": 26
+            },
+            {
+              "query": "qr code generator",
+              "value": 24
+            },
+            {
+              "query": "qr code",
+              "value": 23
+            },
+            {
+              "query": "ai image generator",
+              "value": 22
+            },
+            {
+              "query": "random number generator",
+              "value": 19
+            },
+            {
+              "query": "free video generator",
+              "value": 19
+            },
+            {
+              "query": "text generator",
+              "value": 18
+            },
+            {
+              "query": "ai video generator free",
+              "value": 18
+            },
+            {
+              "query": "citation generator",
+              "value": 16
+            },
+            {
+              "query": "barcode generator",
+              "value": 14
+            },
+            {
+              "query": "password generator",
+              "value": 12
+            },
+            {
+              "query": "apa generator",
+              "value": 10
+            },
+            {
+              "query": "solar generator",
+              "value": 9
+            },
+            {
+              "query": "inverter generator",
+              "value": 8
+            },
+            {
+              "query": "secret santa",
+              "value": 8
+            },
+            {
+              "query": "secret santa generator",
+              "value": 8
+            }
+          ],
+          "rising": [
+            {
+              "query": "sensitivity generator",
+              "value": 160
+            },
+            {
+              "query": "mla format",
+              "value": 100
+            },
+            {
+              "query": "mla format generator",
+              "value": 100
+            },
+            {
+              "query": "mla format citation generator",
+              "value": 90
+            },
+            {
+              "query": "works cited generator",
+              "value": 90
+            },
+            {
+              "query": "work cited generator",
+              "value": 80
+            },
+            {
+              "query": "mla citation generator",
+              "value": 70
+            },
+            {
+              "query": "apa format",
+              "value": 60
+            },
+            {
+              "query": "apa format generator",
+              "value": 60
+            },
+            {
+              "query": "citation generator",
+              "value": 50
+            },
+            {
+              "query": "cite generator",
+              "value": 50
+            },
+            {
+              "query": "apa citation generator",
+              "value": 50
+            },
+            {
+              "query": "apa citation",
+              "value": 50
+            },
+            {
+              "query": "citation machine",
+              "value": 50
+            }
+          ]
+        },
+        {
+          "keyword": "Convert",
+          "timestamp": "2026-12-01 13:55:00",
+          "filename": "related_queries_Convert_20261201_135500.json",
+          "top": [
+            {
+              "query": "pdf convert",
+              "value": 100
+            },
+            {
+              "query": "convert to pdf",
+              "value": 89
+            },
+            {
+              "query": "convert to word",
+              "value": 48
+            },
+            {
+              "query": "word to pdf",
+              "value": 43
+            },
+            {
+              "query": "pdf to word convert",
+              "value": 43
+            },
+            {
+              "query": "word convert to pdf",
+              "value": 43
+            },
+            {
+              "query": "convert to pdf to word",
+              "value": 42
+            },
+            {
+              "query": "free convert",
+              "value": 31
+            },
+            {
+              "query": "convert jpg",
+              "value": 31
+            },
+            {
+              "query": "convert mp3",
+              "value": 29
+            },
+            {
+              "query": "convert to jpg",
+              "value": 28
+            },
+            {
+              "query": "online convert",
+              "value": 27
+            },
+            {
+              "query": "convert to mp3",
+              "value": 21
+            },
+            {
+              "query": "convert youtube",
+              "value": 21
+            },
+            {
+              "query": "jpg to pdf convert",
+              "value": 19
+            },
+            {
+              "query": "convert to pdf free",
+              "value": 16
+            },
+            {
+              "query": "convert video",
+              "value": 16
+            },
+            {
+              "query": "youtube convert mp3",
+              "value": 14
+            },
+            {
+              "query": "convert mp4",
+              "value": 13
+            },
+            {
+              "query": "convert pdf to word free",
+              "value": 11
+            },
+            {
+              "query": "convert to mp4",
+              "value": 11
+            },
+            {
+              "query": "convert youtube to mp3",
+              "value": 11
+            },
+            {
+              "query": "youtube convert to mp3",
+              "value": 11
+            },
+            {
+              "query": "youtube to mp3",
+              "value": 11
+            },
+            {
+              "query": "convert word to pdf online",
+              "value": 10
+            }
+          ],
+          "rising": [
+            {
+              "query": "siaga pendis",
+              "value": 600
+            },
+            {
+              "query": "how to convert ggives to cash",
+              "value": 300
+            },
+            {
+              "query": "youtube mp3 song convert to audio",
+              "value": 150
+            },
+            {
+              "query": "youtube convert to mp3 player online free",
+              "value": 80
+            },
+            {
+              "query": "convert youtube to mp3 player",
+              "value": 60
+            },
+            {
+              "query": "youtube convert mp3 player",
+              "value": 50
+            }
+          ]
+        },
+        {
+          "keyword": "Online",
+          "timestamp": "2026-12-01 13:55:00",
+          "filename": "related_queries_Online_20261201_135500.json",
+          "top": [
+            {
+              "query": "casino online",
+              "value": 100
+            },
+            {
+              "query": "online games",
+              "value": 9
+            },
+            {
+              "query": "game online",
+              "value": 8
+            },
+            {
+              "query": "gta 6 online",
+              "value": 5
+            },
+            {
+              "query": "casino online 🇩🇪 bernardscasinos.com",
+              "value": 5
+            },
+            {
+              "query": "online casino 🇩🇪 spieltresor.one",
+              "value": 4
+            },
+            {
+              "query": "online casino 🇩🇪 uncaged.best",
+              "value": 4
+            },
+            {
+              "query": "word online",
+              "value": 3
+            },
+            {
+              "query": "online casinos 🇩🇪 bernardscasinos.com",
+              "value": 3
+            },
+            {
+              "query": "online casino ohne oasis 🇩🇪 www.orcalerocasino.blog",
+              "value": 3
+            },
+            {
+              "query": "whatsapp online",
+              "value": 3
+            },
+            {
+              "query": "online casinos 🇪🇸 www.orcalerocasino.blog",
+              "value": 3
+            },
+            {
+              "query": "online casino 🇩🇪 stefancasino.cfd",
+              "value": 3
+            },
+            {
+              "query": "sbi online",
+              "value": 2
+            },
+            {
+              "query": "radio online",
+              "value": 2
+            },
+            {
+              "query": "online casinos 🇬🇧 www.orcalerocasino.blog",
+              "value": 2
+            },
+            {
+              "query": "online casino echtgeld 🇩🇪 casikrone.top",
+              "value": 2
+            },
+            {
+              "query": "casino online 🇳🇿 uncaged.best",
+              "value": 2
+            },
+            {
+              "query": "online casino ohne oasis 🇩🇪 bernardscasinos.com",
+              "value": 2
+            },
+            {
+              "query": "slotuin.trade",
+              "value": 2
+            },
+            {
+              "query": "casino online non aams 🇮🇹 www.orcalerocasino.blog",
+              "value": 2
+            },
+            {
+              "query": "nv casino",
+              "value": 2
+            },
+            {
+              "query": "online casino 🇦🇺 casinoreceptor.sbs",
+              "value": 2
+            },
+            {
+              "query": "online casino 🇳🇱 jeroencasino.cfd",
+              "value": 2
+            },
+            {
+              "query": "online casino boni casinod.icu 🇩🇪",
+              "value": 2
+            }
+          ],
+          "rising": [
+            {
+              "query": "online casino 🇩🇪 spieltresor.one",
+              "value": 86500
+            },
+            {
+              "query": "online casino 🇩🇪 uncaged.best",
+              "value": 82700
+            },
+            {
+              "query": "online casinos 🇪🇸 www.orcalerocasino.blog",
+              "value": 51700
+            },
+            {
+              "query": "online casino 🇩🇪 stefancasino.cfd",
+              "value": 50450
+            },
+            {
+              "query": "casino online 🇳🇿 uncaged.best",
+              "value": 49350
+            },
+            {
+              "query": "slotuin.trade",
+              "value": 49200
+            },
+            {
+              "query": "casino online non aams 🇮🇹 www.orcalerocasino.blog",
+              "value": 46750
+            },
+            {
+              "query": "online casino 🇦🇺 casinoreceptor.sbs",
+              "value": 39250
+            },
+            {
+              "query": "online casino 🇳🇱 jeroencasino.cfd",
+              "value": 38350
+            },
+            {
+              "query": "online casino boni casinod.icu 🇩🇪",
+              "value": 37100
+            },
+            {
+              "query": "online casinos 🇦🇺 www.orcalerocasino.blog",
+              "value": 31500
+            },
+            {
+              "query": "online casino ohne oasis 🇩🇪 spieltresor.one",
+              "value": 31450
+            },
+            {
+              "query": "online casino ohne oasis 🇩🇪 www.spieltresor.one",
+              "value": 31100
+            },
+            {
+              "query": "casino ohne oasis 🇩🇪 spieltresor.one",
+              "value": 30350
+            },
+            {
+              "query": "casino utan svensk licens 🇸🇪 casinomarre.sbs",
+              "value": 29550
+            },
+            {
+              "query": "online casinos 🇩🇪 www.casinobernard.com",
+              "value": 28000
+            },
+            {
+              "query": "online casino boni 🇩🇪 uncaged.best",
+              "value": 27700
+            },
+            {
+              "query": "online casino ohne oasis 🇩🇪 www.orcalerocasino.blog",
+              "value": 3100
+            },
+            {
+              "query": "online casinos 🇬🇧 www.orcalerocasino.blog",
+              "value": 1800
+            },
+            {
+              "query": "online casino echtgeld 🇩🇪 casikrone.top",
+              "value": 250
+            },
+            {
+              "query": "online casino ohne oasis 🇩🇪 bernardscasinos.com",
+              "value": 70
+            },
+            {
+              "query": "casino online 🇩🇪 bernardscasinos.com",
+              "value": 50
+            }
+          ]
+        },
+        {
+          "keyword": "Downloader",
+          "timestamp": "2026-12-01 13:55:00",
+          "filename": "related_queries_Downloader_20261201_135500.json",
+          "top": [
+            {
+              "query": "downloader video",
+              "value": 100
+            },
+            {
+              "query": "video",
+              "value": 98
+            },
+            {
+              "query": "downloader youtube",
+              "value": 42
+            },
+            {
+              "query": "downloader instagram",
+              "value": 30
+            },
+            {
+              "query": "downloader tiktok",
+              "value": 30
+            },
+            {
+              "query": "downloader facebook",
+              "value": 21
+            },
+            {
+              "query": "download",
+              "value": 21
+            },
+            {
+              "query": "video downloader youtube",
+              "value": 18
+            },
+            {
+              "query": "mp3",
+              "value": 17
+            },
+            {
+              "query": "mp3 downloader",
+              "value": 15
+            },
+            {
+              "query": "facebook downloader video",
+              "value": 13
+            },
+            {
+              "query": "video downloader tiktok",
+              "value": 13
+            },
+            {
+              "query": "pinterest downloader",
+              "value": 13
+            },
+            {
+              "query": "instagram video downloader",
+              "value": 12
+            },
+            {
+              "query": "pinterest video downloader",
+              "value": 10
+            },
+            {
+              "query": "music downloader",
+              "value": 10
+            },
+            {
+              "query": "download video",
+              "value": 9
+            },
+            {
+              "query": "twitter downloader",
+              "value": 9
+            },
+            {
+              "query": "yt downloader",
+              "value": 8
+            },
+            {
+              "query": "downloader app",
+              "value": 8
+            },
+            {
+              "query": "mp4 downloader",
+              "value": 6
+            },
+            {
+              "query": "online video downloader",
+              "value": 6
+            },
+            {
+              "query": "downloader fb",
+              "value": 6
+            },
+            {
+              "query": "video downloader free",
+              "value": 6
+            },
+            {
+              "query": "video downloader without watermark",
+              "value": 6
+            }
+          ],
+          "rising": [
+            {
+              "query": "youtube downloader & mp3 android app",
+              "value": 50
+            },
+            {
+              "query": "twitter gif downloader hd",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "keyword": "Maker",
+          "timestamp": "2026-12-01 13:55:00",
+          "filename": "related_queries_Maker_20261201_135500.json",
+          "top": [
+            {
+              "query": "coffee maker",
+              "value": 100
+            },
+            {
+              "query": "best coffee maker",
+              "value": 90
+            },
+            {
+              "query": "ice maker",
+              "value": 18
+            },
+            {
+              "query": "website maker",
+              "value": 17
+            },
+            {
+              "query": "pizza maker",
+              "value": 16
+            },
+            {
+              "query": "best hiking boots",
+              "value": 15
+            },
+            {
+              "query": "best pizza recipe",
+              "value": 15
+            },
+            {
+              "query": "best budget phone",
+              "value": 15
+            },
+            {
+              "query": "best office chair",
+              "value": 15
+            },
+            {
+              "query": "best laptops",
+              "value": 15
+            },
+            {
+              "query": "best running shoes",
+              "value": 15
+            },
+            {
+              "query": "best travel backpack",
+              "value": 15
+            },
+            {
+              "query": "video maker",
+              "value": 9
+            },
+            {
+              "query": "ninja",
+              "value": 6
+            },
+            {
+              "query": "ice cream maker",
+              "value": 5
+            },
+            {
+              "query": "game maker",
+              "value": 4
+            },
+            {
+              "query": "waffle maker",
+              "value": 4
+            },
+            {
+              "query": "maker world",
+              "value": 4
+            },
+            {
+              "query": "instagram video download without water maker",
+              "value": 4
+            },
+            {
+              "query": "bread maker",
+              "value": 3
+            },
+            {
+              "query": "espresso maker",
+              "value": 3
+            },
+            {
+              "query": "cricut",
+              "value": 3
+            },
+            {
+              "query": "keurig",
+              "value": 3
+            },
+            {
+              "query": "ninja coffee maker",
+              "value": 3
+            },
+            {
+              "query": "music maker",
+              "value": 3
+            }
+          ],
+          "rising": [
+            {
+              "query": "7ever maker",
+              "value": 17650
+            },
+            {
+              "query": "7ever",
+              "value": 12800
+            },
+            {
+              "query": "7ever serie maker",
+              "value": 4200
+            },
+            {
+              "query": "taiwanese laptop maker",
+              "value": 1400
+            },
+            {
+              "query": "pancake maker machine",
+              "value": 60
+            },
+            {
+              "query": "best laptops",
+              "value": 60
+            },
+            {
+              "query": "best hiking boots",
+              "value": 60
+            },
+            {
+              "query": "best office chair",
+              "value": 60
+            },
+            {
+              "query": "best budget phone",
+              "value": 60
+            },
+            {
+              "query": "best pizza recipe",
+              "value": 50
+            },
+            {
+              "query": "best running shoes",
+              "value": 50
+            },
+            {
+              "query": "best travel backpack",
+              "value": 50
+            },
+            {
+              "query": "pizza maker",
+              "value": 40
+            },
+            {
+              "query": "best coffee maker",
+              "value": 40
+            },
+            {
+              "query": "pancake maker",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "keyword": "Creator",
+          "timestamp": "2026-12-01 13:55:00",
+          "filename": "related_queries_Creator_20261201_135500.json",
+          "top": [
+            {
+              "query": "the creator",
+              "value": 100
+            },
+            {
+              "query": "content creator",
+              "value": 40
+            },
+            {
+              "query": "creator lego",
+              "value": 26
+            },
+            {
+              "query": "tyler the creator",
+              "value": 24
+            },
+            {
+              "query": "ai creator",
+              "value": 23
+            },
+            {
+              "query": "creator roblox",
+              "value": 16
+            },
+            {
+              "query": "video creator",
+              "value": 16
+            },
+            {
+              "query": "youtube creator",
+              "value": 12
+            },
+            {
+              "query": "tiktok creator",
+              "value": 11
+            },
+            {
+              "query": "creator studio",
+              "value": 11
+            },
+            {
+              "query": "image creator",
+              "value": 10
+            },
+            {
+              "query": "creator hub",
+              "value": 8
+            },
+            {
+              "query": "dji",
+              "value": 8
+            },
+            {
+              "query": "ugc creator",
+              "value": 8
+            },
+            {
+              "query": "character creator",
+              "value": 7
+            },
+            {
+              "query": "ugc",
+              "value": 7
+            },
+            {
+              "query": "flashforge",
+              "value": 7
+            },
+            {
+              "query": "flashforge creator 5",
+              "value": 7
+            },
+            {
+              "query": "book creator",
+              "value": 7
+            },
+            {
+              "query": "walmart creator",
+              "value": 7
+            },
+            {
+              "query": "creator 5 pro",
+              "value": 7
+            },
+            {
+              "query": "google creator",
+              "value": 6
+            },
+            {
+              "query": "digital creator",
+              "value": 6
+            },
+            {
+              "query": "photo creator",
+              "value": 5
+            },
+            {
+              "query": "pdf creator",
+              "value": 5
+            }
+          ],
+          "rising": [
+            {
+              "query": "content creator with dramatic makeup",
+              "value": 9600
+            },
+            {
+              "query": "iit patna creator vs corporate salary",
+              "value": 4900
+            },
+            {
+              "query": "ロジクール マウス mx master 4 high performance wireless mouse special creator edition mx2400ser",
+              "value": 2150
+            },
+            {
+              "query": "content creator with dramatic makeup, perhaps",
+              "value": 2100
+            },
+            {
+              "query": "that really stinks nyt",
+              "value": 1200
+            },
+            {
+              "query": "creator of middle earth",
+              "value": 550
+            },
+            {
+              "query": "pie creator club",
+              "value": 300
+            },
+            {
+              "query": "creator of the stars of night",
+              "value": 140
+            },
+            {
+              "query": "mlbb creator camp",
+              "value": 110
+            },
+            {
+              "query": "stardew valley creator",
+              "value": 100
+            },
+            {
+              "query": "google creator page",
+              "value": 100
+            },
+            {
+              "query": "vtech kidizoom creator cam ultra",
+              "value": 90
+            },
+            {
+              "query": "marvel rivals creator awards",
+              "value": 60
+            },
+            {
+              "query": "walmart creator program",
+              "value": 60
+            },
+            {
+              "query": "creator supercell",
+              "value": 50
+            },
+            {
+              "query": "mlbb creator base",
+              "value": 50
+            },
+            {
+              "query": "vtech kidizoom creator cam",
+              "value": 50
+            },
+            {
+              "query": "pubg creator hub",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "keyword": "Processor",
+          "timestamp": "2026-12-01 13:55:00",
+          "filename": "related_queries_Processor_20261201_135500.json",
+          "top": [
+            {
+              "query": "food processor",
+              "value": 100
+            },
+            {
+              "query": "intel",
+              "value": 48
+            },
+            {
+              "query": "intel processor",
+              "value": 46
+            },
+            {
+              "query": "best processor",
+              "value": 38
+            },
+            {
+              "query": "amd processor",
+              "value": 33
+            },
+            {
+              "query": "laptop",
+              "value": 33
+            },
+            {
+              "query": "amd",
+              "value": 33
+            },
+            {
+              "query": "ryzen processor",
+              "value": 31
+            },
+            {
+              "query": "amd ryzen processor",
+              "value": 23
+            },
+            {
+              "query": "amd ryzen",
+              "value": 23
+            },
+            {
+              "query": "ram",
+              "value": 20
+            },
+            {
+              "query": "ninja",
+              "value": 17
+            },
+            {
+              "query": "ninja processor",
+              "value": 17
+            },
+            {
+              "query": "food processor ninja",
+              "value": 15
+            },
+            {
+              "query": "blender",
+              "value": 14
+            },
+            {
+              "query": "pc processor",
+              "value": 13
+            },
+            {
+              "query": "snapdragon",
+              "value": 13
+            },
+            {
+              "query": "snapdragon processor",
+              "value": 13
+            },
+            {
+              "query": "i7 processor",
+              "value": 13
+            },
+            {
+              "query": "blender food processor",
+              "value": 13
+            },
+            {
+              "query": "hp",
+              "value": 12
+            },
+            {
+              "query": "cuisinart food processor",
+              "value": 10
+            },
+            {
+              "query": "cuisinart",
+              "value": 10
+            },
+            {
+              "query": "amd ryzen 5",
+              "value": 10
+            },
+            {
+              "query": "ssd",
+              "value": 10
+            }
+          ],
+          "rising": [
+            {
+              "query": "food processor cyber monday",
+              "value": 900
+            },
+            {
+              "query": "bl770 mega kitchen system blender & food processor",
+              "value": 500
+            },
+            {
+              "query": "hp chromebook plus 14 2k touchscreen laptop intel core processor n series",
+              "value": 400
+            },
+            {
+              "query": "ninja bl770 mega kitchen system blender & food processor",
+              "value": 400
+            },
+            {
+              "query": "amd ryzen 9 9950x3d2 16-core processor",
+              "value": 300
+            },
+            {
+              "query": "lenovo ideapad slim 3i 15.3 2k touchscreen laptop intel core 5 processor 320",
+              "value": 100
+            },
+            {
+              "query": "ago film processor",
+              "value": 80
+            },
+            {
+              "query": "meat processor near me",
+              "value": 70
+            },
+            {
+              "query": "dell 15.6 touchscreen laptop intel core i5 processor",
+              "value": 60
+            },
+            {
+              "query": "akai professional mpc sample sequencer/sampler/effects processor",
+              "value": 40
+            }
+          ]
+        }
+      ],
+      "missing_keywords": [
+        "Translator",
+        "Example",
+        "Editor"
+      ],
+      "configured_keywords": 10,
+      "successful_keywords": 7
+    },
+    {
+      "name": "Design And Delivery",
+      "slug": "design-and-delivery",
+      "snapshots": [
+        {
+          "keyword": "Designer",
+          "timestamp": "2026-12-01 14:00:25",
+          "filename": "related_queries_Designer_20261201_140025.json",
+          "top": [
+            {
+              "query": "designer bag",
+              "value": 100
+            },
+            {
+              "query": "designer outlet",
+              "value": 89
+            },
+            {
+              "query": "mens designer",
+              "value": 82
+            },
+            {
+              "query": "designer sale",
+              "value": 76
+            },
+            {
+              "query": "designer bags",
+              "value": 70
+            },
+            {
+              "query": "graphic designer",
+              "value": 65
+            },
+            {
+              "query": "design",
+              "value": 64
+            },
+            {
+              "query": "fashion designer",
+              "value": 60
+            },
+            {
+              "query": "interior designer",
+              "value": 59
+            },
+            {
+              "query": "designer shoes",
+              "value": 55
+            },
+            {
+              "query": "shoes",
+              "value": 54
+            },
+            {
+              "query": "designer brands",
+              "value": 34
+            },
+            {
+              "query": "designer dress",
+              "value": 32
+            },
+            {
+              "query": "website designer",
+              "value": 32
+            },
+            {
+              "query": "designer clothes",
+              "value": 32
+            },
+            {
+              "query": "designer shirt",
+              "value": 29
+            },
+            {
+              "query": "designer jacket",
+              "value": 28
+            },
+            {
+              "query": "designer boots",
+              "value": 28
+            },
+            {
+              "query": "gucci",
+              "value": 25
+            },
+            {
+              "query": "home designer",
+              "value": 25
+            },
+            {
+              "query": "coach",
+              "value": 25
+            },
+            {
+              "query": "designer clothing",
+              "value": 25
+            },
+            {
+              "query": "web designer",
+              "value": 23
+            },
+            {
+              "query": "designer jeans",
+              "value": 21
+            },
+            {
+              "query": "designer purse",
+              "value": 20
+            }
+          ],
+          "rising": [
+            {
+              "query": "memorial designer maya",
+              "value": 10400
+            },
+            {
+              "query": "venus of urbino",
+              "value": 2300
+            },
+            {
+              "query": "venus of urbino painter",
+              "value": 2050
+            },
+            {
+              "query": "designer cyber monday deals",
+              "value": 1250
+            },
+            {
+              "query": "barbie sew chic designer sewing machine",
+              "value": 250
+            },
+            {
+              "query": "designer rain boots",
+              "value": 50
+            },
+            {
+              "query": "designer backpack",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "keyword": "Compiler",
+          "timestamp": "2026-12-01 14:00:25",
+          "filename": "related_queries_Compiler_20261201_140025.json",
+          "top": [
+            {
+              "query": "online compiler",
+              "value": 100
+            },
+            {
+              "query": "online",
+              "value": 97
+            },
+            {
+              "query": "python compiler",
+              "value": 38
+            },
+            {
+              "query": "python",
+              "value": 37
+            },
+            {
+              "query": "online python",
+              "value": 25
+            },
+            {
+              "query": "python online compiler",
+              "value": 25
+            },
+            {
+              "query": "online compiler c",
+              "value": 21
+            },
+            {
+              "query": "c++",
+              "value": 21
+            },
+            {
+              "query": "c++ compiler",
+              "value": 20
+            },
+            {
+              "query": "compiler java",
+              "value": 17
+            },
+            {
+              "query": "java",
+              "value": 17
+            },
+            {
+              "query": "online compiler java",
+              "value": 12
+            },
+            {
+              "query": "compiler c++ online",
+              "value": 12
+            },
+            {
+              "query": "compiler online c++",
+              "value": 12
+            },
+            {
+              "query": "c++ online",
+              "value": 12
+            },
+            {
+              "query": "one compiler",
+              "value": 7
+            },
+            {
+              "query": "html",
+              "value": 6
+            },
+            {
+              "query": "chatgpt online",
+              "value": 5
+            },
+            {
+              "query": "html compiler",
+              "value": 5
+            },
+            {
+              "query": "code compiler",
+              "value": 5
+            },
+            {
+              "query": "gdb compiler",
+              "value": 5
+            },
+            {
+              "query": "gdb",
+              "value": 5
+            },
+            {
+              "query": "programiz",
+              "value": 4
+            },
+            {
+              "query": "sql compiler",
+              "value": 4
+            },
+            {
+              "query": "sql",
+              "value": 4
+            }
+          ],
+          "rising": [
+            {
+              "query": "まんが 匠 三代 深川 大 家族 が 連載 され てい た の は",
+              "value": 800
+            },
+            {
+              "query": "programiz html online compiler",
+              "value": 70
+            },
+            {
+              "query": "abhyas ai",
+              "value": 60
+            },
+            {
+              "query": "leetcode login",
+              "value": 50
+            }
+          ]
+        },
+        {
+          "keyword": "Analyzer",
+          "timestamp": "2026-12-01 14:00:25",
+          "filename": "related_queries_Analyzer_20261201_140025.json",
+          "top": [
+            {
+              "query": "trade analyzer",
+              "value": 100
+            },
+            {
+              "query": "fantasy analyzer",
+              "value": 57
+            },
+            {
+              "query": "fantasy trade analyzer",
+              "value": 56
+            },
+            {
+              "query": "fantasy football analyzer",
+              "value": 25
+            },
+            {
+              "query": "fantasy football",
+              "value": 25
+            },
+            {
+              "query": "football fantasy trade analyzer",
+              "value": 23
+            },
+            {
+              "query": "ai analyzer",
+              "value": 20
+            },
+            {
+              "query": "spectrum analyzer",
+              "value": 20
+            },
+            {
+              "query": "wifi analyzer",
+              "value": 14
+            },
+            {
+              "query": "chess analyzer",
+              "value": 14
+            },
+            {
+              "query": "gas analyzer",
+              "value": 13
+            },
+            {
+              "query": "website analyzer",
+              "value": 12
+            },
+            {
+              "query": "network analyzer",
+              "value": 9
+            },
+            {
+              "query": "trade analyzer nba",
+              "value": 9
+            },
+            {
+              "query": "power analyzer",
+              "value": 9
+            },
+            {
+              "query": "seo analyzer",
+              "value": 9
+            },
+            {
+              "query": "logic analyzer",
+              "value": 9
+            },
+            {
+              "query": "faceit analyzer",
+              "value": 8
+            },
+            {
+              "query": "trade analyzer basketball",
+              "value": 7
+            },
+            {
+              "query": "hematology analyzer",
+              "value": 7
+            },
+            {
+              "query": "audio analyzer",
+              "value": 7
+            },
+            {
+              "query": "nfl trade analyzer",
+              "value": 6
+            },
+            {
+              "query": "trade analyzer fantasy basketball",
+              "value": 6
+            },
+            {
+              "query": "nba trade analyzer fantasy",
+              "value": 5
+            },
+            {
+              "query": "disk analyzer",
+              "value": 5
+            }
+          ],
+          "rising": [
+            {
+              "query": "growthscribe",
+              "value": 550
+            },
+            {
+              "query": "silksong save analyzer",
+              "value": 350
+            },
+            {
+              "query": "rec0ded88",
+              "value": 300
+            },
+            {
+              "query": "cybershoke",
+              "value": 200
+            },
+            {
+              "query": "voice pitch analyzer",
+              "value": 170
+            },
+            {
+              "query": "apk analyzer online",
+              "value": 120
+            },
+            {
+              "query": "chess board analyzer",
+              "value": 110
+            },
+            {
+              "query": "best golf swing analyzer app",
+              "value": 110
+            },
+            {
+              "query": "nba trade analyzer fantasy",
+              "value": 60
+            },
+            {
+              "query": "trade analyzer fantasy basketball",
+              "value": 60
+            },
+            {
+              "query": "trade analyzer basketball",
+              "value": 60
+            },
+            {
+              "query": "trade analyzer nba",
+              "value": 60
+            },
+            {
+              "query": "chess analyzer",
+              "value": 50
+            },
+            {
+              "query": "faceit analyzer",
+              "value": 40
+            },
+            {
+              "query": "dpi analyzer",
+              "value": 40
+            },
+            {
+              "query": "audio analyzer",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "keyword": "Evaluator",
+          "timestamp": "2026-12-01 14:00:25",
+          "filename": "related_queries_Evaluator_20261201_140025.json",
+          "top": [
+            {
+              "query": "the evaluator",
+              "value": 100
+            },
+            {
+              "query": "evaluator jobs",
+              "value": 58
+            },
+            {
+              "query": "trade evaluator",
+              "value": 29
+            },
+            {
+              "query": "ai evaluator jobs",
+              "value": 25
+            },
+            {
+              "query": "search engine evaluator",
+              "value": 20
+            },
+            {
+              "query": "program evaluator",
+              "value": 20
+            },
+            {
+              "query": "fantasy trade evaluator",
+              "value": 18
+            },
+            {
+              "query": "evaluator meaning",
+              "value": 17
+            },
+            {
+              "query": "home evaluator",
+              "value": 14
+            },
+            {
+              "query": "skill evaluator",
+              "value": 10
+            },
+            {
+              "query": "trade evaluator fantasy football",
+              "value": 10
+            },
+            {
+              "query": "property evaluator",
+              "value": 9
+            },
+            {
+              "query": "search engine evaluator jobs",
+              "value": 6
+            },
+            {
+              "query": "csp evaluator",
+              "value": 6
+            },
+            {
+              "query": "personal message to your evaluator",
+              "value": 5
+            },
+            {
+              "query": "coin evaluator",
+              "value": 4
+            },
+            {
+              "query": "appen",
+              "value": 4
+            },
+            {
+              "query": "walmart near me",
+              "value": 4
+            },
+            {
+              "query": "resume evaluator",
+              "value": 3
+            },
+            {
+              "query": "telus international",
+              "value": 3
+            },
+            {
+              "query": "forensic evaluator jobs",
+              "value": 3
+            },
+            {
+              "query": "pokemon card evaluator",
+              "value": 3
+            },
+            {
+              "query": "coin evaluator near me",
+              "value": 1
+            },
+            {
+              "query": "property evaluator near me",
+              "value": 1
+            }
+          ],
+          "rising": [
+            {
+              "query": "coin evaluator near me",
+              "value": 12350
+            },
+            {
+              "query": "property evaluator near me",
+              "value": 9350
+            },
+            {
+              "query": "walmart near me",
+              "value": 400
+            },
+            {
+              "query": "telus international",
+              "value": 200
+            },
+            {
+              "query": "forensic evaluator jobs",
+              "value": 190
+            },
+            {
+              "query": "coin evaluator",
+              "value": 140
+            },
+            {
+              "query": "personal message to your evaluator",
+              "value": 120
+            },
+            {
+              "query": "program evaluator",
+              "value": 60
+            },
+            {
+              "query": "appen",
+              "value": 50
+            },
+            {
+              "query": "pokemon card evaluator",
+              "value": 40
+            },
+            {
+              "query": "evaluator jobs",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "keyword": "Sender",
+          "timestamp": "2026-12-01 14:00:25",
+          "filename": "related_queries_Sender_20261201_140025.json",
+          "top": [
+            {
+              "query": "tv sender",
+              "value": 100
+            },
+            {
+              "query": "email sender",
+              "value": 82
+            },
+            {
+              "query": "alle sender",
+              "value": 82
+            },
+            {
+              "query": "return to sender",
+              "value": 78
+            },
+            {
+              "query": "message sender",
+              "value": 60
+            },
+            {
+              "query": "mail sender",
+              "value": 50
+            },
+            {
+              "query": "sender one",
+              "value": 46
+            },
+            {
+              "query": "fernsehprogramm",
+              "value": 44
+            },
+            {
+              "query": "radio sender",
+              "value": 36
+            },
+            {
+              "query": "sender whatsapp",
+              "value": 33
+            },
+            {
+              "query": "back to sender",
+              "value": 33
+            },
+            {
+              "query": "fuel sender",
+              "value": 31
+            },
+            {
+              "query": "fernsehprogramm heute",
+              "value": 29
+            },
+            {
+              "query": "package sender",
+              "value": 29
+            },
+            {
+              "query": "sender app",
+              "value": 27
+            },
+            {
+              "query": "fernsehprogramm heute 20.15 alle sender",
+              "value": 23
+            },
+            {
+              "query": "fernsehprogramm heute abend",
+              "value": 22
+            },
+            {
+              "query": "fernsehprogramm heute abend alle sender",
+              "value": 21
+            },
+            {
+              "query": "rossignol sender",
+              "value": 20
+            },
+            {
+              "query": "rossignol",
+              "value": 20
+            },
+            {
+              "query": "sms sender",
+              "value": 20
+            },
+            {
+              "query": "fernsehprogramm heute abend 20.15 alle sender",
+              "value": 19
+            },
+            {
+              "query": "ard sender",
+              "value": 18
+            },
+            {
+              "query": "agit kabayel",
+              "value": 18
+            },
+            {
+              "query": "how to return to sender",
+              "value": 18
+            }
+          ],
+          "rising": [
+            {
+              "query": "agit kabayel kampf heute",
+              "value": 12450
+            },
+            {
+              "query": "agit kabayel kampf uhrzeit",
+              "value": 10750
+            },
+            {
+              "query": "dfb pokal",
+              "value": 7900
+            },
+            {
+              "query": "agit kabayel kampf live",
+              "value": 5400
+            },
+            {
+              "query": "boxen heute",
+              "value": 4650
+            },
+            {
+              "query": "agit kabayel vs nelson hysa",
+              "value": 3750
+            },
+            {
+              "query": "sender coffee // emma's personal space",
+              "value": 3450
+            },
+            {
+              "query": "agit kabayel",
+              "value": 2700
+            },
+            {
+              "query": "boxen live heute zdf",
+              "value": 2550
+            },
+            {
+              "query": "agit kabayel kampf sender",
+              "value": 2350
+            },
+            {
+              "query": "agit kabayel welcher sender",
+              "value": 2350
+            },
+            {
+              "query": "agit kabayel kampf",
+              "value": 2200
+            },
+            {
+              "query": "agit kabayel kampf welcher sender",
+              "value": 1650
+            },
+            {
+              "query": "agit kabayel hangi kanalda",
+              "value": 1450
+            },
+            {
+              "query": "kabayel vs hysa",
+              "value": 1150
+            },
+            {
+              "query": "sender one playa vista",
+              "value": 250
+            },
+            {
+              "query": "tv jetzt alle sender",
+              "value": 120
+            },
+            {
+              "query": "tv programm jetzt alle sender",
+              "value": 110
+            },
+            {
+              "query": "heute im tv 20.15 alle sender",
+              "value": 100
+            },
+            {
+              "query": "fernsehprogramm jetzt alle sender",
+              "value": 50
+            }
+          ]
+        },
+        {
+          "keyword": "Receiver",
+          "timestamp": "2026-12-01 14:00:25",
+          "filename": "related_queries_Receiver_20261201_140025.json",
+          "top": [
+            {
+              "query": "wide receiver",
+              "value": 100
+            },
+            {
+              "query": "wireless receiver",
+              "value": 52
+            },
+            {
+              "query": "bluetooth receiver",
+              "value": 52
+            },
+            {
+              "query": "bluetooth",
+              "value": 51
+            },
+            {
+              "query": "av receiver",
+              "value": 44
+            },
+            {
+              "query": "tv receiver",
+              "value": 41
+            },
+            {
+              "query": "audio receiver",
+              "value": 36
+            },
+            {
+              "query": "receiver hitch",
+              "value": 34
+            },
+            {
+              "query": "stereo receiver",
+              "value": 30
+            },
+            {
+              "query": "receiver denon",
+              "value": 30
+            },
+            {
+              "query": "denon",
+              "value": 30
+            },
+            {
+              "query": "yamaha receiver",
+              "value": 29
+            },
+            {
+              "query": "yamaha",
+              "value": 28
+            },
+            {
+              "query": "upper receiver",
+              "value": 27
+            },
+            {
+              "query": "lower receiver",
+              "value": 27
+            },
+            {
+              "query": "usb receiver",
+              "value": 26
+            },
+            {
+              "query": "transmitter and receiver",
+              "value": 24
+            },
+            {
+              "query": "hdmi receiver",
+              "value": 23
+            },
+            {
+              "query": "radio receiver",
+              "value": 20
+            },
+            {
+              "query": "sony receiver",
+              "value": 20
+            },
+            {
+              "query": "wide receiver nfl",
+              "value": 17
+            },
+            {
+              "query": "onkyo receiver",
+              "value": 17
+            },
+            {
+              "query": "onkyo",
+              "value": 17
+            },
+            {
+              "query": "logitech",
+              "value": 17
+            },
+            {
+              "query": "pioneer receiver",
+              "value": 14
+            }
+          ],
+          "rising": [
+            {
+              "query": "last wide receiver to win the heisman",
+              "value": 3600
+            },
+            {
+              "query": "jauan jennings",
+              "value": 3000
+            },
+            {
+              "query": "why did the pittsburgh steelers cut wide receiver marquez valdes-scantling",
+              "value": 2500
+            },
+            {
+              "query": "bryce young stats",
+              "value": 1950
+            },
+            {
+              "query": "bucky irving stats",
+              "value": 1600
+            },
+            {
+              "query": "desmond howard",
+              "value": 800
+            },
+            {
+              "query": "bucky irving",
+              "value": 550
+            },
+            {
+              "query": "heisman odds",
+              "value": 450
+            },
+            {
+              "query": "jeremiah smith stats",
+              "value": 450
+            },
+            {
+              "query": "jeremiah smith",
+              "value": 400
+            },
+            {
+              "query": "ohio state wide receiver",
+              "value": 300
+            },
+            {
+              "query": "jalen coker",
+              "value": 300
+            },
+            {
+              "query": "oregon state wide receiver",
+              "value": 300
+            },
+            {
+              "query": "oregon state football",
+              "value": 300
+            },
+            {
+              "query": "ohio state receiver",
+              "value": 300
+            },
+            {
+              "query": "tetairoa mcmillan",
+              "value": 250
+            },
+            {
+              "query": "oregon state receiver",
+              "value": 250
+            }
+          ]
+        }
+      ],
+      "missing_keywords": [
+        "Interpreter",
+        "Uploader",
+        "Calculator",
+        "Sample"
+      ],
+      "configured_keywords": 10,
+      "successful_keywords": 6
+    },
+    {
+      "name": "Templates And Discovery",
+      "slug": "templates-and-discovery",
+      "snapshots": [],
+      "missing_keywords": [
+        "Template",
+        "Format",
+        "Builder",
+        "Scheme",
+        "Pattern",
+        "Checker",
+        "Detector",
+        "Scraper",
+        "Manager",
+        "Explorer"
+      ],
+      "configured_keywords": 10,
+      "successful_keywords": 0
+    },
+    {
+      "name": "Planning And Tracking",
+      "slug": "planning-and-tracking",
+      "snapshots": [],
+      "missing_keywords": [
+        "Dashboard",
+        "Planner",
+        "Tracker",
+        "Recorder",
+        "Optimizer"
+      ],
+      "configured_keywords": 5,
+      "successful_keywords": 0
+    },
+    {
+      "name": "Automation And Monitoring",
+      "slug": "automation-and-monitoring",
+      "snapshots": [],
+      "missing_keywords": [
+        "Scheduler",
+        "Converter",
+        "Viewer",
+        "Extractor",
+        "Monitor",
+        "Notifier",
+        "Verifier",
+        "Simulator",
+        "Assistant",
+        "Constructor"
+      ],
+      "configured_keywords": 10,
+      "successful_keywords": 0
+    },
+    {
+      "name": "Navigation And Response",
+      "slug": "navigation-and-response",
+      "snapshots": [],
+      "missing_keywords": [
+        "Comparator",
+        "Navigator",
+        "Syncer",
+        "Connector",
+        "Cataloger",
+        "Responder"
+      ],
+      "configured_keywords": 6,
+      "successful_keywords": 0
+    }
+  ],
+  "high_rising_trends": [
+    {
+      "keyword": "Convert",
+      "query": "siaga pendis",
+      "value": 600
+    },
+    {
+      "keyword": "Online",
+      "query": "online casino 🇩🇪 spieltresor.one",
+      "value": 86500
+    },
+    {
+      "keyword": "Online",
+      "query": "online casino 🇩🇪 uncaged.best",
+      "value": 82700
+    },
+    {
+      "keyword": "Online",
+      "query": "online casinos 🇪🇸 www.orcalerocasino.blog",
+      "value": 51700
+    },
+    {
+      "keyword": "Online",
+      "query": "online casino 🇩🇪 stefancasino.cfd",
+      "value": 50450
+    },
+    {
+      "keyword": "Online",
+      "query": "casino online 🇳🇿 uncaged.best",
+      "value": 49350
+    },
+    {
+      "keyword": "Online",
+      "query": "slotuin.trade",
+      "value": 49200
+    },
+    {
+      "keyword": "Online",
+      "query": "casino online non aams 🇮🇹 www.orcalerocasino.blog",
+      "value": 46750
+    },
+    {
+      "keyword": "Online",
+      "query": "online casino 🇦🇺 casinoreceptor.sbs",
+      "value": 39250
+    },
+    {
+      "keyword": "Online",
+      "query": "online casino 🇳🇱 jeroencasino.cfd",
+      "value": 38350
+    },
+    {
+      "keyword": "Online",
+      "query": "online casino boni casinod.icu 🇩🇪",
+      "value": 37100
+    },
+    {
+      "keyword": "Online",
+      "query": "online casinos 🇦🇺 www.orcalerocasino.blog",
+      "value": 31500
+    },
+    {
+      "keyword": "Online",
+      "query": "online casino ohne oasis 🇩🇪 spieltresor.one",
+      "value": 31450
+    },
+    {
+      "keyword": "Online",
+      "query": "online casino ohne oasis 🇩🇪 www.spieltresor.one",
+      "value": 31100
+    },
+    {
+      "keyword": "Online",
+      "query": "casino ohne oasis 🇩🇪 spieltresor.one",
+      "value": 30350
+    },
+    {
+      "keyword": "Online",
+      "query": "casino utan svensk licens 🇸🇪 casinomarre.sbs",
+      "value": 29550
+    },
+    {
+      "keyword": "Online",
+      "query": "online casinos 🇩🇪 www.casinobernard.com",
+      "value": 28000
+    },
+    {
+      "keyword": "Online",
+      "query": "online casino boni 🇩🇪 uncaged.best",
+      "value": 27700
+    },
+    {
+      "keyword": "Online",
+      "query": "online casino ohne oasis 🇩🇪 www.orcalerocasino.blog",
+      "value": 3100
+    },
+    {
+      "keyword": "Online",
+      "query": "online casinos 🇬🇧 www.orcalerocasino.blog",
+      "value": 1800
+    },
+    {
+      "keyword": "Maker",
+      "query": "7ever maker",
+      "value": 17650
+    },
+    {
+      "keyword": "Maker",
+      "query": "7ever",
+      "value": 12800
+    },
+    {
+      "keyword": "Maker",
+      "query": "7ever serie maker",
+      "value": 4200
+    },
+    {
+      "keyword": "Maker",
+      "query": "taiwanese laptop maker",
+      "value": 1400
+    },
+    {
+      "keyword": "Creator",
+      "query": "content creator with dramatic makeup",
+      "value": 9600
+    },
+    {
+      "keyword": "Creator",
+      "query": "iit patna creator vs corporate salary",
+      "value": 4900
+    },
+    {
+      "keyword": "Creator",
+      "query": "ロジクール マウス mx master 4 high performance wireless mouse special creator edition mx2400ser",
+      "value": 2150
+    },
+    {
+      "keyword": "Creator",
+      "query": "content creator with dramatic makeup, perhaps",
+      "value": 2100
+    },
+    {
+      "keyword": "Creator",
+      "query": "that really stinks nyt",
+      "value": 1200
+    },
+    {
+      "keyword": "Creator",
+      "query": "creator of middle earth",
+      "value": 550
+    },
+    {
+      "keyword": "Processor",
+      "query": "food processor cyber monday",
+      "value": 900
+    },
+    {
+      "keyword": "Designer",
+      "query": "memorial designer maya",
+      "value": 10400
+    },
+    {
+      "keyword": "Designer",
+      "query": "venus of urbino",
+      "value": 2300
+    },
+    {
+      "keyword": "Designer",
+      "query": "venus of urbino painter",
+      "value": 2050
+    },
+    {
+      "keyword": "Designer",
+      "query": "designer cyber monday deals",
+      "value": 1250
+    },
+    {
+      "keyword": "Compiler",
+      "query": "まんが 匠 三代 深川 大 家族 が 連載 され てい た の は",
+      "value": 800
+    },
+    {
+      "keyword": "Analyzer",
+      "query": "growthscribe",
+      "value": 550
+    },
+    {
+      "keyword": "Evaluator",
+      "query": "coin evaluator near me",
+      "value": 12350
+    },
+    {
+      "keyword": "Evaluator",
+      "query": "property evaluator near me",
+      "value": 9350
+    },
+    {
+      "keyword": "Sender",
+      "query": "agit kabayel kampf heute",
+      "value": 12450
+    },
+    {
+      "keyword": "Sender",
+      "query": "agit kabayel kampf uhrzeit",
+      "value": 10750
+    },
+    {
+      "keyword": "Sender",
+      "query": "dfb pokal",
+      "value": 7900
+    },
+    {
+      "keyword": "Sender",
+      "query": "agit kabayel kampf live",
+      "value": 5400
+    },
+    {
+      "keyword": "Sender",
+      "query": "boxen heute",
+      "value": 4650
+    },
+    {
+      "keyword": "Sender",
+      "query": "agit kabayel vs nelson hysa",
+      "value": 3750
+    },
+    {
+      "keyword": "Sender",
+      "query": "sender coffee // emma's personal space",
+      "value": 3450
+    },
+    {
+      "keyword": "Sender",
+      "query": "agit kabayel",
+      "value": 2700
+    },
+    {
+      "keyword": "Sender",
+      "query": "boxen live heute zdf",
+      "value": 2550
+    },
+    {
+      "keyword": "Sender",
+      "query": "agit kabayel kampf sender",
+      "value": 2350
+    },
+    {
+      "keyword": "Sender",
+      "query": "agit kabayel welcher sender",
+      "value": 2350
+    },
+    {
+      "keyword": "Sender",
+      "query": "agit kabayel kampf",
+      "value": 2200
+    },
+    {
+      "keyword": "Sender",
+      "query": "agit kabayel kampf welcher sender",
+      "value": 1650
+    },
+    {
+      "keyword": "Sender",
+      "query": "agit kabayel hangi kanalda",
+      "value": 1450
+    },
+    {
+      "keyword": "Sender",
+      "query": "kabayel vs hysa",
+      "value": 1150
+    },
+    {
+      "keyword": "Receiver",
+      "query": "last wide receiver to win the heisman",
+      "value": 3600
+    },
+    {
+      "keyword": "Receiver",
+      "query": "jauan jennings",
+      "value": 3000
+    },
+    {
+      "keyword": "Receiver",
+      "query": "why did the pittsburgh steelers cut wide receiver marquez valdes-scantling",
+      "value": 2500
+    },
+    {
+      "keyword": "Receiver",
+      "query": "bryce young stats",
+      "value": 1950
+    },
+    {
+      "keyword": "Receiver",
+      "query": "bucky irving stats",
+      "value": 1600
+    },
+    {
+      "keyword": "Receiver",
+      "query": "desmond howard",
+      "value": 800
+    },
+    {
+      "keyword": "Receiver",
+      "query": "bucky irving",
+      "value": 550
+    }
+  ],
+  "summary": {
+    "configured_keywords": 51,
+    "successful_keywords": 13,
+    "failed_keywords": 38,
+    "high_rising_count": 61
+  },
+  "files": {
+    "csv": "data/20261201/daily_report_20261201.csv",
+    "json": "data/20261201/snapshot.json",
+    "history": "data/history.json",
+    "assets": [
+      "data/20261201/daily_report_20261201.csv",
+      "data/20261201/related_queries_Analyzer_20261201_140025.json",
+      "data/20261201/related_queries_Compiler_20261201_140025.json",
+      "data/20261201/related_queries_Convert_20261201_135500.json",
+      "data/20261201/related_queries_Creator_20261201_135500.json",
+      "data/20261201/related_queries_Designer_20261201_140025.json",
+      "data/20261201/related_queries_Downloader_20261201_135500.json",
+      "data/20261201/related_queries_Evaluator_20261201_140025.json",
+      "data/20261201/related_queries_Generator_20261201_135500.json",
+      "data/20261201/related_queries_Maker_20261201_135500.json",
+      "data/20261201/related_queries_Online_20261201_135500.json",
+      "data/20261201/related_queries_Processor_20261201_135500.json",
+      "data/20261201/related_queries_Receiver_20261201_140025.json",
+      "data/20261201/related_queries_Sender_20261201_140025.json"
+    ]
+  }
+}
