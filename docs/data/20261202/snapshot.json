@@ -1,0 +1,2509 @@
+{
+  "date": "20261202",
+  "generated_at": "2026-12-02 21:33:50",
+  "requested_timeframe": "last-3-d",
+  "resolved_timeframe": "2026-11-29 2026-12-02",
+  "region": "Global",
+  "source_directory": "data_20261202",
+  "snapshots": [
+    {
+      "keyword": "Maker",
+      "timestamp": "2026-12-02 21:12:58",
+      "filename": "related_queries_Maker_20261202_211258.json",
+      "top": [
+        {
+          "query": "coffee maker",
+          "value": 100
+        },
+        {
+          "query": "best coffee maker",
+          "value": 84
+        },
+        {
+          "query": "pizza maker",
+          "value": 15
+        },
+        {
+          "query": "best running shoes",
+          "value": 15
+        },
+        {
+          "query": "best hiking boots",
+          "value": 14
+        },
+        {
+          "query": "best office chair",
+          "value": 14
+        },
+        {
+          "query": "best pizza recipe",
+          "value": 14
+        },
+        {
+          "query": "best travel backpack",
+          "value": 14
+        },
+        {
+          "query": "best laptops",
+          "value": 14
+        },
+        {
+          "query": "best budget phone",
+          "value": 13
+        },
+        {
+          "query": "ice maker",
+          "value": 13
+        },
+        {
+          "query": "website maker",
+          "value": 12
+        },
+        {
+          "query": "video maker",
+          "value": 8
+        },
+        {
+          "query": "ninja",
+          "value": 4
+        },
+        {
+          "query": "ice cream maker",
+          "value": 4
+        },
+        {
+          "query": "instagram video download without water maker",
+          "value": 3
+        },
+        {
+          "query": "game maker",
+          "value": 3
+        },
+        {
+          "query": "maker world",
+          "value": 3
+        },
+        {
+          "query": "waffle maker",
+          "value": 3
+        },
+        {
+          "query": "bread maker",
+          "value": 3
+        },
+        {
+          "query": "pdf maker",
+          "value": 2
+        },
+        {
+          "query": "music maker",
+          "value": 2
+        },
+        {
+          "query": "cricut",
+          "value": 2
+        },
+        {
+          "query": "espresso maker",
+          "value": 2
+        },
+        {
+          "query": "cricut maker",
+          "value": 2
+        }
+      ],
+      "rising": [
+        {
+          "query": "7ever",
+          "value": 17700
+        },
+        {
+          "query": "maker 7ever",
+          "value": 17600
+        },
+        {
+          "query": "7ever serie maker",
+          "value": 3900
+        },
+        {
+          "query": "naim mans",
+          "value": 1850
+        },
+        {
+          "query": "makur maker",
+          "value": 200
+        },
+        {
+          "query": "citation maker",
+          "value": 100
+        },
+        {
+          "query": "maper maker",
+          "value": 70
+        },
+        {
+          "query": "bar graph maker",
+          "value": 50
+        },
+        {
+          "query": "police sketch maker",
+          "value": 50
+        },
+        {
+          "query": "the view",
+          "value": 50
+        },
+        {
+          "query": "flashcard maker",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "keyword": "Creator",
+      "timestamp": "2026-12-02 21:12:58",
+      "filename": "related_queries_Creator_20261202_211258.json",
+      "top": [
+        {
+          "query": "the creator",
+          "value": 100
+        },
+        {
+          "query": "content creator",
+          "value": 46
+        },
+        {
+          "query": "creator lego",
+          "value": 26
+        },
+        {
+          "query": "ai creator",
+          "value": 24
+        },
+        {
+          "query": "tyler the creator",
+          "value": 23
+        },
+        {
+          "query": "video creator",
+          "value": 17
+        },
+        {
+          "query": "roblox creator",
+          "value": 14
+        },
+        {
+          "query": "youtube creator",
+          "value": 12
+        },
+        {
+          "query": "tiktok creator",
+          "value": 12
+        },
+        {
+          "query": "creator studio",
+          "value": 11
+        },
+        {
+          "query": "image creator",
+          "value": 11
+        },
+        {
+          "query": "book creator",
+          "value": 9
+        },
+        {
+          "query": "ugc creator",
+          "value": 8
+        },
+        {
+          "query": "character creator",
+          "value": 8
+        },
+        {
+          "query": "creator hub",
+          "value": 7
+        },
+        {
+          "query": "google creator",
+          "value": 7
+        },
+        {
+          "query": "flashforge",
+          "value": 7
+        },
+        {
+          "query": "walmart creator",
+          "value": 7
+        },
+        {
+          "query": "digital creator",
+          "value": 7
+        },
+        {
+          "query": "pdf creator",
+          "value": 7
+        },
+        {
+          "query": "creator 5 pro",
+          "value": 6
+        },
+        {
+          "query": "flashforge creator 5",
+          "value": 6
+        },
+        {
+          "query": "app creator",
+          "value": 6
+        },
+        {
+          "query": "photo creator",
+          "value": 5
+        },
+        {
+          "query": "music creator",
+          "value": 5
+        }
+      ],
+      "rising": [
+        {
+          "query": "content creator with dramatic makeup",
+          "value": 76700
+        },
+        {
+          "query": "gunga din",
+          "value": 20600
+        },
+        {
+          "query": "gunga din term of address",
+          "value": 16250
+        },
+        {
+          "query": "road rockets of the 1960s",
+          "value": 12950
+        },
+        {
+          "query": "mikey madison",
+          "value": 12400
+        },
+        {
+          "query": "that really stinks nyt",
+          "value": 11600
+        },
+        {
+          "query": "content creator with dramatic makeup, perhaps",
+          "value": 10200
+        },
+        {
+          "query": "capital of nigeria",
+          "value": 7150
+        },
+        {
+          "query": "kantian critique",
+          "value": 6650
+        },
+        {
+          "query": "master of none aziz",
+          "value": 6400
+        },
+        {
+          "query": "he laughs in hebrew",
+          "value": 6300
+        },
+        {
+          "query": "term of address in the film gunga din",
+          "value": 5450
+        },
+        {
+          "query": "nigeria capital",
+          "value": 4700
+        },
+        {
+          "query": "that really stinks nyt crossword",
+          "value": 4650
+        },
+        {
+          "query": "content creator with dramatic makeup perhaps",
+          "value": 4500
+        },
+        {
+          "query": "iit patna creator vs corporate salary",
+          "value": 4450
+        },
+        {
+          "query": "tech giants cloud computing arm",
+          "value": 4450
+        },
+        {
+          "query": "hall of famer rod",
+          "value": 4400
+        },
+        {
+          "query": "master of none",
+          "value": 4350
+        },
+        {
+          "query": "magritte",
+          "value": 4300
+        },
+        {
+          "query": "helmet mounted camera brand",
+          "value": 3750
+        },
+        {
+          "query": "slangy greeting nyt",
+          "value": 3700
+        }
+      ]
+    },
+    {
+      "keyword": "Processor",
+      "timestamp": "2026-12-02 21:12:58",
+      "filename": "related_queries_Processor_20261202_211258.json",
+      "top": [
+        {
+          "query": "food processor",
+          "value": 100
+        },
+        {
+          "query": "intel processor",
+          "value": 48
+        },
+        {
+          "query": "intel",
+          "value": 48
+        },
+        {
+          "query": "best processor",
+          "value": 35
+        },
+        {
+          "query": "amd",
+          "value": 34
+        },
+        {
+          "query": "amd processor",
+          "value": 34
+        },
+        {
+          "query": "ryzen processor",
+          "value": 33
+        },
+        {
+          "query": "laptop",
+          "value": 29
+        },
+        {
+          "query": "ram",
+          "value": 22
+        },
+        {
+          "query": "ninja",
+          "value": 17
+        },
+        {
+          "query": "ninja processor",
+          "value": 16
+        },
+        {
+          "query": "snapdragon processor",
+          "value": 15
+        },
+        {
+          "query": "pc",
+          "value": 15
+        },
+        {
+          "query": "pc processor",
+          "value": 15
+        },
+        {
+          "query": "food processor ninja",
+          "value": 15
+        },
+        {
+          "query": "blender",
+          "value": 14
+        },
+        {
+          "query": "i5 processor",
+          "value": 14
+        },
+        {
+          "query": "blender food processor",
+          "value": 13
+        },
+        {
+          "query": "cpu",
+          "value": 11
+        },
+        {
+          "query": "cpu processor",
+          "value": 11
+        },
+        {
+          "query": "i7 processor",
+          "value": 11
+        },
+        {
+          "query": "cuisinart",
+          "value": 10
+        },
+        {
+          "query": "hp",
+          "value": 10
+        },
+        {
+          "query": "cuisinart food processor",
+          "value": 10
+        },
+        {
+          "query": "amd ryzen 5",
+          "value": 10
+        }
+      ],
+      "rising": [
+        {
+          "query": "geet fuel processor",
+          "value": 1150
+        },
+        {
+          "query": "dell alienware 15 gaming laptop amd ryzen r7 260 processor nvidia geforce rtx 5050 8 gb gddr7",
+          "value": 600
+        },
+        {
+          "query": "amd ryzen 9 9950x3d2 16-core processor",
+          "value": 250
+        },
+        {
+          "query": "best laptop under 50000 with i7 processor and 16gb ram",
+          "value": 100
+        },
+        {
+          "query": "ago film processor",
+          "value": 80
+        },
+        {
+          "query": "loan processor jobs",
+          "value": 70
+        },
+        {
+          "query": "what is a word processor",
+          "value": 50
+        },
+        {
+          "query": "data processor",
+          "value": 50
+        },
+        {
+          "query": "gestalt language processor",
+          "value": 40
+        },
+        {
+          "query": "word processor",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "keyword": "Analyzer",
+      "timestamp": "2026-12-02 21:19:48",
+      "filename": "related_queries_Analyzer_20261202_211948.json",
+      "top": [
+        {
+          "query": "trade analyzer",
+          "value": 100
+        },
+        {
+          "query": "fantasy analyzer",
+          "value": 63
+        },
+        {
+          "query": "trade analyzer fantasy",
+          "value": 57
+        },
+        {
+          "query": "fantasy football",
+          "value": 27
+        },
+        {
+          "query": "fantasy football analyzer",
+          "value": 26
+        },
+        {
+          "query": "football trade analyzer",
+          "value": 26
+        },
+        {
+          "query": "fantasy football trade analyzer",
+          "value": 25
+        },
+        {
+          "query": "spectrum analyzer",
+          "value": 16
+        },
+        {
+          "query": "ai analyzer",
+          "value": 16
+        },
+        {
+          "query": "gas analyzer",
+          "value": 11
+        },
+        {
+          "query": "wifi analyzer",
+          "value": 11
+        },
+        {
+          "query": "chess analyzer",
+          "value": 10
+        },
+        {
+          "query": "power analyzer",
+          "value": 8
+        },
+        {
+          "query": "website analyzer",
+          "value": 8
+        },
+        {
+          "query": "network analyzer",
+          "value": 8
+        },
+        {
+          "query": "logic analyzer",
+          "value": 7
+        },
+        {
+          "query": "trade analyzer nba",
+          "value": 7
+        },
+        {
+          "query": "seo analyzer",
+          "value": 7
+        },
+        {
+          "query": "trade analyzer nfl",
+          "value": 6
+        },
+        {
+          "query": "basketball trade analyzer",
+          "value": 6
+        },
+        {
+          "query": "hematology analyzer",
+          "value": 6
+        },
+        {
+          "query": "faceit",
+          "value": 6
+        },
+        {
+          "query": "faceit analyzer",
+          "value": 5
+        },
+        {
+          "query": "audio analyzer",
+          "value": 5
+        },
+        {
+          "query": "fantasy basketball trade analyzer",
+          "value": 5
+        }
+      ],
+      "rising": [
+        {
+          "query": "parker washington injury",
+          "value": 300
+        },
+        {
+          "query": "scoopbyte.com",
+          "value": 170
+        },
+        {
+          "query": "backtofrontshow.com",
+          "value": 120
+        },
+        {
+          "query": "finra fund analyzer",
+          "value": 120
+        },
+        {
+          "query": "techgarena.com",
+          "value": 110
+        },
+        {
+          "query": "balatro seed analyzer",
+          "value": 100
+        },
+        {
+          "query": "parker washington",
+          "value": 100
+        },
+        {
+          "query": "silksong save analyzer",
+          "value": 100
+        },
+        {
+          "query": "dynasty league analyzer",
+          "value": 80
+        },
+        {
+          "query": "voice pitch analyzer",
+          "value": 70
+        },
+        {
+          "query": "best golf swing analyzer app",
+          "value": 60
+        },
+        {
+          "query": "dream analyzer",
+          "value": 60
+        },
+        {
+          "query": "the analyzer twitter",
+          "value": 50
+        },
+        {
+          "query": "multiple primer analyzer",
+          "value": 50
+        },
+        {
+          "query": "fantasy basketball trade analyzer",
+          "value": 50
+        }
+      ]
+    },
+    {
+      "keyword": "Receiver",
+      "timestamp": "2026-12-02 21:19:48",
+      "filename": "related_queries_Receiver_20261202_211948.json",
+      "top": [
+        {
+          "query": "wide receiver",
+          "value": 100
+        },
+        {
+          "query": "wireless receiver",
+          "value": 64
+        },
+        {
+          "query": "bluetooth receiver",
+          "value": 60
+        },
+        {
+          "query": "av receiver",
+          "value": 47
+        },
+        {
+          "query": "receiver tv",
+          "value": 46
+        },
+        {
+          "query": "audio receiver",
+          "value": 40
+        },
+        {
+          "query": "hitch receiver",
+          "value": 37
+        },
+        {
+          "query": "usb receiver",
+          "value": 32
+        },
+        {
+          "query": "denon",
+          "value": 32
+        },
+        {
+          "query": "receiver denon",
+          "value": 31
+        },
+        {
+          "query": "yamaha receiver",
+          "value": 31
+        },
+        {
+          "query": "upper receiver",
+          "value": 31
+        },
+        {
+          "query": "yamaha",
+          "value": 31
+        },
+        {
+          "query": "stereo receiver",
+          "value": 30
+        },
+        {
+          "query": "lower receiver",
+          "value": 30
+        },
+        {
+          "query": "transmitter and receiver",
+          "value": 30
+        },
+        {
+          "query": "hdmi receiver",
+          "value": 27
+        },
+        {
+          "query": "radio receiver",
+          "value": 23
+        },
+        {
+          "query": "logitech",
+          "value": 22
+        },
+        {
+          "query": "sony receiver",
+          "value": 21
+        },
+        {
+          "query": "wide receiver nfl",
+          "value": 19
+        },
+        {
+          "query": "onkyo receiver",
+          "value": 18
+        },
+        {
+          "query": "onkyo",
+          "value": 18
+        },
+        {
+          "query": "phone receiver",
+          "value": 16
+        },
+        {
+          "query": "bluetooth audio receiver",
+          "value": 15
+        }
+      ],
+      "rising": [
+        {
+          "query": "interview crossword clue",
+          "value": 15550
+        },
+        {
+          "query": "grant crossword clue",
+          "value": 14950
+        },
+        {
+          "query": "with attention to detail crossword clue",
+          "value": 12500
+        },
+        {
+          "query": "harden crossword clue",
+          "value": 11950
+        },
+        {
+          "query": "secret crossword clue",
+          "value": 10600
+        },
+        {
+          "query": "autonomous crossword clue",
+          "value": 10350
+        },
+        {
+          "query": "malignant crossword clue",
+          "value": 6350
+        },
+        {
+          "query": "smarten crossword",
+          "value": 6100
+        },
+        {
+          "query": "in a lively manner crossword clue",
+          "value": 4150
+        },
+        {
+          "query": "contribution crossword clue",
+          "value": 3550
+        },
+        {
+          "query": "smarten crossword clue",
+          "value": 3500
+        },
+        {
+          "query": "encroach crossword clue",
+          "value": 3450
+        },
+        {
+          "query": "string instrument crossword clue",
+          "value": 2150
+        },
+        {
+          "query": "nevertheless crossword clue",
+          "value": 2000
+        },
+        {
+          "query": "in a lively manner crossword",
+          "value": 2000
+        },
+        {
+          "query": "autonomous crossword clue 11 letters",
+          "value": 1600
+        },
+        {
+          "query": "jabber crossword clue",
+          "value": 1150
+        },
+        {
+          "query": "explode crossword clue",
+          "value": 1100
+        },
+        {
+          "query": "force crossword clue",
+          "value": 1100
+        },
+        {
+          "query": "grant crossword clue 7 letters",
+          "value": 1100
+        },
+        {
+          "query": "wide receiver rankings week 13",
+          "value": 1000
+        }
+      ]
+    },
+    {
+      "keyword": "Interpreter",
+      "timestamp": "2026-12-02 21:19:48",
+      "filename": "related_queries_Interpreter_20261202_211948.json",
+      "top": [
+        {
+          "query": "the interpreter",
+          "value": 100
+        },
+        {
+          "query": "python",
+          "value": 55
+        },
+        {
+          "query": "interpreter python",
+          "value": 55
+        },
+        {
+          "query": "language interpreter",
+          "value": 53
+        },
+        {
+          "query": "what is interpreter",
+          "value": 42
+        },
+        {
+          "query": "interpreter jobs",
+          "value": 33
+        },
+        {
+          "query": "medical interpreter",
+          "value": 31
+        },
+        {
+          "query": "online interpreter",
+          "value": 26
+        },
+        {
+          "query": "compiler",
+          "value": 25
+        },
+        {
+          "query": "what is a interpreter",
+          "value": 24
+        },
+        {
+          "query": "asl interpreter",
+          "value": 24
+        },
+        {
+          "query": "asl",
+          "value": 24
+        },
+        {
+          "query": "sign language",
+          "value": 23
+        },
+        {
+          "query": "sign language interpreter",
+          "value": 22
+        },
+        {
+          "query": "court interpreter",
+          "value": 22
+        },
+        {
+          "query": "code interpreter",
+          "value": 22
+        },
+        {
+          "query": "spanish interpreter",
+          "value": 21
+        },
+        {
+          "query": "interpreter services",
+          "value": 19
+        },
+        {
+          "query": "what is an interpreter",
+          "value": 17
+        },
+        {
+          "query": "python online interpreter",
+          "value": 15
+        },
+        {
+          "query": "ai interpreter",
+          "value": 15
+        },
+        {
+          "query": "interpreter meaning",
+          "value": 15
+        },
+        {
+          "query": "interpreter job",
+          "value": 13
+        },
+        {
+          "query": "my interpreter",
+          "value": 13
+        },
+        {
+          "query": "compiler and interpreter",
+          "value": 12
+        }
+      ],
+      "rising": [
+        {
+          "query": "kreuzworträtsel",
+          "value": 29150
+        },
+        {
+          "query": "uscis interpreter form",
+          "value": 8000
+        },
+        {
+          "query": "rackspace",
+          "value": 6200
+        },
+        {
+          "query": "advent of code",
+          "value": 3750
+        },
+        {
+          "query": "sign language interpreter for wap",
+          "value": 2600
+        },
+        {
+          "query": "regex interpreter",
+          "value": 2150
+        },
+        {
+          "query": "drain cleaning",
+          "value": 1550
+        },
+        {
+          "query": "seiya suzuki interpreter",
+          "value": 1250
+        },
+        {
+          "query": "100 days of deception",
+          "value": 1000
+        },
+        {
+          "query": "html interpreter",
+          "value": 300
+        },
+        {
+          "query": "deaf interpreter",
+          "value": 80
+        },
+        {
+          "query": "what is an interpreter",
+          "value": 70
+        },
+        {
+          "query": "interpreter of maladies",
+          "value": 70
+        },
+        {
+          "query": "interpreter certification",
+          "value": 60
+        },
+        {
+          "query": "asl interpreter",
+          "value": 50
+        },
+        {
+          "query": "asl",
+          "value": 50
+        },
+        {
+          "query": "what is a interpreter",
+          "value": 50
+        },
+        {
+          "query": "spanish interpreter",
+          "value": 40
+        }
+      ]
+    }
+  ],
+  "grouped_snapshots": [
+    {
+      "name": "Translation And Creation",
+      "slug": "translation-and-creation",
+      "snapshots": [
+        {
+          "keyword": "Maker",
+          "timestamp": "2026-12-02 21:12:58",
+          "filename": "related_queries_Maker_20261202_211258.json",
+          "top": [
+            {
+              "query": "coffee maker",
+              "value": 100
+            },
+            {
+              "query": "best coffee maker",
+              "value": 84
+            },
+            {
+              "query": "pizza maker",
+              "value": 15
+            },
+            {
+              "query": "best running shoes",
+              "value": 15
+            },
+            {
+              "query": "best hiking boots",
+              "value": 14
+            },
+            {
+              "query": "best office chair",
+              "value": 14
+            },
+            {
+              "query": "best pizza recipe",
+              "value": 14
+            },
+            {
+              "query": "best travel backpack",
+              "value": 14
+            },
+            {
+              "query": "best laptops",
+              "value": 14
+            },
+            {
+              "query": "best budget phone",
+              "value": 13
+            },
+            {
+              "query": "ice maker",
+              "value": 13
+            },
+            {
+              "query": "website maker",
+              "value": 12
+            },
+            {
+              "query": "video maker",
+              "value": 8
+            },
+            {
+              "query": "ninja",
+              "value": 4
+            },
+            {
+              "query": "ice cream maker",
+              "value": 4
+            },
+            {
+              "query": "instagram video download without water maker",
+              "value": 3
+            },
+            {
+              "query": "game maker",
+              "value": 3
+            },
+            {
+              "query": "maker world",
+              "value": 3
+            },
+            {
+              "query": "waffle maker",
+              "value": 3
+            },
+            {
+              "query": "bread maker",
+              "value": 3
+            },
+            {
+              "query": "pdf maker",
+              "value": 2
+            },
+            {
+              "query": "music maker",
+              "value": 2
+            },
+            {
+              "query": "cricut",
+              "value": 2
+            },
+            {
+              "query": "espresso maker",
+              "value": 2
+            },
+            {
+              "query": "cricut maker",
+              "value": 2
+            }
+          ],
+          "rising": [
+            {
+              "query": "7ever",
+              "value": 17700
+            },
+            {
+              "query": "maker 7ever",
+              "value": 17600
+            },
+            {
+              "query": "7ever serie maker",
+              "value": 3900
+            },
+            {
+              "query": "naim mans",
+              "value": 1850
+            },
+            {
+              "query": "makur maker",
+              "value": 200
+            },
+            {
+              "query": "citation maker",
+              "value": 100
+            },
+            {
+              "query": "maper maker",
+              "value": 70
+            },
+            {
+              "query": "bar graph maker",
+              "value": 50
+            },
+            {
+              "query": "police sketch maker",
+              "value": 50
+            },
+            {
+              "query": "the view",
+              "value": 50
+            },
+            {
+              "query": "flashcard maker",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "keyword": "Creator",
+          "timestamp": "2026-12-02 21:12:58",
+          "filename": "related_queries_Creator_20261202_211258.json",
+          "top": [
+            {
+              "query": "the creator",
+              "value": 100
+            },
+            {
+              "query": "content creator",
+              "value": 46
+            },
+            {
+              "query": "creator lego",
+              "value": 26
+            },
+            {
+              "query": "ai creator",
+              "value": 24
+            },
+            {
+              "query": "tyler the creator",
+              "value": 23
+            },
+            {
+              "query": "video creator",
+              "value": 17
+            },
+            {
+              "query": "roblox creator",
+              "value": 14
+            },
+            {
+              "query": "youtube creator",
+              "value": 12
+            },
+            {
+              "query": "tiktok creator",
+              "value": 12
+            },
+            {
+              "query": "creator studio",
+              "value": 11
+            },
+            {
+              "query": "image creator",
+              "value": 11
+            },
+            {
+              "query": "book creator",
+              "value": 9
+            },
+            {
+              "query": "ugc creator",
+              "value": 8
+            },
+            {
+              "query": "character creator",
+              "value": 8
+            },
+            {
+              "query": "creator hub",
+              "value": 7
+            },
+            {
+              "query": "google creator",
+              "value": 7
+            },
+            {
+              "query": "flashforge",
+              "value": 7
+            },
+            {
+              "query": "walmart creator",
+              "value": 7
+            },
+            {
+              "query": "digital creator",
+              "value": 7
+            },
+            {
+              "query": "pdf creator",
+              "value": 7
+            },
+            {
+              "query": "creator 5 pro",
+              "value": 6
+            },
+            {
+              "query": "flashforge creator 5",
+              "value": 6
+            },
+            {
+              "query": "app creator",
+              "value": 6
+            },
+            {
+              "query": "photo creator",
+              "value": 5
+            },
+            {
+              "query": "music creator",
+              "value": 5
+            }
+          ],
+          "rising": [
+            {
+              "query": "content creator with dramatic makeup",
+              "value": 76700
+            },
+            {
+              "query": "gunga din",
+              "value": 20600
+            },
+            {
+              "query": "gunga din term of address",
+              "value": 16250
+            },
+            {
+              "query": "road rockets of the 1960s",
+              "value": 12950
+            },
+            {
+              "query": "mikey madison",
+              "value": 12400
+            },
+            {
+              "query": "that really stinks nyt",
+              "value": 11600
+            },
+            {
+              "query": "content creator with dramatic makeup, perhaps",
+              "value": 10200
+            },
+            {
+              "query": "capital of nigeria",
+              "value": 7150
+            },
+            {
+              "query": "kantian critique",
+              "value": 6650
+            },
+            {
+              "query": "master of none aziz",
+              "value": 6400
+            },
+            {
+              "query": "he laughs in hebrew",
+              "value": 6300
+            },
+            {
+              "query": "term of address in the film gunga din",
+              "value": 5450
+            },
+            {
+              "query": "nigeria capital",
+              "value": 4700
+            },
+            {
+              "query": "that really stinks nyt crossword",
+              "value": 4650
+            },
+            {
+              "query": "content creator with dramatic makeup perhaps",
+              "value": 4500
+            },
+            {
+              "query": "iit patna creator vs corporate salary",
+              "value": 4450
+            },
+            {
+              "query": "tech giants cloud computing arm",
+              "value": 4450
+            },
+            {
+              "query": "hall of famer rod",
+              "value": 4400
+            },
+            {
+              "query": "master of none",
+              "value": 4350
+            },
+            {
+              "query": "magritte",
+              "value": 4300
+            },
+            {
+              "query": "helmet mounted camera brand",
+              "value": 3750
+            },
+            {
+              "query": "slangy greeting nyt",
+              "value": 3700
+            }
+          ]
+        },
+        {
+          "keyword": "Processor",
+          "timestamp": "2026-12-02 21:12:58",
+          "filename": "related_queries_Processor_20261202_211258.json",
+          "top": [
+            {
+              "query": "food processor",
+              "value": 100
+            },
+            {
+              "query": "intel processor",
+              "value": 48
+            },
+            {
+              "query": "intel",
+              "value": 48
+            },
+            {
+              "query": "best processor",
+              "value": 35
+            },
+            {
+              "query": "amd",
+              "value": 34
+            },
+            {
+              "query": "amd processor",
+              "value": 34
+            },
+            {
+              "query": "ryzen processor",
+              "value": 33
+            },
+            {
+              "query": "laptop",
+              "value": 29
+            },
+            {
+              "query": "ram",
+              "value": 22
+            },
+            {
+              "query": "ninja",
+              "value": 17
+            },
+            {
+              "query": "ninja processor",
+              "value": 16
+            },
+            {
+              "query": "snapdragon processor",
+              "value": 15
+            },
+            {
+              "query": "pc",
+              "value": 15
+            },
+            {
+              "query": "pc processor",
+              "value": 15
+            },
+            {
+              "query": "food processor ninja",
+              "value": 15
+            },
+            {
+              "query": "blender",
+              "value": 14
+            },
+            {
+              "query": "i5 processor",
+              "value": 14
+            },
+            {
+              "query": "blender food processor",
+              "value": 13
+            },
+            {
+              "query": "cpu",
+              "value": 11
+            },
+            {
+              "query": "cpu processor",
+              "value": 11
+            },
+            {
+              "query": "i7 processor",
+              "value": 11
+            },
+            {
+              "query": "cuisinart",
+              "value": 10
+            },
+            {
+              "query": "hp",
+              "value": 10
+            },
+            {
+              "query": "cuisinart food processor",
+              "value": 10
+            },
+            {
+              "query": "amd ryzen 5",
+              "value": 10
+            }
+          ],
+          "rising": [
+            {
+              "query": "geet fuel processor",
+              "value": 1150
+            },
+            {
+              "query": "dell alienware 15 gaming laptop amd ryzen r7 260 processor nvidia geforce rtx 5050 8 gb gddr7",
+              "value": 600
+            },
+            {
+              "query": "amd ryzen 9 9950x3d2 16-core processor",
+              "value": 250
+            },
+            {
+              "query": "best laptop under 50000 with i7 processor and 16gb ram",
+              "value": 100
+            },
+            {
+              "query": "ago film processor",
+              "value": 80
+            },
+            {
+              "query": "loan processor jobs",
+              "value": 70
+            },
+            {
+              "query": "what is a word processor",
+              "value": 50
+            },
+            {
+              "query": "data processor",
+              "value": 50
+            },
+            {
+              "query": "gestalt language processor",
+              "value": 40
+            },
+            {
+              "query": "word processor",
+              "value": 40
+            }
+          ]
+        }
+      ],
+      "missing_keywords": [
+        "Translator",
+        "Generator",
+        "Example",
+        "Convert",
+        "Online",
+        "Downloader",
+        "Editor"
+      ],
+      "configured_keywords": 10,
+      "successful_keywords": 3
+    },
+    {
+      "name": "Design And Delivery",
+      "slug": "design-and-delivery",
+      "snapshots": [
+        {
+          "keyword": "Analyzer",
+          "timestamp": "2026-12-02 21:19:48",
+          "filename": "related_queries_Analyzer_20261202_211948.json",
+          "top": [
+            {
+              "query": "trade analyzer",
+              "value": 100
+            },
+            {
+              "query": "fantasy analyzer",
+              "value": 63
+            },
+            {
+              "query": "trade analyzer fantasy",
+              "value": 57
+            },
+            {
+              "query": "fantasy football",
+              "value": 27
+            },
+            {
+              "query": "fantasy football analyzer",
+              "value": 26
+            },
+            {
+              "query": "football trade analyzer",
+              "value": 26
+            },
+            {
+              "query": "fantasy football trade analyzer",
+              "value": 25
+            },
+            {
+              "query": "spectrum analyzer",
+              "value": 16
+            },
+            {
+              "query": "ai analyzer",
+              "value": 16
+            },
+            {
+              "query": "gas analyzer",
+              "value": 11
+            },
+            {
+              "query": "wifi analyzer",
+              "value": 11
+            },
+            {
+              "query": "chess analyzer",
+              "value": 10
+            },
+            {
+              "query": "power analyzer",
+              "value": 8
+            },
+            {
+              "query": "website analyzer",
+              "value": 8
+            },
+            {
+              "query": "network analyzer",
+              "value": 8
+            },
+            {
+              "query": "logic analyzer",
+              "value": 7
+            },
+            {
+              "query": "trade analyzer nba",
+              "value": 7
+            },
+            {
+              "query": "seo analyzer",
+              "value": 7
+            },
+            {
+              "query": "trade analyzer nfl",
+              "value": 6
+            },
+            {
+              "query": "basketball trade analyzer",
+              "value": 6
+            },
+            {
+              "query": "hematology analyzer",
+              "value": 6
+            },
+            {
+              "query": "faceit",
+              "value": 6
+            },
+            {
+              "query": "faceit analyzer",
+              "value": 5
+            },
+            {
+              "query": "audio analyzer",
+              "value": 5
+            },
+            {
+              "query": "fantasy basketball trade analyzer",
+              "value": 5
+            }
+          ],
+          "rising": [
+            {
+              "query": "parker washington injury",
+              "value": 300
+            },
+            {
+              "query": "scoopbyte.com",
+              "value": 170
+            },
+            {
+              "query": "backtofrontshow.com",
+              "value": 120
+            },
+            {
+              "query": "finra fund analyzer",
+              "value": 120
+            },
+            {
+              "query": "techgarena.com",
+              "value": 110
+            },
+            {
+              "query": "balatro seed analyzer",
+              "value": 100
+            },
+            {
+              "query": "parker washington",
+              "value": 100
+            },
+            {
+              "query": "silksong save analyzer",
+              "value": 100
+            },
+            {
+              "query": "dynasty league analyzer",
+              "value": 80
+            },
+            {
+              "query": "voice pitch analyzer",
+              "value": 70
+            },
+            {
+              "query": "best golf swing analyzer app",
+              "value": 60
+            },
+            {
+              "query": "dream analyzer",
+              "value": 60
+            },
+            {
+              "query": "the analyzer twitter",
+              "value": 50
+            },
+            {
+              "query": "multiple primer analyzer",
+              "value": 50
+            },
+            {
+              "query": "fantasy basketball trade analyzer",
+              "value": 50
+            }
+          ]
+        },
+        {
+          "keyword": "Receiver",
+          "timestamp": "2026-12-02 21:19:48",
+          "filename": "related_queries_Receiver_20261202_211948.json",
+          "top": [
+            {
+              "query": "wide receiver",
+              "value": 100
+            },
+            {
+              "query": "wireless receiver",
+              "value": 64
+            },
+            {
+              "query": "bluetooth receiver",
+              "value": 60
+            },
+            {
+              "query": "av receiver",
+              "value": 47
+            },
+            {
+              "query": "receiver tv",
+              "value": 46
+            },
+            {
+              "query": "audio receiver",
+              "value": 40
+            },
+            {
+              "query": "hitch receiver",
+              "value": 37
+            },
+            {
+              "query": "usb receiver",
+              "value": 32
+            },
+            {
+              "query": "denon",
+              "value": 32
+            },
+            {
+              "query": "receiver denon",
+              "value": 31
+            },
+            {
+              "query": "yamaha receiver",
+              "value": 31
+            },
+            {
+              "query": "upper receiver",
+              "value": 31
+            },
+            {
+              "query": "yamaha",
+              "value": 31
+            },
+            {
+              "query": "stereo receiver",
+              "value": 30
+            },
+            {
+              "query": "lower receiver",
+              "value": 30
+            },
+            {
+              "query": "transmitter and receiver",
+              "value": 30
+            },
+            {
+              "query": "hdmi receiver",
+              "value": 27
+            },
+            {
+              "query": "radio receiver",
+              "value": 23
+            },
+            {
+              "query": "logitech",
+              "value": 22
+            },
+            {
+              "query": "sony receiver",
+              "value": 21
+            },
+            {
+              "query": "wide receiver nfl",
+              "value": 19
+            },
+            {
+              "query": "onkyo receiver",
+              "value": 18
+            },
+            {
+              "query": "onkyo",
+              "value": 18
+            },
+            {
+              "query": "phone receiver",
+              "value": 16
+            },
+            {
+              "query": "bluetooth audio receiver",
+              "value": 15
+            }
+          ],
+          "rising": [
+            {
+              "query": "interview crossword clue",
+              "value": 15550
+            },
+            {
+              "query": "grant crossword clue",
+              "value": 14950
+            },
+            {
+              "query": "with attention to detail crossword clue",
+              "value": 12500
+            },
+            {
+              "query": "harden crossword clue",
+              "value": 11950
+            },
+            {
+              "query": "secret crossword clue",
+              "value": 10600
+            },
+            {
+              "query": "autonomous crossword clue",
+              "value": 10350
+            },
+            {
+              "query": "malignant crossword clue",
+              "value": 6350
+            },
+            {
+              "query": "smarten crossword",
+              "value": 6100
+            },
+            {
+              "query": "in a lively manner crossword clue",
+              "value": 4150
+            },
+            {
+              "query": "contribution crossword clue",
+              "value": 3550
+            },
+            {
+              "query": "smarten crossword clue",
+              "value": 3500
+            },
+            {
+              "query": "encroach crossword clue",
+              "value": 3450
+            },
+            {
+              "query": "string instrument crossword clue",
+              "value": 2150
+            },
+            {
+              "query": "nevertheless crossword clue",
+              "value": 2000
+            },
+            {
+              "query": "in a lively manner crossword",
+              "value": 2000
+            },
+            {
+              "query": "autonomous crossword clue 11 letters",
+              "value": 1600
+            },
+            {
+              "query": "jabber crossword clue",
+              "value": 1150
+            },
+            {
+              "query": "explode crossword clue",
+              "value": 1100
+            },
+            {
+              "query": "force crossword clue",
+              "value": 1100
+            },
+            {
+              "query": "grant crossword clue 7 letters",
+              "value": 1100
+            },
+            {
+              "query": "wide receiver rankings week 13",
+              "value": 1000
+            }
+          ]
+        },
+        {
+          "keyword": "Interpreter",
+          "timestamp": "2026-12-02 21:19:48",
+          "filename": "related_queries_Interpreter_20261202_211948.json",
+          "top": [
+            {
+              "query": "the interpreter",
+              "value": 100
+            },
+            {
+              "query": "python",
+              "value": 55
+            },
+            {
+              "query": "interpreter python",
+              "value": 55
+            },
+            {
+              "query": "language interpreter",
+              "value": 53
+            },
+            {
+              "query": "what is interpreter",
+              "value": 42
+            },
+            {
+              "query": "interpreter jobs",
+              "value": 33
+            },
+            {
+              "query": "medical interpreter",
+              "value": 31
+            },
+            {
+              "query": "online interpreter",
+              "value": 26
+            },
+            {
+              "query": "compiler",
+              "value": 25
+            },
+            {
+              "query": "what is a interpreter",
+              "value": 24
+            },
+            {
+              "query": "asl interpreter",
+              "value": 24
+            },
+            {
+              "query": "asl",
+              "value": 24
+            },
+            {
+              "query": "sign language",
+              "value": 23
+            },
+            {
+              "query": "sign language interpreter",
+              "value": 22
+            },
+            {
+              "query": "court interpreter",
+              "value": 22
+            },
+            {
+              "query": "code interpreter",
+              "value": 22
+            },
+            {
+              "query": "spanish interpreter",
+              "value": 21
+            },
+            {
+              "query": "interpreter services",
+              "value": 19
+            },
+            {
+              "query": "what is an interpreter",
+              "value": 17
+            },
+            {
+              "query": "python online interpreter",
+              "value": 15
+            },
+            {
+              "query": "ai interpreter",
+              "value": 15
+            },
+            {
+              "query": "interpreter meaning",
+              "value": 15
+            },
+            {
+              "query": "interpreter job",
+              "value": 13
+            },
+            {
+              "query": "my interpreter",
+              "value": 13
+            },
+            {
+              "query": "compiler and interpreter",
+              "value": 12
+            }
+          ],
+          "rising": [
+            {
+              "query": "kreuzworträtsel",
+              "value": 29150
+            },
+            {
+              "query": "uscis interpreter form",
+              "value": 8000
+            },
+            {
+              "query": "rackspace",
+              "value": 6200
+            },
+            {
+              "query": "advent of code",
+              "value": 3750
+            },
+            {
+              "query": "sign language interpreter for wap",
+              "value": 2600
+            },
+            {
+              "query": "regex interpreter",
+              "value": 2150
+            },
+            {
+              "query": "drain cleaning",
+              "value": 1550
+            },
+            {
+              "query": "seiya suzuki interpreter",
+              "value": 1250
+            },
+            {
+              "query": "100 days of deception",
+              "value": 1000
+            },
+            {
+              "query": "html interpreter",
+              "value": 300
+            },
+            {
+              "query": "deaf interpreter",
+              "value": 80
+            },
+            {
+              "query": "what is an interpreter",
+              "value": 70
+            },
+            {
+              "query": "interpreter of maladies",
+              "value": 70
+            },
+            {
+              "query": "interpreter certification",
+              "value": 60
+            },
+            {
+              "query": "asl interpreter",
+              "value": 50
+            },
+            {
+              "query": "asl",
+              "value": 50
+            },
+            {
+              "query": "what is a interpreter",
+              "value": 50
+            },
+            {
+              "query": "spanish interpreter",
+              "value": 40
+            }
+          ]
+        }
+      ],
+      "missing_keywords": [
+        "Designer",
+        "Compiler",
+        "Evaluator",
+        "Sender",
+        "Uploader",
+        "Calculator",
+        "Sample"
+      ],
+      "configured_keywords": 10,
+      "successful_keywords": 3
+    },
+    {
+      "name": "Templates And Discovery",
+      "slug": "templates-and-discovery",
+      "snapshots": [],
+      "missing_keywords": [
+        "Template",
+        "Format",
+        "Builder",
+        "Scheme",
+        "Pattern",
+        "Checker",
+        "Detector",
+        "Scraper",
+        "Manager",
+        "Explorer"
+      ],
+      "configured_keywords": 10,
+      "successful_keywords": 0
+    },
+    {
+      "name": "Planning And Tracking",
+      "slug": "planning-and-tracking",
+      "snapshots": [],
+      "missing_keywords": [
+        "Dashboard",
+        "Planner",
+        "Tracker",
+        "Recorder",
+        "Optimizer"
+      ],
+      "configured_keywords": 5,
+      "successful_keywords": 0
+    },
+    {
+      "name": "Automation And Monitoring",
+      "slug": "automation-and-monitoring",
+      "snapshots": [],
+      "missing_keywords": [
+        "Scheduler",
+        "Converter",
+        "Viewer",
+        "Extractor",
+        "Monitor",
+        "Notifier",
+        "Verifier",
+        "Simulator",
+        "Assistant",
+        "Constructor"
+      ],
+      "configured_keywords": 10,
+      "successful_keywords": 0
+    },
+    {
+      "name": "Navigation And Response",
+      "slug": "navigation-and-response",
+      "snapshots": [],
+      "missing_keywords": [
+        "Comparator",
+        "Navigator",
+        "Syncer",
+        "Connector",
+        "Cataloger",
+        "Responder"
+      ],
+      "configured_keywords": 6,
+      "successful_keywords": 0
+    }
+  ],
+  "high_rising_trends": [
+    {
+      "keyword": "Maker",
+      "query": "7ever",
+      "value": 17700
+    },
+    {
+      "keyword": "Maker",
+      "query": "maker 7ever",
+      "value": 17600
+    },
+    {
+      "keyword": "Maker",
+      "query": "7ever serie maker",
+      "value": 3900
+    },
+    {
+      "keyword": "Maker",
+      "query": "naim mans",
+      "value": 1850
+    },
+    {
+      "keyword": "Creator",
+      "query": "content creator with dramatic makeup",
+      "value": 76700
+    },
+    {
+      "keyword": "Creator",
+      "query": "gunga din",
+      "value": 20600
+    },
+    {
+      "keyword": "Creator",
+      "query": "gunga din term of address",
+      "value": 16250
+    },
+    {
+      "keyword": "Creator",
+      "query": "road rockets of the 1960s",
+      "value": 12950
+    },
+    {
+      "keyword": "Creator",
+      "query": "mikey madison",
+      "value": 12400
+    },
+    {
+      "keyword": "Creator",
+      "query": "that really stinks nyt",
+      "value": 11600
+    },
+    {
+      "keyword": "Creator",
+      "query": "content creator with dramatic makeup, perhaps",
+      "value": 10200
+    },
+    {
+      "keyword": "Creator",
+      "query": "capital of nigeria",
+      "value": 7150
+    },
+    {
+      "keyword": "Creator",
+      "query": "kantian critique",
+      "value": 6650
+    },
+    {
+      "keyword": "Creator",
+      "query": "master of none aziz",
+      "value": 6400
+    },
+    {
+      "keyword": "Creator",
+      "query": "he laughs in hebrew",
+      "value": 6300
+    },
+    {
+      "keyword": "Creator",
+      "query": "term of address in the film gunga din",
+      "value": 5450
+    },
+    {
+      "keyword": "Creator",
+      "query": "nigeria capital",
+      "value": 4700
+    },
+    {
+      "keyword": "Creator",
+      "query": "that really stinks nyt crossword",
+      "value": 4650
+    },
+    {
+      "keyword": "Creator",
+      "query": "content creator with dramatic makeup perhaps",
+      "value": 4500
+    },
+    {
+      "keyword": "Creator",
+      "query": "iit patna creator vs corporate salary",
+      "value": 4450
+    },
+    {
+      "keyword": "Creator",
+      "query": "tech giants cloud computing arm",
+      "value": 4450
+    },
+    {
+      "keyword": "Creator",
+      "query": "hall of famer rod",
+      "value": 4400
+    },
+    {
+      "keyword": "Creator",
+      "query": "master of none",
+      "value": 4350
+    },
+    {
+      "keyword": "Creator",
+      "query": "magritte",
+      "value": 4300
+    },
+    {
+      "keyword": "Creator",
+      "query": "helmet mounted camera brand",
+      "value": 3750
+    },
+    {
+      "keyword": "Creator",
+      "query": "slangy greeting nyt",
+      "value": 3700
+    },
+    {
+      "keyword": "Processor",
+      "query": "geet fuel processor",
+      "value": 1150
+    },
+    {
+      "keyword": "Processor",
+      "query": "dell alienware 15 gaming laptop amd ryzen r7 260 processor nvidia geforce rtx 5050 8 gb gddr7",
+      "value": 600
+    },
+    {
+      "keyword": "Receiver",
+      "query": "interview crossword clue",
+      "value": 15550
+    },
+    {
+      "keyword": "Receiver",
+      "query": "grant crossword clue",
+      "value": 14950
+    },
+    {
+      "keyword": "Receiver",
+      "query": "with attention to detail crossword clue",
+      "value": 12500
+    },
+    {
+      "keyword": "Receiver",
+      "query": "harden crossword clue",
+      "value": 11950
+    },
+    {
+      "keyword": "Receiver",
+      "query": "secret crossword clue",
+      "value": 10600
+    },
+    {
+      "keyword": "Receiver",
+      "query": "autonomous crossword clue",
+      "value": 10350
+    },
+    {
+      "keyword": "Receiver",
+      "query": "malignant crossword clue",
+      "value": 6350
+    },
+    {
+      "keyword": "Receiver",
+      "query": "smarten crossword",
+      "value": 6100
+    },
+    {
+      "keyword": "Receiver",
+      "query": "in a lively manner crossword clue",
+      "value": 4150
+    },
+    {
+      "keyword": "Receiver",
+      "query": "contribution crossword clue",
+      "value": 3550
+    },
+    {
+      "keyword": "Receiver",
+      "query": "smarten crossword clue",
+      "value": 3500
+    },
+    {
+      "keyword": "Receiver",
+      "query": "encroach crossword clue",
+      "value": 3450
+    },
+    {
+      "keyword": "Receiver",
+      "query": "string instrument crossword clue",
+      "value": 2150
+    },
+    {
+      "keyword": "Receiver",
+      "query": "nevertheless crossword clue",
+      "value": 2000
+    },
+    {
+      "keyword": "Receiver",
+      "query": "in a lively manner crossword",
+      "value": 2000
+    },
+    {
+      "keyword": "Receiver",
+      "query": "autonomous crossword clue 11 letters",
+      "value": 1600
+    },
+    {
+      "keyword": "Receiver",
+      "query": "jabber crossword clue",
+      "value": 1150
+    },
+    {
+      "keyword": "Receiver",
+      "query": "explode crossword clue",
+      "value": 1100
+    },
+    {
+      "keyword": "Receiver",
+      "query": "force crossword clue",
+      "value": 1100
+    },
+    {
+      "keyword": "Receiver",
+      "query": "grant crossword clue 7 letters",
+      "value": 1100
+    },
+    {
+      "keyword": "Receiver",
+      "query": "wide receiver rankings week 13",
+      "value": 1000
+    },
+    {
+      "keyword": "Interpreter",
+      "query": "kreuzworträtsel",
+      "value": 29150
+    },
+    {
+      "keyword": "Interpreter",
+      "query": "uscis interpreter form",
+      "value": 8000
+    },
+    {
+      "keyword": "Interpreter",
+      "query": "rackspace",
+      "value": 6200
+    },
+    {
+      "keyword": "Interpreter",
+      "query": "advent of code",
+      "value": 3750
+    },
+    {
+      "keyword": "Interpreter",
+      "query": "sign language interpreter for wap",
+      "value": 2600
+    },
+    {
+      "keyword": "Interpreter",
+      "query": "regex interpreter",
+      "value": 2150
+    },
+    {
+      "keyword": "Interpreter",
+      "query": "drain cleaning",
+      "value": 1550
+    },
+    {
+      "keyword": "Interpreter",
+      "query": "seiya suzuki interpreter",
+      "value": 1250
+    },
+    {
+      "keyword": "Interpreter",
+      "query": "100 days of deception",
+      "value": 1000
+    }
+  ],
+  "summary": {
+    "configured_keywords": 51,
+    "successful_keywords": 6,
+    "failed_keywords": 45,
+    "high_rising_count": 58
+  },
+  "files": {
+    "csv": "data/20261202/daily_report_20261202.csv",
+    "json": "data/20261202/snapshot.json",
+    "history": "data/history.json",
+    "assets": [
+      "data/20261202/daily_report_20261202.csv",
+      "data/20261202/related_queries_Analyzer_20261202_211948.json",
+      "data/20261202/related_queries_Creator_20261202_211258.json",
+      "data/20261202/related_queries_Interpreter_20261202_211948.json",
+      "data/20261202/related_queries_Maker_20261202_211258.json",
+      "data/20261202/related_queries_Processor_20261202_211258.json",
+      "data/20261202/related_queries_Receiver_20261202_211948.json"
+    ]
+  }
+}
