@@ -1,0 +1,817 @@
+{
+  "date": "20261204",
+  "generated_at": "2026-12-04 01:46:15",
+  "requested_timeframe": "last-3-d",
+  "resolved_timeframe": "2026-12-01 2026-12-04",
+  "region": "Global",
+  "source_directory": "data_20261204",
+  "snapshots": [
+    {
+      "keyword": "Analyzer",
+      "timestamp": "2026-12-04 01:32:37",
+      "filename": "related_queries_Analyzer_20261204_013237.json",
+      "top": [
+        {
+          "query": "trade analyzer",
+          "value": 100
+        },
+        {
+          "query": "trade",
+          "value": 100
+        },
+        {
+          "query": "fantasy analyzer",
+          "value": 64
+        },
+        {
+          "query": "fantasy trade analyzer",
+          "value": 63
+        },
+        {
+          "query": "trade analyzer fantasy football",
+          "value": 27
+        },
+        {
+          "query": "football trade analyzer",
+          "value": 27
+        },
+        {
+          "query": "fantasy football",
+          "value": 26
+        },
+        {
+          "query": "spectrum analyzer",
+          "value": 16
+        },
+        {
+          "query": "ai analyzer",
+          "value": 14
+        },
+        {
+          "query": "gas analyzer",
+          "value": 11
+        },
+        {
+          "query": "wifi analyzer",
+          "value": 9
+        },
+        {
+          "query": "chess analyzer",
+          "value": 9
+        },
+        {
+          "query": "power analyzer",
+          "value": 8
+        },
+        {
+          "query": "network analyzer",
+          "value": 8
+        },
+        {
+          "query": "logic analyzer",
+          "value": 7
+        },
+        {
+          "query": "website analyzer",
+          "value": 6
+        },
+        {
+          "query": "nfl trade analyzer",
+          "value": 6
+        },
+        {
+          "query": "nba trade analyzer",
+          "value": 6
+        },
+        {
+          "query": "hematology analyzer",
+          "value": 6
+        },
+        {
+          "query": "seo analyzer",
+          "value": 5
+        },
+        {
+          "query": "moisture analyzer",
+          "value": 5
+        },
+        {
+          "query": "basketball trade analyzer",
+          "value": 5
+        },
+        {
+          "query": "header analyzer",
+          "value": 5
+        },
+        {
+          "query": "log analyzer",
+          "value": 5
+        },
+        {
+          "query": "trade analyzer fantasy basketball",
+          "value": 5
+        }
+      ],
+      "rising": [
+        {
+          "query": "scoopbyte.com",
+          "value": 11650
+        },
+        {
+          "query": "rec0ded88",
+          "value": 8300
+        },
+        {
+          "query": "tts vibes",
+          "value": 4950
+        },
+        {
+          "query": "trade analyzer fantasy football",
+          "value": 60
+        },
+        {
+          "query": "football trade analyzer",
+          "value": 60
+        },
+        {
+          "query": "fantasy football",
+          "value": 40
+        },
+        {
+          "query": "fantasy trade analyzer",
+          "value": 40
+        },
+        {
+          "query": "fantasy analyzer",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "keyword": "Sender",
+      "timestamp": "2026-12-04 01:32:37",
+      "filename": "related_queries_Sender_20261204_013237.json",
+      "top": [
+        {
+          "query": "email sender",
+          "value": 100
+        },
+        {
+          "query": "tv sender",
+          "value": 68
+        },
+        {
+          "query": "return to sender",
+          "value": 66
+        },
+        {
+          "query": "message sender",
+          "value": 55
+        },
+        {
+          "query": "send",
+          "value": 37
+        },
+        {
+          "query": "one sender",
+          "value": 37
+        },
+        {
+          "query": "sender whatsapp",
+          "value": 30
+        },
+        {
+          "query": "back to sender",
+          "value": 27
+        },
+        {
+          "query": "fuel sender",
+          "value": 26
+        },
+        {
+          "query": "radio sender",
+          "value": 25
+        },
+        {
+          "query": "sender app",
+          "value": 22
+        },
+        {
+          "query": "med sender",
+          "value": 19
+        },
+        {
+          "query": "fernsehprogramm heute",
+          "value": 18
+        },
+        {
+          "query": "fernsehprogramm heute alle sender",
+          "value": 17
+        },
+        {
+          "query": "sms sender",
+          "value": 17
+        },
+        {
+          "query": "file sender",
+          "value": 15
+        },
+        {
+          "query": "return the sender",
+          "value": 15
+        },
+        {
+          "query": "fernsehprogramm heute 20.15 alle sender",
+          "value": 14
+        },
+        {
+          "query": "how to return to sender",
+          "value": 14
+        },
+        {
+          "query": "fernsehprogramm heute abend",
+          "value": 14
+        },
+        {
+          "query": "fernsehprogramm heute abend alle sender",
+          "value": 14
+        },
+        {
+          "query": "sender meaning",
+          "value": 13
+        },
+        {
+          "query": "fernsehprogramm heute abend 20.15 alle sender",
+          "value": 12
+        },
+        {
+          "query": "ard",
+          "value": 12
+        },
+        {
+          "query": "order sender",
+          "value": 11
+        }
+      ],
+      "rising": [
+        {
+          "query": "hvem sender fck i dag",
+          "value": 2200
+        },
+        {
+          "query": "welcher sender überträgt heute dfb pokal",
+          "value": 1550
+        },
+        {
+          "query": "dfb pokal sender",
+          "value": 1050
+        },
+        {
+          "query": "raul sender",
+          "value": 950
+        },
+        {
+          "query": "poop sender",
+          "value": 950
+        },
+        {
+          "query": "pokemon center",
+          "value": 800
+        },
+        {
+          "query": "bayern hertha",
+          "value": 650
+        },
+        {
+          "query": "bayern hertha welcher sender",
+          "value": 600
+        },
+        {
+          "query": "rtv sender",
+          "value": 450
+        },
+        {
+          "query": "rtl live",
+          "value": 400
+        },
+        {
+          "query": "welcher sender überträgt heute fußball",
+          "value": 300
+        },
+        {
+          "query": "if you forward an email does the original sender know",
+          "value": 250
+        },
+        {
+          "query": "where to write sender address on envelope",
+          "value": 250
+        },
+        {
+          "query": "vcast sender",
+          "value": 200
+        },
+        {
+          "query": "mailchimp",
+          "value": 180
+        },
+        {
+          "query": "email sender",
+          "value": 40
+        }
+      ]
+    }
+  ],
+  "grouped_snapshots": [
+    {
+      "name": "Translation And Creation",
+      "slug": "translation-and-creation",
+      "snapshots": [],
+      "missing_keywords": [
+        "Translator",
+        "Generator",
+        "Example",
+        "Convert",
+        "Online",
+        "Downloader",
+        "Maker",
+        "Creator",
+        "Editor",
+        "Processor"
+      ],
+      "configured_keywords": 10,
+      "successful_keywords": 0
+    },
+    {
+      "name": "Design And Delivery",
+      "slug": "design-and-delivery",
+      "snapshots": [
+        {
+          "keyword": "Analyzer",
+          "timestamp": "2026-12-04 01:32:37",
+          "filename": "related_queries_Analyzer_20261204_013237.json",
+          "top": [
+            {
+              "query": "trade analyzer",
+              "value": 100
+            },
+            {
+              "query": "trade",
+              "value": 100
+            },
+            {
+              "query": "fantasy analyzer",
+              "value": 64
+            },
+            {
+              "query": "fantasy trade analyzer",
+              "value": 63
+            },
+            {
+              "query": "trade analyzer fantasy football",
+              "value": 27
+            },
+            {
+              "query": "football trade analyzer",
+              "value": 27
+            },
+            {
+              "query": "fantasy football",
+              "value": 26
+            },
+            {
+              "query": "spectrum analyzer",
+              "value": 16
+            },
+            {
+              "query": "ai analyzer",
+              "value": 14
+            },
+            {
+              "query": "gas analyzer",
+              "value": 11
+            },
+            {
+              "query": "wifi analyzer",
+              "value": 9
+            },
+            {
+              "query": "chess analyzer",
+              "value": 9
+            },
+            {
+              "query": "power analyzer",
+              "value": 8
+            },
+            {
+              "query": "network analyzer",
+              "value": 8
+            },
+            {
+              "query": "logic analyzer",
+              "value": 7
+            },
+            {
+              "query": "website analyzer",
+              "value": 6
+            },
+            {
+              "query": "nfl trade analyzer",
+              "value": 6
+            },
+            {
+              "query": "nba trade analyzer",
+              "value": 6
+            },
+            {
+              "query": "hematology analyzer",
+              "value": 6
+            },
+            {
+              "query": "seo analyzer",
+              "value": 5
+            },
+            {
+              "query": "moisture analyzer",
+              "value": 5
+            },
+            {
+              "query": "basketball trade analyzer",
+              "value": 5
+            },
+            {
+              "query": "header analyzer",
+              "value": 5
+            },
+            {
+              "query": "log analyzer",
+              "value": 5
+            },
+            {
+              "query": "trade analyzer fantasy basketball",
+              "value": 5
+            }
+          ],
+          "rising": [
+            {
+              "query": "scoopbyte.com",
+              "value": 11650
+            },
+            {
+              "query": "rec0ded88",
+              "value": 8300
+            },
+            {
+              "query": "tts vibes",
+              "value": 4950
+            },
+            {
+              "query": "trade analyzer fantasy football",
+              "value": 60
+            },
+            {
+              "query": "football trade analyzer",
+              "value": 60
+            },
+            {
+              "query": "fantasy football",
+              "value": 40
+            },
+            {
+              "query": "fantasy trade analyzer",
+              "value": 40
+            },
+            {
+              "query": "fantasy analyzer",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "keyword": "Sender",
+          "timestamp": "2026-12-04 01:32:37",
+          "filename": "related_queries_Sender_20261204_013237.json",
+          "top": [
+            {
+              "query": "email sender",
+              "value": 100
+            },
+            {
+              "query": "tv sender",
+              "value": 68
+            },
+            {
+              "query": "return to sender",
+              "value": 66
+            },
+            {
+              "query": "message sender",
+              "value": 55
+            },
+            {
+              "query": "send",
+              "value": 37
+            },
+            {
+              "query": "one sender",
+              "value": 37
+            },
+            {
+              "query": "sender whatsapp",
+              "value": 30
+            },
+            {
+              "query": "back to sender",
+              "value": 27
+            },
+            {
+              "query": "fuel sender",
+              "value": 26
+            },
+            {
+              "query": "radio sender",
+              "value": 25
+            },
+            {
+              "query": "sender app",
+              "value": 22
+            },
+            {
+              "query": "med sender",
+              "value": 19
+            },
+            {
+              "query": "fernsehprogramm heute",
+              "value": 18
+            },
+            {
+              "query": "fernsehprogramm heute alle sender",
+              "value": 17
+            },
+            {
+              "query": "sms sender",
+              "value": 17
+            },
+            {
+              "query": "file sender",
+              "value": 15
+            },
+            {
+              "query": "return the sender",
+              "value": 15
+            },
+            {
+              "query": "fernsehprogramm heute 20.15 alle sender",
+              "value": 14
+            },
+            {
+              "query": "how to return to sender",
+              "value": 14
+            },
+            {
+              "query": "fernsehprogramm heute abend",
+              "value": 14
+            },
+            {
+              "query": "fernsehprogramm heute abend alle sender",
+              "value": 14
+            },
+            {
+              "query": "sender meaning",
+              "value": 13
+            },
+            {
+              "query": "fernsehprogramm heute abend 20.15 alle sender",
+              "value": 12
+            },
+            {
+              "query": "ard",
+              "value": 12
+            },
+            {
+              "query": "order sender",
+              "value": 11
+            }
+          ],
+          "rising": [
+            {
+              "query": "hvem sender fck i dag",
+              "value": 2200
+            },
+            {
+              "query": "welcher sender überträgt heute dfb pokal",
+              "value": 1550
+            },
+            {
+              "query": "dfb pokal sender",
+              "value": 1050
+            },
+            {
+              "query": "raul sender",
+              "value": 950
+            },
+            {
+              "query": "poop sender",
+              "value": 950
+            },
+            {
+              "query": "pokemon center",
+              "value": 800
+            },
+            {
+              "query": "bayern hertha",
+              "value": 650
+            },
+            {
+              "query": "bayern hertha welcher sender",
+              "value": 600
+            },
+            {
+              "query": "rtv sender",
+              "value": 450
+            },
+            {
+              "query": "rtl live",
+              "value": 400
+            },
+            {
+              "query": "welcher sender überträgt heute fußball",
+              "value": 300
+            },
+            {
+              "query": "if you forward an email does the original sender know",
+              "value": 250
+            },
+            {
+              "query": "where to write sender address on envelope",
+              "value": 250
+            },
+            {
+              "query": "vcast sender",
+              "value": 200
+            },
+            {
+              "query": "mailchimp",
+              "value": 180
+            },
+            {
+              "query": "email sender",
+              "value": 40
+            }
+          ]
+        }
+      ],
+      "missing_keywords": [
+        "Designer",
+        "Compiler",
+        "Evaluator",
+        "Receiver",
+        "Interpreter",
+        "Uploader",
+        "Calculator",
+        "Sample"
+      ],
+      "configured_keywords": 10,
+      "successful_keywords": 2
+    },
+    {
+      "name": "Templates And Discovery",
+      "slug": "templates-and-discovery",
+      "snapshots": [],
+      "missing_keywords": [
+        "Template",
+        "Format",
+        "Builder",
+        "Scheme",
+        "Pattern",
+        "Checker",
+        "Detector",
+        "Scraper",
+        "Manager",
+        "Explorer"
+      ],
+      "configured_keywords": 10,
+      "successful_keywords": 0
+    },
+    {
+      "name": "Planning And Tracking",
+      "slug": "planning-and-tracking",
+      "snapshots": [],
+      "missing_keywords": [
+        "Dashboard",
+        "Planner",
+        "Tracker",
+        "Recorder",
+        "Optimizer"
+      ],
+      "configured_keywords": 5,
+      "successful_keywords": 0
+    },
+    {
+      "name": "Automation And Monitoring",
+      "slug": "automation-and-monitoring",
+      "snapshots": [],
+      "missing_keywords": [
+        "Scheduler",
+        "Converter",
+        "Viewer",
+        "Extractor",
+        "Monitor",
+        "Notifier",
+        "Verifier",
+        "Simulator",
+        "Assistant",
+        "Constructor"
+      ],
+      "configured_keywords": 10,
+      "successful_keywords": 0
+    },
+    {
+      "name": "Navigation And Response",
+      "slug": "navigation-and-response",
+      "snapshots": [],
+      "missing_keywords": [
+        "Comparator",
+        "Navigator",
+        "Syncer",
+        "Connector",
+        "Cataloger",
+        "Responder"
+      ],
+      "configured_keywords": 6,
+      "successful_keywords": 0
+    }
+  ],
+  "high_rising_trends": [
+    {
+      "keyword": "Analyzer",
+      "query": "scoopbyte.com",
+      "value": 11650
+    },
+    {
+      "keyword": "Analyzer",
+      "query": "rec0ded88",
+      "value": 8300
+    },
+    {
+      "keyword": "Analyzer",
+      "query": "tts vibes",
+      "value": 4950
+    },
+    {
+      "keyword": "Sender",
+      "query": "hvem sender fck i dag",
+      "value": 2200
+    },
+    {
+      "keyword": "Sender",
+      "query": "welcher sender überträgt heute dfb pokal",
+      "value": 1550
+    },
+    {
+      "keyword": "Sender",
+      "query": "dfb pokal sender",
+      "value": 1050
+    },
+    {
+      "keyword": "Sender",
+      "query": "raul sender",
+      "value": 950
+    },
+    {
+      "keyword": "Sender",
+      "query": "poop sender",
+      "value": 950
+    },
+    {
+      "keyword": "Sender",
+      "query": "pokemon center",
+      "value": 800
+    },
+    {
+      "keyword": "Sender",
+      "query": "bayern hertha",
+      "value": 650
+    },
+    {
+      "keyword": "Sender",
+      "query": "bayern hertha welcher sender",
+      "value": 600
+    }
+  ],
+  "summary": {
+    "configured_keywords": 51,
+    "successful_keywords": 2,
+    "failed_keywords": 49,
+    "high_rising_count": 11
+  },
+  "files": {
+    "csv": "data/20261204/daily_report_20261204.csv",
+    "json": "data/20261204/snapshot.json",
+    "history": "data/history.json",
+    "assets": [
+      "data/20261204/daily_report_20261204.csv",
+      "data/20261204/related_queries_Analyzer_20261204_013237.json",
+      "data/20261204/related_queries_Sender_20261204_013237.json"
+    ]
+  }
+}
