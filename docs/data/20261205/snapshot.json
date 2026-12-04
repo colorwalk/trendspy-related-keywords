@@ -1,0 +1,453 @@
+{
+  "date": "20261205",
+  "generated_at": "2026-12-05 07:01:00",
+  "requested_timeframe": "last-3-d",
+  "resolved_timeframe": "2026-12-02 2026-12-05",
+  "region": "Global",
+  "source_directory": "data_20261205",
+  "snapshots": [
+    {
+      "keyword": "Interpreter",
+      "timestamp": "2026-12-05 06:47:45",
+      "filename": "related_queries_Interpreter_20261205_064745.json",
+      "top": [
+        {
+          "query": "the interpreter",
+          "value": 100
+        },
+        {
+          "query": "language interpreter",
+          "value": 50
+        },
+        {
+          "query": "python interpreter",
+          "value": 47
+        },
+        {
+          "query": "python",
+          "value": 46
+        },
+        {
+          "query": "what is interpreter",
+          "value": 46
+        },
+        {
+          "query": "interpreter jobs",
+          "value": 30
+        },
+        {
+          "query": "medical interpreter",
+          "value": 29
+        },
+        {
+          "query": "what is a interpreter",
+          "value": 28
+        },
+        {
+          "query": "asl interpreter",
+          "value": 24
+        },
+        {
+          "query": "spanish interpreter",
+          "value": 22
+        },
+        {
+          "query": "online interpreter",
+          "value": 22
+        },
+        {
+          "query": "interpreter services",
+          "value": 21
+        },
+        {
+          "query": "court interpreter",
+          "value": 21
+        },
+        {
+          "query": "compiler",
+          "value": 21
+        },
+        {
+          "query": "sign language interpreter",
+          "value": 21
+        },
+        {
+          "query": "sign language",
+          "value": 21
+        },
+        {
+          "query": "what is an interpreter",
+          "value": 20
+        },
+        {
+          "query": "code interpreter",
+          "value": 19
+        },
+        {
+          "query": "interpreter translator",
+          "value": 16
+        },
+        {
+          "query": "interpreter meaning",
+          "value": 15
+        },
+        {
+          "query": "my interpreter",
+          "value": 14
+        },
+        {
+          "query": "ai interpreter",
+          "value": 13
+        },
+        {
+          "query": "python interpreter online",
+          "value": 12
+        },
+        {
+          "query": "interpreter job",
+          "value": 12
+        },
+        {
+          "query": "python online",
+          "value": 12
+        }
+      ],
+      "rising": [
+        {
+          "query": "jack jason interpreter",
+          "value": 1950
+        },
+        {
+          "query": "interpreter ne demek",
+          "value": 180
+        },
+        {
+          "query": "interpreter meaning in urdu",
+          "value": 130
+        },
+        {
+          "query": "asl interpreter programs",
+          "value": 110
+        },
+        {
+          "query": "advent of code",
+          "value": 100
+        },
+        {
+          "query": "interpreter перевод",
+          "value": 80
+        },
+        {
+          "query": "punjabi interpreter jobs",
+          "value": 80
+        },
+        {
+          "query": "interpreter courses",
+          "value": 70
+        },
+        {
+          "query": "interpreter 中文",
+          "value": 70
+        },
+        {
+          "query": "language line solutions",
+          "value": 60
+        },
+        {
+          "query": "the interpreter film",
+          "value": 60
+        },
+        {
+          "query": "community interpreter",
+          "value": 60
+        }
+      ]
+    }
+  ],
+  "grouped_snapshots": [
+    {
+      "name": "Translation And Creation",
+      "slug": "translation-and-creation",
+      "snapshots": [],
+      "missing_keywords": [
+        "Translator",
+        "Generator",
+        "Example",
+        "Convert",
+        "Online",
+        "Downloader",
+        "Maker",
+        "Creator",
+        "Editor",
+        "Processor"
+      ],
+      "configured_keywords": 10,
+      "successful_keywords": 0
+    },
+    {
+      "name": "Design And Delivery",
+      "slug": "design-and-delivery",
+      "snapshots": [
+        {
+          "keyword": "Interpreter",
+          "timestamp": "2026-12-05 06:47:45",
+          "filename": "related_queries_Interpreter_20261205_064745.json",
+          "top": [
+            {
+              "query": "the interpreter",
+              "value": 100
+            },
+            {
+              "query": "language interpreter",
+              "value": 50
+            },
+            {
+              "query": "python interpreter",
+              "value": 47
+            },
+            {
+              "query": "python",
+              "value": 46
+            },
+            {
+              "query": "what is interpreter",
+              "value": 46
+            },
+            {
+              "query": "interpreter jobs",
+              "value": 30
+            },
+            {
+              "query": "medical interpreter",
+              "value": 29
+            },
+            {
+              "query": "what is a interpreter",
+              "value": 28
+            },
+            {
+              "query": "asl interpreter",
+              "value": 24
+            },
+            {
+              "query": "spanish interpreter",
+              "value": 22
+            },
+            {
+              "query": "online interpreter",
+              "value": 22
+            },
+            {
+              "query": "interpreter services",
+              "value": 21
+            },
+            {
+              "query": "court interpreter",
+              "value": 21
+            },
+            {
+              "query": "compiler",
+              "value": 21
+            },
+            {
+              "query": "sign language interpreter",
+              "value": 21
+            },
+            {
+              "query": "sign language",
+              "value": 21
+            },
+            {
+              "query": "what is an interpreter",
+              "value": 20
+            },
+            {
+              "query": "code interpreter",
+              "value": 19
+            },
+            {
+              "query": "interpreter translator",
+              "value": 16
+            },
+            {
+              "query": "interpreter meaning",
+              "value": 15
+            },
+            {
+              "query": "my interpreter",
+              "value": 14
+            },
+            {
+              "query": "ai interpreter",
+              "value": 13
+            },
+            {
+              "query": "python interpreter online",
+              "value": 12
+            },
+            {
+              "query": "interpreter job",
+              "value": 12
+            },
+            {
+              "query": "python online",
+              "value": 12
+            }
+          ],
+          "rising": [
+            {
+              "query": "jack jason interpreter",
+              "value": 1950
+            },
+            {
+              "query": "interpreter ne demek",
+              "value": 180
+            },
+            {
+              "query": "interpreter meaning in urdu",
+              "value": 130
+            },
+            {
+              "query": "asl interpreter programs",
+              "value": 110
+            },
+            {
+              "query": "advent of code",
+              "value": 100
+            },
+            {
+              "query": "interpreter перевод",
+              "value": 80
+            },
+            {
+              "query": "punjabi interpreter jobs",
+              "value": 80
+            },
+            {
+              "query": "interpreter courses",
+              "value": 70
+            },
+            {
+              "query": "interpreter 中文",
+              "value": 70
+            },
+            {
+              "query": "language line solutions",
+              "value": 60
+            },
+            {
+              "query": "the interpreter film",
+              "value": 60
+            },
+            {
+              "query": "community interpreter",
+              "value": 60
+            }
+          ]
+        }
+      ],
+      "missing_keywords": [
+        "Designer",
+        "Compiler",
+        "Analyzer",
+        "Evaluator",
+        "Sender",
+        "Receiver",
+        "Uploader",
+        "Calculator",
+        "Sample"
+      ],
+      "configured_keywords": 10,
+      "successful_keywords": 1
+    },
+    {
+      "name": "Templates And Discovery",
+      "slug": "templates-and-discovery",
+      "snapshots": [],
+      "missing_keywords": [
+        "Template",
+        "Format",
+        "Builder",
+        "Scheme",
+        "Pattern",
+        "Checker",
+        "Detector",
+        "Scraper",
+        "Manager",
+        "Explorer"
+      ],
+      "configured_keywords": 10,
+      "successful_keywords": 0
+    },
+    {
+      "name": "Planning And Tracking",
+      "slug": "planning-and-tracking",
+      "snapshots": [],
+      "missing_keywords": [
+        "Dashboard",
+        "Planner",
+        "Tracker",
+        "Recorder",
+        "Optimizer"
+      ],
+      "configured_keywords": 5,
+      "successful_keywords": 0
+    },
+    {
+      "name": "Automation And Monitoring",
+      "slug": "automation-and-monitoring",
+      "snapshots": [],
+      "missing_keywords": [
+        "Scheduler",
+        "Converter",
+        "Viewer",
+        "Extractor",
+        "Monitor",
+        "Notifier",
+        "Verifier",
+        "Simulator",
+        "Assistant",
+        "Constructor"
+      ],
+      "configured_keywords": 10,
+      "successful_keywords": 0
+    },
+    {
+      "name": "Navigation And Response",
+      "slug": "navigation-and-response",
+      "snapshots": [],
+      "missing_keywords": [
+        "Comparator",
+        "Navigator",
+        "Syncer",
+        "Connector",
+        "Cataloger",
+        "Responder"
+      ],
+      "configured_keywords": 6,
+      "successful_keywords": 0
+    }
+  ],
+  "high_rising_trends": [
+    {
+      "keyword": "Interpreter",
+      "query": "jack jason interpreter",
+      "value": 1950
+    }
+  ],
+  "summary": {
+    "configured_keywords": 51,
+    "successful_keywords": 1,
+    "failed_keywords": 50,
+    "high_rising_count": 1
+  },
+  "files": {
+    "csv": "data/20261205/daily_report_20261205.csv",
+    "json": "data/20261205/snapshot.json",
+    "history": "data/history.json",
+    "assets": [
+      "data/20261205/daily_report_20261205.csv",
+      "data/20261205/related_queries_Interpreter_20261205_064745.json"
+    ]
+  }
+}
