@@ -1,0 +1,146 @@
+{
+  "keyword": "Processor",
+  "timestamp": "2026-12-10 13:48:17",
+  "related_queries": {
+    "top": [
+      {
+        "query": "food processor",
+        "value": 100
+      },
+      {
+        "query": "intel processor",
+        "value": 49
+      },
+      {
+        "query": "intel",
+        "value": 47
+      },
+      {
+        "query": "best processor",
+        "value": 37
+      },
+      {
+        "query": "amd",
+        "value": 33
+      },
+      {
+        "query": "amd processor",
+        "value": 32
+      },
+      {
+        "query": "ryzen processor",
+        "value": 30
+      },
+      {
+        "query": "what is processor",
+        "value": 28
+      },
+      {
+        "query": "laptop",
+        "value": 25
+      },
+      {
+        "query": "ram",
+        "value": 22
+      },
+      {
+        "query": "snapdragon processor",
+        "value": 17
+      },
+      {
+        "query": "i5 processor",
+        "value": 17
+      },
+      {
+        "query": "snapdragon",
+        "value": 17
+      },
+      {
+        "query": "pc processor",
+        "value": 15
+      },
+      {
+        "query": "ninja processor",
+        "value": 14
+      },
+      {
+        "query": "ninja",
+        "value": 13
+      },
+      {
+        "query": "cpu processor",
+        "value": 13
+      },
+      {
+        "query": "blender",
+        "value": 13
+      },
+      {
+        "query": "cpu",
+        "value": 12
+      },
+      {
+        "query": "i7 processor",
+        "value": 12
+      },
+      {
+        "query": "ninja food processor",
+        "value": 12
+      },
+      {
+        "query": "food blender",
+        "value": 12
+      },
+      {
+        "query": "motherboard",
+        "value": 10
+      },
+      {
+        "query": "ssd",
+        "value": 10
+      },
+      {
+        "query": "hp",
+        "value": 9
+      }
+    ],
+    "rising": [
+      {
+        "query": "intel core i7-11700k processor",
+        "value": 2050
+      },
+      {
+        "query": "amd ryzen 7 7800x3d l3 processor",
+        "value": 1250
+      },
+      {
+        "query": "asus v16 16 2k gaming laptop intel core 5 processor 210h with nvidia geforce rtx 3050",
+        "value": 500
+      },
+      {
+        "query": "nvidia processor sales china probe",
+        "value": 400
+      },
+      {
+        "query": "new york times",
+        "value": 250
+      },
+      {
+        "query": "halverson wood processor",
+        "value": 90
+      },
+      {
+        "query": "amd ryzen 7 9850x3d 8-core processor",
+        "value": 80
+      },
+      {
+        "query": "motorola signature 27",
+        "value": 70
+      },
+      {
+        "query": "reliance digital",
+        "value": 50
+      }
+    ]
+  }
+}
