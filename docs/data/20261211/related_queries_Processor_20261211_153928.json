@@ -1,0 +1,142 @@
+{
+  "keyword": "Processor",
+  "timestamp": "2026-12-11 15:39:28",
+  "related_queries": {
+    "top": [
+      {
+        "query": "food processor",
+        "value": 100
+      },
+      {
+        "query": "intel",
+        "value": 47
+      },
+      {
+        "query": "intel processor",
+        "value": 45
+      },
+      {
+        "query": "best processor",
+        "value": 39
+      },
+      {
+        "query": "amd processor",
+        "value": 31
+      },
+      {
+        "query": "amd",
+        "value": 31
+      },
+      {
+        "query": "ryzen processor",
+        "value": 29
+      },
+      {
+        "query": "laptop",
+        "value": 25
+      },
+      {
+        "query": "ram",
+        "value": 23
+      },
+      {
+        "query": "snapdragon processor",
+        "value": 17
+      },
+      {
+        "query": "i5 processor",
+        "value": 15
+      },
+      {
+        "query": "processor pc",
+        "value": 15
+      },
+      {
+        "query": "ninja processor",
+        "value": 13
+      },
+      {
+        "query": "blender",
+        "value": 13
+      },
+      {
+        "query": "ninja",
+        "value": 12
+      },
+      {
+        "query": "cpu",
+        "value": 12
+      },
+      {
+        "query": "i7 processor",
+        "value": 11
+      },
+      {
+        "query": "food processor ninja",
+        "value": 11
+      },
+      {
+        "query": "blender food processor",
+        "value": 11
+      },
+      {
+        "query": "payment processor",
+        "value": 10
+      },
+      {
+        "query": "motherboard",
+        "value": 10
+      },
+      {
+        "query": "hp",
+        "value": 10
+      },
+      {
+        "query": "ssd",
+        "value": 9
+      },
+      {
+        "query": "amd ryzen 7",
+        "value": 9
+      },
+      {
+        "query": "word processor",
+        "value": 8
+      }
+    ],
+    "rising": [
+      {
+        "query": "sega saturn dual processor emulation",
+        "value": 7350
+      },
+      {
+        "query": "intel core i7-11700k processor",
+        "value": 6850
+      },
+      {
+        "query": "amd ryzen 7 7800x3d l3 processor",
+        "value": 1250
+      },
+      {
+        "query": "new york times",
+        "value": 400
+      },
+      {
+        "query": "asus v16 16 2k gaming laptop intel core 5 processor 210h with nvidia geforce rtx 3050",
+        "value": 250
+      },
+      {
+        "query": "amd ryzen 7 9850x3d 8-core processor",
+        "value": 90
+      },
+      {
+        "query": "dell 15.6 touchscreen laptop intel core i5 processor",
+        "value": 80
+      },
+      {
+        "query": "motorola signature 27",
+        "value": 70
+      }
+    ]
+  }
+}
