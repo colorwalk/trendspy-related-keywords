@@ -1,0 +1,130 @@
+{
+  "keyword": "Example",
+  "timestamp": "2026-12-14 13:43:28",
+  "related_queries": {
+    "top": [
+      {
+        "query": "for example",
+        "value": 100
+      },
+      {
+        "query": "letter example",
+        "value": 8
+      },
+      {
+        "query": "resume example",
+        "value": 4
+      },
+      {
+        "query": "essay example",
+        "value": 4
+      },
+      {
+        "query": "check example",
+        "value": 3
+      },
+      {
+        "query": "computer",
+        "value": 3
+      },
+      {
+        "query": "python",
+        "value": 3
+      },
+      {
+        "query": "example synonym",
+        "value": 2
+      },
+      {
+        "query": "cover letter example",
+        "value": 2
+      },
+      {
+        "query": "cv example",
+        "value": 2
+      },
+      {
+        "query": "java",
+        "value": 1
+      },
+      {
+        "query": "lead by example",
+        "value": 1
+      },
+      {
+        "query": "for example synonym",
+        "value": 1
+      },
+      {
+        "query": "example of resume",
+        "value": 1
+      },
+      {
+        "query": "another word for example",
+        "value": 1
+      },
+      {
+        "query": "another word for for example",
+        "value": 1
+      },
+      {
+        "query": "resume cover letter example",
+        "value": 0
+      },
+      {
+        "query": "سیکسی meaning in english with example به فارسی",
+        "value": 0
+      },
+      {
+        "query": "石油",
+        "value": 0
+      },
+      {
+        "query": "kettle for example crossword clue",
+        "value": 0
+      },
+      {
+        "query": "perfect example crossword clue",
+        "value": 0
+      },
+      {
+        "query": "a bad example of a perfect curse 52",
+        "value": 0
+      },
+      {
+        "query": "vocal fry example",
+        "value": 0
+      },
+      {
+        "query": "sextortion email example",
+        "value": 0
+      }
+    ],
+    "rising": [
+      {
+        "query": "kettle for example crossword clue",
+        "value": 950
+      },
+      {
+        "query": "perfect example crossword clue",
+        "value": 500
+      },
+      {
+        "query": "a bad example of a perfect curse 52",
+        "value": 90
+      },
+      {
+        "query": "石油",
+        "value": 80
+      },
+      {
+        "query": "sextortion email example",
+        "value": 70
+      },
+      {
+        "query": "vocal fry example",
+        "value": 50
+      }
+    ]
+  }
+}
