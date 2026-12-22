@@ -1,0 +1,126 @@
+{
+  "keyword": "Analyzer",
+  "timestamp": "2026-12-23 04:57:06",
+  "related_queries": {
+    "top": [
+      {
+        "query": "trade analyzer",
+        "value": 100
+      },
+      {
+        "query": "body analyzer",
+        "value": 91
+      },
+      {
+        "query": "ai analyzer",
+        "value": 81
+      },
+      {
+        "query": "spectrum analyzer",
+        "value": 77
+      },
+      {
+        "query": "fantasy analyzer",
+        "value": 74
+      },
+      {
+        "query": "fantasy trade analyzer",
+        "value": 61
+      },
+      {
+        "query": "chess analyzer",
+        "value": 58
+      },
+      {
+        "query": "wifi analyzer",
+        "value": 51
+      },
+      {
+        "query": "gas analyzer",
+        "value": 51
+      },
+      {
+        "query": "body composition analyzer",
+        "value": 45
+      },
+      {
+        "query": "logic analyzer",
+        "value": 44
+      },
+      {
+        "query": "website analyzer",
+        "value": 37
+      },
+      {
+        "query": "network analyzer",
+        "value": 36
+      },
+      {
+        "query": "power analyzer",
+        "value": 35
+      },
+      {
+        "query": "faceit",
+        "value": 35
+      },
+      {
+        "query": "faceit analyzer",
+        "value": 34
+      },
+      {
+        "query": "hematology analyzer",
+        "value": 31
+      },
+      {
+        "query": "nba trade analyzer",
+        "value": 30
+      },
+      {
+        "query": "moisture analyzer",
+        "value": 27
+      },
+      {
+        "query": "fat analyzer",
+        "value": 26
+      },
+      {
+        "query": "audio analyzer",
+        "value": 25
+      },
+      {
+        "query": "body fat analyzer",
+        "value": 22
+      },
+      {
+        "query": "chemistry analyzer",
+        "value": 21
+      },
+      {
+        "query": "seo analyzer",
+        "value": 21
+      },
+      {
+        "query": "nba trade analyzer fantasy",
+        "value": 20
+      }
+    ],
+    "rising": [
+      {
+        "query": "body fat analyzer",
+        "value": 400
+      },
+      {
+        "query": "body composition analyzer",
+        "value": 400
+      },
+      {
+        "query": "fat analyzer",
+        "value": 300
+      },
+      {
+        "query": "body analyzer",
+        "value": 250
+      }
+    ]
+  }
+}
