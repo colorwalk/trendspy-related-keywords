@@ -1,0 +1,7078 @@
+{
+  "date": "20261224",
+  "generated_at": "2026-12-24 04:58:20",
+  "requested_timeframe": "last-3-d",
+  "resolved_timeframe": "2026-12-21 2026-12-24",
+  "region": "Global",
+  "source_directory": "data_20261224",
+  "snapshots": [
+    {
+      "keyword": "Translator",
+      "timestamp": "2026-12-24 04:42:21",
+      "filename": "related_queries_Translator_20261224_044221.json",
+      "top": [
+        {
+          "query": "english translator",
+          "value": 100
+        },
+        {
+          "query": "english",
+          "value": 100
+        },
+        {
+          "query": "translator to english",
+          "value": 77
+        },
+        {
+          "query": "translator google",
+          "value": 62
+        },
+        {
+          "query": "translator tagalog",
+          "value": 22
+        },
+        {
+          "query": "spanish",
+          "value": 20
+        },
+        {
+          "query": "spanish translator",
+          "value": 20
+        },
+        {
+          "query": "language",
+          "value": 20
+        },
+        {
+          "query": "language translator",
+          "value": 19
+        },
+        {
+          "query": "tagalog english translator",
+          "value": 19
+        },
+        {
+          "query": "translator tagalog to english",
+          "value": 16
+        },
+        {
+          "query": "tagalog to english",
+          "value": 16
+        },
+        {
+          "query": "tagalog to english translator",
+          "value": 16
+        },
+        {
+          "query": "code translator",
+          "value": 12
+        },
+        {
+          "query": "hindi translator",
+          "value": 12
+        },
+        {
+          "query": "spanish translator english",
+          "value": 11
+        },
+        {
+          "query": "morse translator",
+          "value": 10
+        },
+        {
+          "query": "morse code translator",
+          "value": 10
+        },
+        {
+          "query": "morse code",
+          "value": 10
+        },
+        {
+          "query": "spanish to english translator",
+          "value": 10
+        },
+        {
+          "query": "translator english to hindi",
+          "value": 9
+        },
+        {
+          "query": "ai translator",
+          "value": 9
+        },
+        {
+          "query": "hindi english translator",
+          "value": 9
+        },
+        {
+          "query": "online translator",
+          "value": 7
+        },
+        {
+          "query": "chinese translator",
+          "value": 7
+        }
+      ],
+      "rising": [
+        {
+          "query": "znp z06 translator",
+          "value": 60
+        },
+        {
+          "query": "dog translator online free",
+          "value": 40
+        },
+        {
+          "query": "rune translator",
+          "value": 40
+        },
+        {
+          "query": "darija translator",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "keyword": "Generator",
+      "timestamp": "2026-12-24 04:42:21",
+      "filename": "related_queries_Generator_20261224_044221.json",
+      "top": [
+        {
+          "query": "ai generator",
+          "value": 100
+        },
+        {
+          "query": "video generator",
+          "value": 46
+        },
+        {
+          "query": "video ai generator",
+          "value": 40
+        },
+        {
+          "query": "random generator",
+          "value": 36
+        },
+        {
+          "query": "font",
+          "value": 30
+        },
+        {
+          "query": "font generator",
+          "value": 30
+        },
+        {
+          "query": "image generator",
+          "value": 30
+        },
+        {
+          "query": "number generator",
+          "value": 30
+        },
+        {
+          "query": "name generator",
+          "value": 25
+        },
+        {
+          "query": "qr generator",
+          "value": 22
+        },
+        {
+          "query": "ai image generator",
+          "value": 21
+        },
+        {
+          "query": "free video generator",
+          "value": 21
+        },
+        {
+          "query": "free video generator ai",
+          "value": 20
+        },
+        {
+          "query": "random number generator",
+          "value": 19
+        },
+        {
+          "query": "qr code",
+          "value": 19
+        },
+        {
+          "query": "qr code generator",
+          "value": 19
+        },
+        {
+          "query": "text generator",
+          "value": 17
+        },
+        {
+          "query": "barcode generator",
+          "value": 13
+        },
+        {
+          "query": "password generator",
+          "value": 12
+        },
+        {
+          "query": "password",
+          "value": 11
+        },
+        {
+          "query": "free image generator",
+          "value": 9
+        },
+        {
+          "query": "voice generator",
+          "value": 9
+        },
+        {
+          "query": "free image generator ai",
+          "value": 8
+        },
+        {
+          "query": "meme generator",
+          "value": 8
+        },
+        {
+          "query": "solar generator",
+          "value": 7
+        }
+      ],
+      "rising": [
+        {
+          "query": "pse outage map",
+          "value": 2150
+        },
+        {
+          "query": "higgsfield free ai cartoon video generator",
+          "value": 1500
+        },
+        {
+          "query": "non-toxic air fryer",
+          "value": 1400
+        },
+        {
+          "query": "best productivity apps 2025",
+          "value": 1350
+        },
+        {
+          "query": "kitchen tech upgrades",
+          "value": 1300
+        },
+        {
+          "query": "tech gadgets 2025",
+          "value": 1250
+        },
+        {
+          "query": "k-pop trending",
+          "value": 1200
+        },
+        {
+          "query": "streaming shows trending",
+          "value": 1150
+        },
+        {
+          "query": "trending beauty hacks",
+          "value": 1100
+        },
+        {
+          "query": "healthy cooking tools",
+          "value": 1100
+        },
+        {
+          "query": "influencer marketing trends",
+          "value": 900
+        },
+        {
+          "query": "aura points / aura slang",
+          "value": 800
+        },
+        {
+          "query": "minimalist lifestyle trend",
+          "value": 800
+        },
+        {
+          "query": "ai personal assistant",
+          "value": 750
+        },
+        {
+          "query": "ai agents",
+          "value": 190
+        },
+        {
+          "query": "zalgo text generator",
+          "value": 130
+        },
+        {
+          "query": "fake detail generator",
+          "value": 100
+        },
+        {
+          "query": "robot voice generator",
+          "value": 50
+        },
+        {
+          "query": "agnes video generator",
+          "value": 50
+        }
+      ]
+    },
+    {
+      "keyword": "Example",
+      "timestamp": "2026-12-24 04:42:21",
+      "filename": "related_queries_Example_20261224_044221.json",
+      "top": [
+        {
+          "query": "example of",
+          "value": 100
+        },
+        {
+          "query": "for example",
+          "value": 58
+        },
+        {
+          "query": "example meaning",
+          "value": 19
+        },
+        {
+          "query": "letter example",
+          "value": 6
+        },
+        {
+          "query": "pdf example",
+          "value": 6
+        },
+        {
+          "query": "resume example",
+          "value": 3
+        },
+        {
+          "query": "check example",
+          "value": 2
+        },
+        {
+          "query": "address example",
+          "value": 2
+        },
+        {
+          "query": "essay example",
+          "value": 2
+        },
+        {
+          "query": "cover letter example",
+          "value": 2
+        },
+        {
+          "query": "example cv",
+          "value": 2
+        },
+        {
+          "query": "id example",
+          "value": 1
+        },
+        {
+          "query": "for example short",
+          "value": 1
+        },
+        {
+          "query": "example synonym",
+          "value": 1
+        },
+        {
+          "query": "a bad example of a perfect curse",
+          "value": 0
+        },
+        {
+          "query": "resignation letter example",
+          "value": 0
+        },
+        {
+          "query": "publicly traded company",
+          "value": 0
+        },
+        {
+          "query": "example resumes",
+          "value": 0
+        },
+        {
+          "query": "vlookup formula in excel with example",
+          "value": 0
+        },
+        {
+          "query": "digital amhara",
+          "value": 0
+        },
+        {
+          "query": "سیکسی meaning in english with example به فارسی pdf",
+          "value": 0
+        },
+        {
+          "query": "glenelg",
+          "value": 0
+        },
+        {
+          "query": "digital amhara.et",
+          "value": 0
+        },
+        {
+          "query": "linear regression tries to fit a line while ___________ the distance to each point. maximizing minimizing optimizing squaring",
+          "value": 0
+        },
+        {
+          "query": "image synonym",
+          "value": 0
+        }
+      ],
+      "rising": [
+        {
+          "query": "glenelg",
+          "value": 1300
+        },
+        {
+          "query": "publicly traded company",
+          "value": 1100
+        },
+        {
+          "query": "linear regression tries to fit a line while ___________ the distance to each point. maximizing minimizing optimizing squaring",
+          "value": 650
+        },
+        {
+          "query": "list some examples of passive leisure.",
+          "value": 250
+        },
+        {
+          "query": "a bad example of a perfect curse",
+          "value": 130
+        },
+        {
+          "query": "digital amhara",
+          "value": 80
+        },
+        {
+          "query": "digital amhara.et",
+          "value": 70
+        },
+        {
+          "query": "سیکسی meaning in english with example به فارسی pdf",
+          "value": 60
+        },
+        {
+          "query": "example resumes",
+          "value": 40
+        },
+        {
+          "query": "resignation letter example",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "keyword": "Convert",
+      "timestamp": "2026-12-24 04:42:21",
+      "filename": "related_queries_Convert_20261224_044221.json",
+      "top": [
+        {
+          "query": "convert pdf",
+          "value": 100
+        },
+        {
+          "query": "convert to pdf",
+          "value": 89
+        },
+        {
+          "query": "convert mp3",
+          "value": 46
+        },
+        {
+          "query": "mp3",
+          "value": 43
+        },
+        {
+          "query": "convert to word",
+          "value": 42
+        },
+        {
+          "query": "free convert",
+          "value": 40
+        },
+        {
+          "query": "word to pdf",
+          "value": 37
+        },
+        {
+          "query": "pdf convert to word",
+          "value": 36
+        },
+        {
+          "query": "youtube convert",
+          "value": 35
+        },
+        {
+          "query": "convert to mp3",
+          "value": 33
+        },
+        {
+          "query": "convert jpg",
+          "value": 31
+        },
+        {
+          "query": "youtube mp3",
+          "value": 29
+        },
+        {
+          "query": "convert youtube mp3",
+          "value": 29
+        },
+        {
+          "query": "convert to jpg",
+          "value": 28
+        },
+        {
+          "query": "youtube to mp3 convert",
+          "value": 22
+        },
+        {
+          "query": "youtube to mp3",
+          "value": 22
+        },
+        {
+          "query": "convert video",
+          "value": 21
+        },
+        {
+          "query": "jpg to pdf convert",
+          "value": 18
+        },
+        {
+          "query": "convert pdf to jpg",
+          "value": 18
+        },
+        {
+          "query": "convert mp4",
+          "value": 15
+        },
+        {
+          "query": "convert to pdf free",
+          "value": 15
+        },
+        {
+          "query": "convert to excel",
+          "value": 14
+        },
+        {
+          "query": "youtube convert mp3 player",
+          "value": 14
+        },
+        {
+          "query": "youtube to mp3 player",
+          "value": 13
+        },
+        {
+          "query": "youtube to mp3 player convert",
+          "value": 13
+        }
+      ],
+      "rising": [
+        {
+          "query": "youtube audio download mp3 convert link",
+          "value": 400
+        },
+        {
+          "query": "youtube to mp3 convert and download free",
+          "value": 300
+        },
+        {
+          "query": "youtube video download mp3 convert online free",
+          "value": 110
+        },
+        {
+          "query": "convert pdf to excell",
+          "value": 60
+        },
+        {
+          "query": "convert pdf to word for free",
+          "value": 50
+        },
+        {
+          "query": "youtube to mp3 online convert download",
+          "value": 50
+        },
+        {
+          "query": "word to pdf convert pdf to word online for free",
+          "value": 50
+        },
+        {
+          "query": "convert pdf to word online free",
+          "value": 40
+        },
+        {
+          "query": "convert pdf to word online",
+          "value": 40
+        },
+        {
+          "query": "youtube video to mp3 download convert online",
+          "value": 40
+        },
+        {
+          "query": "convert word to pdf free",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "keyword": "Online",
+      "timestamp": "2026-12-24 04:42:21",
+      "filename": "related_queries_Online_20261224_044221.json",
+      "top": [
+        {
+          "query": "casino",
+          "value": 100
+        },
+        {
+          "query": "online casino",
+          "value": 99
+        },
+        {
+          "query": "game online",
+          "value": 15
+        },
+        {
+          "query": "online games",
+          "value": 15
+        },
+        {
+          "query": "online casinos",
+          "value": 15
+        },
+        {
+          "query": "gta online",
+          "value": 8
+        },
+        {
+          "query": "casino giocopuro.blog",
+          "value": 7
+        },
+        {
+          "query": "radio online",
+          "value": 5
+        },
+        {
+          "query": "sabarimala online",
+          "value": 5
+        },
+        {
+          "query": "word online",
+          "value": 5
+        },
+        {
+          "query": "casino online www.toptiercasinos.com",
+          "value": 4
+        },
+        {
+          "query": "kamal yojana apply online",
+          "value": 4
+        },
+        {
+          "query": "online sbi",
+          "value": 4
+        },
+        {
+          "query": "sbi online",
+          "value": 4
+        },
+        {
+          "query": "casino www.toptiercasinos.com",
+          "value": 4
+        },
+        {
+          "query": "cm kamal yojana apply online",
+          "value": 4
+        },
+        {
+          "query": "free online games",
+          "value": 4
+        },
+        {
+          "query": "nv casino",
+          "value": 4
+        },
+        {
+          "query": "mail online",
+          "value": 3
+        },
+        {
+          "query": "casino online 🇮🇹 casinogarmin.blog",
+          "value": 3
+        },
+        {
+          "query": "gta 6 online",
+          "value": 3
+        },
+        {
+          "query": "whatsapp online",
+          "value": 3
+        },
+        {
+          "query": "sabarimala online booking",
+          "value": 3
+        },
+        {
+          "query": "migliori casino online 🇮🇹 casinogarmin.blog",
+          "value": 2
+        },
+        {
+          "query": "casino online 🇮🇹 funfark.cc",
+          "value": 2
+        }
+      ],
+      "rising": [
+        {
+          "query": "casino giocopuro.blog",
+          "value": 83600
+        },
+        {
+          "query": "casino online www.toptiercasinos.com",
+          "value": 45000
+        },
+        {
+          "query": "casino www.toptiercasinos.com",
+          "value": 40150
+        },
+        {
+          "query": "casino online 🇮🇹 casinogarmin.blog",
+          "value": 39900
+        },
+        {
+          "query": "migliori casino online 🇮🇹 casinogarmin.blog",
+          "value": 26850
+        },
+        {
+          "query": "casino online 🇮🇹 funfark.cc",
+          "value": 18150
+        },
+        {
+          "query": "migliori casino online www.gamereactor.it",
+          "value": 18100
+        },
+        {
+          "query": "online casino 🇨🇦 jaakocasino.blog",
+          "value": 14600
+        },
+        {
+          "query": "online casino echtgeld 🇩🇪 bonusfibel.blog",
+          "value": 13650
+        },
+        {
+          "query": "casino online 🇩🇰 funfark.cc",
+          "value": 12550
+        },
+        {
+          "query": "online casinos 🇩🇪 jaakocasino.blog",
+          "value": 12200
+        },
+        {
+          "query": "winnita online 🇮🇹 casinogarmin.blog",
+          "value": 11700
+        },
+        {
+          "query": "winnita 🇮🇹 casinogarmin.blog",
+          "value": 11600
+        },
+        {
+          "query": "sabarimala online booking",
+          "value": 70
+        },
+        {
+          "query": "sabarimala online",
+          "value": 50
+        }
+      ]
+    },
+    {
+      "keyword": "Downloader",
+      "timestamp": "2026-12-24 04:42:21",
+      "filename": "related_queries_Downloader_20261224_044221.json",
+      "top": [
+        {
+          "query": "video downloader",
+          "value": 100
+        },
+        {
+          "query": "video",
+          "value": 99
+        },
+        {
+          "query": "downloader youtube",
+          "value": 40
+        },
+        {
+          "query": "instagram downloader",
+          "value": 31
+        },
+        {
+          "query": "downloader tiktok",
+          "value": 27
+        },
+        {
+          "query": "download",
+          "value": 20
+        },
+        {
+          "query": "facebook downloader",
+          "value": 20
+        },
+        {
+          "query": "youtube downloader video",
+          "value": 18
+        },
+        {
+          "query": "mp3 downloader",
+          "value": 17
+        },
+        {
+          "query": "mp3",
+          "value": 16
+        },
+        {
+          "query": "pinterest downloader",
+          "value": 13
+        },
+        {
+          "query": "facebook video downloader",
+          "value": 12
+        },
+        {
+          "query": "video downloader tiktok",
+          "value": 12
+        },
+        {
+          "query": "instagram video downloader",
+          "value": 12
+        },
+        {
+          "query": "music downloader",
+          "value": 10
+        },
+        {
+          "query": "pinterest video downloader",
+          "value": 10
+        },
+        {
+          "query": "download video",
+          "value": 10
+        },
+        {
+          "query": "twitter downloader",
+          "value": 9
+        },
+        {
+          "query": "yt downloader",
+          "value": 7
+        },
+        {
+          "query": "downloader app",
+          "value": 7
+        },
+        {
+          "query": "youtube downloader mp3",
+          "value": 6
+        },
+        {
+          "query": "youtube mp3",
+          "value": 6
+        },
+        {
+          "query": "online video downloader",
+          "value": 6
+        },
+        {
+          "query": "video downloader without watermark",
+          "value": 6
+        },
+        {
+          "query": "free video downloader",
+          "value": 6
+        }
+      ],
+      "rising": [
+        {
+          "query": "x gif downloader",
+          "value": 140
+        },
+        {
+          "query": "twitter gif downloader hd",
+          "value": 80
+        },
+        {
+          "query": "twitter gif downloader",
+          "value": 80
+        },
+        {
+          "query": "youtube video downloader application online",
+          "value": 70
+        },
+        {
+          "query": "youtube downloader audio wav mp3",
+          "value": 60
+        },
+        {
+          "query": "gif downloader",
+          "value": 50
+        },
+        {
+          "query": "ytmp3 downloader",
+          "value": 50
+        }
+      ]
+    },
+    {
+      "keyword": "Maker",
+      "timestamp": "2026-12-24 04:42:21",
+      "filename": "related_queries_Maker_20261224_044221.json",
+      "top": [
+        {
+          "query": "coffee maker",
+          "value": 100
+        },
+        {
+          "query": "ice maker",
+          "value": 88
+        },
+        {
+          "query": "the maker",
+          "value": 82
+        },
+        {
+          "query": "ai maker",
+          "value": 41
+        },
+        {
+          "query": "video maker",
+          "value": 37
+        },
+        {
+          "query": "ninja",
+          "value": 28
+        },
+        {
+          "query": "ice cream maker",
+          "value": 26
+        },
+        {
+          "query": "waffle maker",
+          "value": 20
+        },
+        {
+          "query": "bread maker",
+          "value": 18
+        },
+        {
+          "query": "world maker",
+          "value": 18
+        },
+        {
+          "query": "game maker",
+          "value": 16
+        },
+        {
+          "query": "cricut maker",
+          "value": 13
+        },
+        {
+          "query": "cricut",
+          "value": 12
+        },
+        {
+          "query": "pdf maker",
+          "value": 12
+        },
+        {
+          "query": "ninja coffee maker",
+          "value": 12
+        },
+        {
+          "query": "pfp maker",
+          "value": 12
+        },
+        {
+          "query": "keurig",
+          "value": 12
+        },
+        {
+          "query": "gif maker",
+          "value": 12
+        },
+        {
+          "query": "espresso maker",
+          "value": 12
+        },
+        {
+          "query": "keurig coffee maker",
+          "value": 11
+        },
+        {
+          "query": "gilla",
+          "value": 11
+        },
+        {
+          "query": "gilla pfp",
+          "value": 10
+        },
+        {
+          "query": "gilla maker",
+          "value": 10
+        },
+        {
+          "query": "home maker",
+          "value": 10
+        },
+        {
+          "query": "label maker",
+          "value": 10
+        }
+      ],
+      "rising": [
+        {
+          "query": "gilla pfp",
+          "value": 3500
+        },
+        {
+          "query": "gilla pfp maker",
+          "value": 3250
+        },
+        {
+          "query": "gilla",
+          "value": 2600
+        },
+        {
+          "query": "gilla maker",
+          "value": 2500
+        },
+        {
+          "query": "pfp maker",
+          "value": 650
+        },
+        {
+          "query": "vltd maker",
+          "value": 70
+        },
+        {
+          "query": "kmart slushie maker",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "keyword": "Creator",
+      "timestamp": "2026-12-24 04:42:21",
+      "filename": "related_queries_Creator_20261224_044221.json",
+      "top": [
+        {
+          "query": "the creator",
+          "value": 100
+        },
+        {
+          "query": "content creator",
+          "value": 44
+        },
+        {
+          "query": "ai creator",
+          "value": 26
+        },
+        {
+          "query": "tyler the creator",
+          "value": 24
+        },
+        {
+          "query": "lego creator",
+          "value": 20
+        },
+        {
+          "query": "video creator",
+          "value": 19
+        },
+        {
+          "query": "roblox creator",
+          "value": 18
+        },
+        {
+          "query": "tiktok creator",
+          "value": 14
+        },
+        {
+          "query": "youtube creator",
+          "value": 13
+        },
+        {
+          "query": "creator studio",
+          "value": 10
+        },
+        {
+          "query": "ugc creator",
+          "value": 9
+        },
+        {
+          "query": "game creator",
+          "value": 9
+        },
+        {
+          "query": "ugc",
+          "value": 9
+        },
+        {
+          "query": "image creator",
+          "value": 9
+        },
+        {
+          "query": "character creator",
+          "value": 8
+        },
+        {
+          "query": "creator hub",
+          "value": 7
+        },
+        {
+          "query": "creator 5 pro",
+          "value": 7
+        },
+        {
+          "query": "app creator",
+          "value": 7
+        },
+        {
+          "query": "facebook creator",
+          "value": 7
+        },
+        {
+          "query": "digital creator",
+          "value": 7
+        },
+        {
+          "query": "top 10 creator",
+          "value": 6
+        },
+        {
+          "query": "google creator",
+          "value": 6
+        },
+        {
+          "query": "flashforge",
+          "value": 6
+        },
+        {
+          "query": "dji",
+          "value": 6
+        },
+        {
+          "query": "creator point",
+          "value": 6
+        }
+      ],
+      "rising": [
+        {
+          "query": "31134 la navette spatiale lego creator",
+          "value": 1600
+        },
+        {
+          "query": "unfinished novel by jane austen crossword clue",
+          "value": 1050
+        },
+        {
+          "query": "wunderkind crossword",
+          "value": 850
+        },
+        {
+          "query": "creater point",
+          "value": 750
+        },
+        {
+          "query": "donkey kong creator",
+          "value": 650
+        },
+        {
+          "query": "holiness crossword clue",
+          "value": 400
+        },
+        {
+          "query": "creator point",
+          "value": 300
+        },
+        {
+          "query": "beta creator",
+          "value": 300
+        },
+        {
+          "query": "creator of www",
+          "value": 160
+        },
+        {
+          "query": "zelda creator",
+          "value": 160
+        },
+        {
+          "query": "www creator",
+          "value": 130
+        },
+        {
+          "query": "crunch creator 2027",
+          "value": 120
+        },
+        {
+          "query": "deadpool creator",
+          "value": 100
+        },
+        {
+          "query": "creator of deadpool",
+          "value": 100
+        },
+        {
+          "query": "crunch creator",
+          "value": 70
+        },
+        {
+          "query": "fortnite creator portal",
+          "value": 50
+        },
+        {
+          "query": "crunch creator 2",
+          "value": 40
+        },
+        {
+          "query": "minecraft painting creator",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "keyword": "Editor",
+      "timestamp": "2026-12-24 04:42:21",
+      "filename": "related_queries_Editor_20261224_044221.json",
+      "top": [
+        {
+          "query": "pdf editor",
+          "value": 100
+        },
+        {
+          "query": "pdf",
+          "value": 98
+        },
+        {
+          "query": "editor video",
+          "value": 69
+        },
+        {
+          "query": "online editor",
+          "value": 58
+        },
+        {
+          "query": "ai editor",
+          "value": 55
+        },
+        {
+          "query": "photo editor",
+          "value": 48
+        },
+        {
+          "query": "pdf editor online",
+          "value": 24
+        },
+        {
+          "query": "photo editor ai",
+          "value": 23
+        },
+        {
+          "query": "image editor",
+          "value": 21
+        },
+        {
+          "query": "pdf editor free",
+          "value": 20
+        },
+        {
+          "query": "text editor",
+          "value": 14
+        },
+        {
+          "query": "free ai editor",
+          "value": 13
+        },
+        {
+          "query": "vs editor",
+          "value": 13
+        },
+        {
+          "query": "save editor",
+          "value": 12
+        },
+        {
+          "query": "video editor free",
+          "value": 12
+        },
+        {
+          "query": "video editor ai",
+          "value": 11
+        },
+        {
+          "query": "pdf to editor",
+          "value": 11
+        },
+        {
+          "query": "free photo editor",
+          "value": 10
+        },
+        {
+          "query": "image editor ai",
+          "value": 10
+        },
+        {
+          "query": "sejda",
+          "value": 9
+        },
+        {
+          "query": "sejda pdf",
+          "value": 9
+        },
+        {
+          "query": "pdf editor sejda",
+          "value": 9
+        },
+        {
+          "query": "pdf editor online free",
+          "value": 9
+        },
+        {
+          "query": "capcut",
+          "value": 9
+        },
+        {
+          "query": "online pdf editor free",
+          "value": 9
+        }
+      ],
+      "rising": [
+        {
+          "query": "preset editor",
+          "value": 600
+        },
+        {
+          "query": "pdf to word convert pdf to word online for free",
+          "value": 80
+        },
+        {
+          "query": "tradingview pine editor",
+          "value": 70
+        },
+        {
+          "query": "swagger editor",
+          "value": 60
+        }
+      ]
+    },
+    {
+      "keyword": "Processor",
+      "timestamp": "2026-12-24 04:42:21",
+      "filename": "related_queries_Processor_20261224_044221.json",
+      "top": [
+        {
+          "query": "food processor",
+          "value": 100
+        },
+        {
+          "query": "intel processor",
+          "value": 33
+        },
+        {
+          "query": "intel",
+          "value": 32
+        },
+        {
+          "query": "best processor",
+          "value": 30
+        },
+        {
+          "query": "amd processor",
+          "value": 23
+        },
+        {
+          "query": "ryzen processor",
+          "value": 21
+        },
+        {
+          "query": "laptop processor",
+          "value": 21
+        },
+        {
+          "query": "laptop",
+          "value": 20
+        },
+        {
+          "query": "ram",
+          "value": 17
+        },
+        {
+          "query": "snapdragon",
+          "value": 13
+        },
+        {
+          "query": "ninja",
+          "value": 13
+        },
+        {
+          "query": "blender",
+          "value": 12
+        },
+        {
+          "query": "ninja processor",
+          "value": 12
+        },
+        {
+          "query": "snapdragon processor",
+          "value": 12
+        },
+        {
+          "query": "i5 processor",
+          "value": 12
+        },
+        {
+          "query": "blender food processor",
+          "value": 11
+        },
+        {
+          "query": "food blender",
+          "value": 11
+        },
+        {
+          "query": "food processor ninja",
+          "value": 11
+        },
+        {
+          "query": "i7 processor",
+          "value": 9
+        },
+        {
+          "query": "cuisinart",
+          "value": 8
+        },
+        {
+          "query": "cuisinart food processor",
+          "value": 8
+        },
+        {
+          "query": "cpu",
+          "value": 8
+        },
+        {
+          "query": "hp",
+          "value": 8
+        },
+        {
+          "query": "payment processor",
+          "value": 7
+        },
+        {
+          "query": "best food processor",
+          "value": 7
+        }
+      ],
+      "rising": [
+        {
+          "query": "ronald food processor",
+          "value": 3200
+        },
+        {
+          "query": "amd ryzen 9 9950x3d 16-core processor",
+          "value": 350
+        },
+        {
+          "query": "quantum processor",
+          "value": 160
+        },
+        {
+          "query": "amd ryzen 9 9950x3d processor",
+          "value": 140
+        },
+        {
+          "query": "cuisinart food processor not turning on",
+          "value": 100
+        },
+        {
+          "query": "how to crush oreos without a food processor",
+          "value": 70
+        },
+        {
+          "query": "argos food processor",
+          "value": 70
+        },
+        {
+          "query": "kenwood multipro go food processor",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "keyword": "Designer",
+      "timestamp": "2026-12-24 04:44:51",
+      "filename": "related_queries_Designer_20261224_044451.json",
+      "top": [
+        {
+          "query": "the designer",
+          "value": 100
+        },
+        {
+          "query": "designer bag",
+          "value": 56
+        },
+        {
+          "query": "designer outlet",
+          "value": 52
+        },
+        {
+          "query": "mens designer",
+          "value": 44
+        },
+        {
+          "query": "designer bags",
+          "value": 43
+        },
+        {
+          "query": "interior designer",
+          "value": 43
+        },
+        {
+          "query": "graphic designer",
+          "value": 41
+        },
+        {
+          "query": "designer sale",
+          "value": 38
+        },
+        {
+          "query": "fashion designer",
+          "value": 36
+        },
+        {
+          "query": "designer shoes",
+          "value": 30
+        },
+        {
+          "query": "shoes",
+          "value": 30
+        },
+        {
+          "query": "dunnes affordable designer lookalike jumper",
+          "value": 20
+        },
+        {
+          "query": "designer dress",
+          "value": 20
+        },
+        {
+          "query": "designer brands",
+          "value": 19
+        },
+        {
+          "query": "web designer",
+          "value": 19
+        },
+        {
+          "query": "designer clothes",
+          "value": 18
+        },
+        {
+          "query": "website designer",
+          "value": 17
+        },
+        {
+          "query": "designer shirt",
+          "value": 17
+        },
+        {
+          "query": "gucci",
+          "value": 16
+        },
+        {
+          "query": "studio designer",
+          "value": 15
+        },
+        {
+          "query": "home designer",
+          "value": 14
+        },
+        {
+          "query": "coach",
+          "value": 14
+        },
+        {
+          "query": "ux designer",
+          "value": 14
+        },
+        {
+          "query": "louis vuitton",
+          "value": 13
+        },
+        {
+          "query": "designer clothing",
+          "value": 13
+        }
+      ],
+      "rising": [
+        {
+          "query": "dunnes affordable designer lookalike jumper",
+          "value": 156750
+        },
+        {
+          "query": "fair lady designer pvt ltd owner",
+          "value": 120
+        },
+        {
+          "query": "zora designer",
+          "value": 80
+        },
+        {
+          "query": "designer outlet malaga",
+          "value": 70
+        },
+        {
+          "query": "web designer near me",
+          "value": 70
+        },
+        {
+          "query": "nordstrom designer sale",
+          "value": 60
+        },
+        {
+          "query": "cotswolds designer outlet",
+          "value": 50
+        },
+        {
+          "query": "marvelous designer",
+          "value": 50
+        }
+      ]
+    },
+    {
+      "keyword": "Compiler",
+      "timestamp": "2026-12-24 04:44:51",
+      "filename": "related_queries_Compiler_20261224_044451.json",
+      "top": [
+        {
+          "query": "compiler online",
+          "value": 100
+        },
+        {
+          "query": "online",
+          "value": 98
+        },
+        {
+          "query": "compiler python",
+          "value": 47
+        },
+        {
+          "query": "python",
+          "value": 46
+        },
+        {
+          "query": "online compiler python",
+          "value": 30
+        },
+        {
+          "query": "python online",
+          "value": 30
+        },
+        {
+          "query": "online python compiler",
+          "value": 30
+        },
+        {
+          "query": "compiler java",
+          "value": 21
+        },
+        {
+          "query": "java",
+          "value": 20
+        },
+        {
+          "query": "online c compiler",
+          "value": 18
+        },
+        {
+          "query": "compiler c++",
+          "value": 17
+        },
+        {
+          "query": "c++",
+          "value": 17
+        },
+        {
+          "query": "online java compiler",
+          "value": 15
+        },
+        {
+          "query": "online c++ compiler",
+          "value": 10
+        },
+        {
+          "query": "one compiler",
+          "value": 9
+        },
+        {
+          "query": "html compiler",
+          "value": 8
+        },
+        {
+          "query": "html",
+          "value": 8
+        },
+        {
+          "query": "code compiler",
+          "value": 7
+        },
+        {
+          "query": "gdb compiler",
+          "value": 5
+        },
+        {
+          "query": "sql",
+          "value": 5
+        },
+        {
+          "query": "sql compiler",
+          "value": 5
+        },
+        {
+          "query": "programiz compiler",
+          "value": 4
+        },
+        {
+          "query": "programiz",
+          "value": 4
+        },
+        {
+          "query": "what is compiler",
+          "value": 4
+        },
+        {
+          "query": "online compiler html",
+          "value": 4
+        }
+      ],
+      "rising": [
+        {
+          "query": "dbms online compiler",
+          "value": 300
+        },
+        {
+          "query": "dontpad",
+          "value": 200
+        },
+        {
+          "query": "postgresql online compiler",
+          "value": 200
+        },
+        {
+          "query": "octave online compiler",
+          "value": 140
+        },
+        {
+          "query": "google collab",
+          "value": 140
+        },
+        {
+          "query": "emu8086 online compiler",
+          "value": 100
+        },
+        {
+          "query": "programiz sql compiler",
+          "value": 80
+        },
+        {
+          "query": "one compiler sql",
+          "value": 70
+        },
+        {
+          "query": "online clipboard",
+          "value": 70
+        },
+        {
+          "query": "assistant compiler jkssb syllabus",
+          "value": 60
+        },
+        {
+          "query": "google colab python online compiler",
+          "value": 50
+        },
+        {
+          "query": "w3schools python",
+          "value": 50
+        },
+        {
+          "query": "abhyas ai",
+          "value": 50
+        },
+        {
+          "query": "online r compiler",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "keyword": "Analyzer",
+      "timestamp": "2026-12-24 04:44:51",
+      "filename": "related_queries_Analyzer_20261224_044451.json",
+      "top": [
+        {
+          "query": "trade analyzer",
+          "value": 100
+        },
+        {
+          "query": "spectrum analyzer",
+          "value": 81
+        },
+        {
+          "query": "ai analyzer",
+          "value": 80
+        },
+        {
+          "query": "fantasy analyzer",
+          "value": 73
+        },
+        {
+          "query": "fantasy trade analyzer",
+          "value": 59
+        },
+        {
+          "query": "chess analyzer",
+          "value": 53
+        },
+        {
+          "query": "gas analyzer",
+          "value": 50
+        },
+        {
+          "query": "wifi analyzer",
+          "value": 48
+        },
+        {
+          "query": "body composition analyzer",
+          "value": 44
+        },
+        {
+          "query": "logic analyzer",
+          "value": 43
+        },
+        {
+          "query": "power analyzer",
+          "value": 38
+        },
+        {
+          "query": "network analyzer",
+          "value": 37
+        },
+        {
+          "query": "website analyzer",
+          "value": 33
+        },
+        {
+          "query": "hematology analyzer",
+          "value": 32
+        },
+        {
+          "query": "faceit",
+          "value": 32
+        },
+        {
+          "query": "faceit analyzer",
+          "value": 31
+        },
+        {
+          "query": "trade analyzer nba",
+          "value": 30
+        },
+        {
+          "query": "moisture analyzer",
+          "value": 26
+        },
+        {
+          "query": "audio analyzer",
+          "value": 25
+        },
+        {
+          "query": "data analyzer",
+          "value": 24
+        },
+        {
+          "query": "seo analyzer",
+          "value": 22
+        },
+        {
+          "query": "body fat analyzer",
+          "value": 21
+        },
+        {
+          "query": "nba trade analyzer fantasy",
+          "value": 20
+        },
+        {
+          "query": "trade analyzer basketball",
+          "value": 20
+        },
+        {
+          "query": "nba fantasy trade analyzer",
+          "value": 19
+        }
+      ],
+      "rising": [
+        {
+          "query": "body composition analyzer",
+          "value": 350
+        },
+        {
+          "query": "body fat analyzer",
+          "value": 350
+        },
+        {
+          "query": "mr sinha x",
+          "value": 160
+        },
+        {
+          "query": "followers analyzer",
+          "value": 160
+        },
+        {
+          "query": "bhiku mhatre twitter",
+          "value": 140
+        },
+        {
+          "query": "mr sinha twitter",
+          "value": 100
+        },
+        {
+          "query": "tiktok account analyzer",
+          "value": 90
+        },
+        {
+          "query": "dynasty league analyzer",
+          "value": 90
+        },
+        {
+          "query": "color contrast analyzer",
+          "value": 80
+        }
+      ]
+    },
+    {
+      "keyword": "Evaluator",
+      "timestamp": "2026-12-24 04:44:51",
+      "filename": "related_queries_Evaluator_20261224_044451.json",
+      "top": [
+        {
+          "query": "the evaluator",
+          "value": 100
+        },
+        {
+          "query": "search engine evaluator",
+          "value": 28
+        },
+        {
+          "query": "ai evaluator jobs",
+          "value": 27
+        },
+        {
+          "query": "rws",
+          "value": 16
+        },
+        {
+          "query": "evaluator meaning",
+          "value": 16
+        },
+        {
+          "query": "house evaluator",
+          "value": 11
+        },
+        {
+          "query": "csp evaluator",
+          "value": 10
+        },
+        {
+          "query": "chess evaluator",
+          "value": 9
+        },
+        {
+          "query": "search engine evaluator jobs",
+          "value": 7
+        },
+        {
+          "query": "ep evaluator",
+          "value": 7
+        },
+        {
+          "query": "aws migration evaluator",
+          "value": 4
+        },
+        {
+          "query": "pokemon card evaluator",
+          "value": 3
+        },
+        {
+          "query": "indeed",
+          "value": 3
+        },
+        {
+          "query": "fairy agent evaluator",
+          "value": 2
+        },
+        {
+          "query": "cron expression evaluator",
+          "value": 1
+        }
+      ],
+      "rising": [
+        {
+          "query": "aws migration evaluator",
+          "value": 130
+        },
+        {
+          "query": "indeed",
+          "value": 130
+        }
+      ]
+    },
+    {
+      "keyword": "Sender",
+      "timestamp": "2026-12-24 04:44:51",
+      "filename": "related_queries_Sender_20261224_044451.json",
+      "top": [
+        {
+          "query": "ard",
+          "value": 100
+        },
+        {
+          "query": "ard alpha sender verschwunden",
+          "value": 68
+        },
+        {
+          "query": "tv sender",
+          "value": 61
+        },
+        {
+          "query": "email sender",
+          "value": 58
+        },
+        {
+          "query": "return to sender",
+          "value": 54
+        },
+        {
+          "query": "one sender",
+          "value": 36
+        },
+        {
+          "query": "mail sender",
+          "value": 34
+        },
+        {
+          "query": "fernsehprogramm heute",
+          "value": 33
+        },
+        {
+          "query": "fernsehprogramm heute alle sender",
+          "value": 33
+        },
+        {
+          "query": "fernsehprogramm heute abend alle sender",
+          "value": 30
+        },
+        {
+          "query": "fernsehprogramm heute abend",
+          "value": 30
+        },
+        {
+          "query": "fernsehprogramm heute 20.15 alle sender",
+          "value": 29
+        },
+        {
+          "query": "fernsehprogramm heute abend 20.15 alle sender",
+          "value": 27
+        },
+        {
+          "query": "ard sender eingestellt",
+          "value": 16
+        },
+        {
+          "query": "radio sender",
+          "value": 16
+        },
+        {
+          "query": "whatsapp sender",
+          "value": 16
+        },
+        {
+          "query": "fernsehprogramm heute abend 20.15 alle sender hörzu",
+          "value": 16
+        },
+        {
+          "query": "tv heute",
+          "value": 15
+        },
+        {
+          "query": "sender app",
+          "value": 14
+        },
+        {
+          "query": "sms sender",
+          "value": 11
+        },
+        {
+          "query": "how to return to sender",
+          "value": 11
+        },
+        {
+          "query": "tv heute 20.15 alle sender",
+          "value": 11
+        },
+        {
+          "query": "tv heute abend 20.15 alle sender",
+          "value": 9
+        },
+        {
+          "query": "tv programm",
+          "value": 8
+        },
+        {
+          "query": "bulk sender",
+          "value": 8
+        }
+      ],
+      "rising": [
+        {
+          "query": "ard alpha sender verschwunden",
+          "value": 731800
+        },
+        {
+          "query": "peek & cloppenburg",
+          "value": 36300
+        },
+        {
+          "query": "škoda epiq",
+          "value": 31050
+        },
+        {
+          "query": "peek und cloppenburg stuttgart",
+          "value": 25900
+        },
+        {
+          "query": "xbox störung",
+          "value": 15850
+        },
+        {
+          "query": "bargeld",
+          "value": 14250
+        },
+        {
+          "query": "gebäudemodernisierungsgesetz",
+          "value": 7650
+        },
+        {
+          "query": "notarzt weimar explosion tot",
+          "value": 7500
+        },
+        {
+          "query": "florian silbereisen",
+          "value": 4200
+        },
+        {
+          "query": "steuerzahler",
+          "value": 3600
+        },
+        {
+          "query": "sergei alexandrowitsch balandin",
+          "value": 3500
+        },
+        {
+          "query": "mers coronavirus",
+          "value": 3350
+        },
+        {
+          "query": "hamburg hauptbahnhof",
+          "value": 3150
+        },
+        {
+          "query": "bargeld banken",
+          "value": 3100
+        },
+        {
+          "query": "når sender nrk grevinnen og hovmesteren",
+          "value": 2900
+        },
+        {
+          "query": "einkaufen",
+          "value": 2500
+        },
+        {
+          "query": "sturmflut",
+          "value": 2500
+        },
+        {
+          "query": "horst lichter",
+          "value": 2100
+        },
+        {
+          "query": "eva pinkelnig",
+          "value": 1950
+        },
+        {
+          "query": "atomausstieg",
+          "value": 1900
+        },
+        {
+          "query": "neue corona-variante",
+          "value": 1850
+        },
+        {
+          "query": "stade",
+          "value": 1800
+        },
+        {
+          "query": "getränk",
+          "value": 1750
+        },
+        {
+          "query": "sänger",
+          "value": 1100
+        },
+        {
+          "query": "ard",
+          "value": 550
+        }
+      ]
+    },
+    {
+      "keyword": "Receiver",
+      "timestamp": "2026-12-24 04:44:51",
+      "filename": "related_queries_Receiver_20261224_044451.json",
+      "top": [
+        {
+          "query": "wide receiver",
+          "value": 100
+        },
+        {
+          "query": "bluetooth receiver",
+          "value": 56
+        },
+        {
+          "query": "bluetooth",
+          "value": 56
+        },
+        {
+          "query": "wireless receiver",
+          "value": 54
+        },
+        {
+          "query": "receiver tv",
+          "value": 38
+        },
+        {
+          "query": "audio receiver",
+          "value": 36
+        },
+        {
+          "query": "av receiver",
+          "value": 35
+        },
+        {
+          "query": "hitch receiver",
+          "value": 33
+        },
+        {
+          "query": "stereo receiver",
+          "value": 28
+        },
+        {
+          "query": "usb receiver",
+          "value": 28
+        },
+        {
+          "query": "upper receiver",
+          "value": 27
+        },
+        {
+          "query": "yamaha receiver",
+          "value": 27
+        },
+        {
+          "query": "transmitter and receiver",
+          "value": 27
+        },
+        {
+          "query": "lower receiver",
+          "value": 27
+        },
+        {
+          "query": "receiver denon",
+          "value": 26
+        },
+        {
+          "query": "denon",
+          "value": 26
+        },
+        {
+          "query": "hdmi receiver",
+          "value": 22
+        },
+        {
+          "query": "radio receiver",
+          "value": 20
+        },
+        {
+          "query": "sony receiver",
+          "value": 18
+        },
+        {
+          "query": "logitech",
+          "value": 17
+        },
+        {
+          "query": "logitech receiver",
+          "value": 17
+        },
+        {
+          "query": "mic receiver",
+          "value": 15
+        },
+        {
+          "query": "onkyo receiver",
+          "value": 15
+        },
+        {
+          "query": "onkyo",
+          "value": 15
+        },
+        {
+          "query": "pioneer",
+          "value": 14
+        }
+      ],
+      "rising": [
+        {
+          "query": "bucs receiver misses rest season",
+          "value": 34500
+        },
+        {
+          "query": "free agent wide receiver darius slayton is reportedly signing with the minnesota vikings following a recent workout with the team.",
+          "value": 7500
+        },
+        {
+          "query": "week 16 wide receiver rankings",
+          "value": 1550
+        },
+        {
+          "query": "boise state receiver rasean jones",
+          "value": 1200
+        },
+        {
+          "query": "notre dame wide receiver arrested",
+          "value": 1050
+        },
+        {
+          "query": "notre dame receiver arrested",
+          "value": 850
+        },
+        {
+          "query": "mack hollins",
+          "value": 850
+        },
+        {
+          "query": "notre dame wide receiver",
+          "value": 400
+        },
+        {
+          "query": "logan saldate",
+          "value": 300
+        },
+        {
+          "query": "notre dame receiver",
+          "value": 300
+        },
+        {
+          "query": "patrick mahomes stats",
+          "value": 250
+        }
+      ]
+    },
+    {
+      "keyword": "Interpreter",
+      "timestamp": "2026-12-24 04:44:51",
+      "filename": "related_queries_Interpreter_20261224_044451.json",
+      "top": [
+        {
+          "query": "the interpreter",
+          "value": 100
+        },
+        {
+          "query": "language interpreter",
+          "value": 49
+        },
+        {
+          "query": "python interpreter",
+          "value": 38
+        },
+        {
+          "query": "python",
+          "value": 38
+        },
+        {
+          "query": "interpreter jobs",
+          "value": 36
+        },
+        {
+          "query": "medical interpreter",
+          "value": 34
+        },
+        {
+          "query": "what is interpreter",
+          "value": 34
+        },
+        {
+          "query": "spanish interpreter",
+          "value": 23
+        },
+        {
+          "query": "asl interpreter",
+          "value": 23
+        },
+        {
+          "query": "sign language",
+          "value": 21
+        },
+        {
+          "query": "sign language interpreter",
+          "value": 21
+        },
+        {
+          "query": "court interpreter",
+          "value": 21
+        },
+        {
+          "query": "interpreter services",
+          "value": 21
+        },
+        {
+          "query": "what is a interpreter",
+          "value": 19
+        },
+        {
+          "query": "compiler",
+          "value": 18
+        },
+        {
+          "query": "code interpreter",
+          "value": 18
+        },
+        {
+          "query": "online interpreter",
+          "value": 18
+        },
+        {
+          "query": "ai interpreter",
+          "value": 18
+        },
+        {
+          "query": "open interpreter",
+          "value": 18
+        },
+        {
+          "query": "interpreter translator",
+          "value": 16
+        },
+        {
+          "query": "my interpreter",
+          "value": 15
+        },
+        {
+          "query": "interpreter meaning",
+          "value": 14
+        },
+        {
+          "query": "interpreter job",
+          "value": 13
+        },
+        {
+          "query": "what is an interpreter",
+          "value": 12
+        },
+        {
+          "query": "interpreter of maladies",
+          "value": 12
+        }
+      ],
+      "rising": [
+        {
+          "query": "interpreter แปล ว่า",
+          "value": 170
+        },
+        {
+          "query": "apa itu interpreter",
+          "value": 130
+        },
+        {
+          "query": "interpreter meaning in hindi",
+          "value": 80
+        },
+        {
+          "query": "interpreter meaning in bengali",
+          "value": 80
+        }
+      ]
+    },
+    {
+      "keyword": "Uploader",
+      "timestamp": "2026-12-24 04:44:51",
+      "filename": "related_queries_Uploader_20261224_044451.json",
+      "top": [
+        {
+          "query": "video uploader",
+          "value": 100
+        },
+        {
+          "query": "file uploader",
+          "value": 69
+        },
+        {
+          "query": "image uploader",
+          "value": 61
+        },
+        {
+          "query": "youtube uploader",
+          "value": 47
+        },
+        {
+          "query": "the uploader has not made this video available in your country",
+          "value": 33
+        },
+        {
+          "query": "photo uploader",
+          "value": 18
+        },
+        {
+          "query": "drive uploader",
+          "value": 15
+        },
+        {
+          "query": "wwe image uploader",
+          "value": 14
+        },
+        {
+          "query": "card uploader",
+          "value": 12
+        },
+        {
+          "query": "bbc introducing uploader",
+          "value": 7
+        },
+        {
+          "query": "aura web uploader",
+          "value": 7
+        },
+        {
+          "query": "imgur",
+          "value": 6
+        },
+        {
+          "query": "wwe 2k image uploader",
+          "value": 5
+        },
+        {
+          "query": "free image uploader",
+          "value": 5
+        },
+        {
+          "query": "asset creation failed. uploader is not id verified.",
+          "value": 5
+        },
+        {
+          "query": "warcraft logs uploader",
+          "value": 5
+        },
+        {
+          "query": "pictime uploader",
+          "value": 3
+        },
+        {
+          "query": "fflogs uploader",
+          "value": 2
+        }
+      ],
+      "rising": [
+        {
+          "query": "pictime uploader",
+          "value": 160
+        },
+        {
+          "query": "bbc introducing uploader",
+          "value": 90
+        },
+        {
+          "query": "free image uploader",
+          "value": 50
+        },
+        {
+          "query": "asset creation failed. uploader is not id verified.",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "keyword": "Calculator",
+      "timestamp": "2026-12-24 04:44:51",
+      "filename": "related_queries_Calculator_20261224_044451.json",
+      "top": [
+        {
+          "query": "loan calculator",
+          "value": 100
+        },
+        {
+          "query": "age calculator",
+          "value": 95
+        },
+        {
+          "query": "bmi calculator",
+          "value": 82
+        },
+        {
+          "query": "bmi",
+          "value": 81
+        },
+        {
+          "query": "tax calculator",
+          "value": 69
+        },
+        {
+          "query": "grade calculator",
+          "value": 57
+        },
+        {
+          "query": "emi calculator",
+          "value": 56
+        },
+        {
+          "query": "mortgage calculator",
+          "value": 54
+        },
+        {
+          "query": "time calculator",
+          "value": 46
+        },
+        {
+          "query": "interest calculator",
+          "value": 46
+        },
+        {
+          "query": "date calculator",
+          "value": 45
+        },
+        {
+          "query": "calculator online",
+          "value": 38
+        },
+        {
+          "query": "gpa calculator",
+          "value": 35
+        },
+        {
+          "query": "pay calculator",
+          "value": 33
+        },
+        {
+          "query": "salary calculator",
+          "value": 29
+        },
+        {
+          "query": "calorie calculator",
+          "value": 26
+        },
+        {
+          "query": "calculator price",
+          "value": 26
+        },
+        {
+          "query": "weight calculator",
+          "value": 24
+        },
+        {
+          "query": "payment calculator",
+          "value": 23
+        },
+        {
+          "query": "percentage calculator",
+          "value": 22
+        },
+        {
+          "query": "paycheck calculator",
+          "value": 21
+        },
+        {
+          "query": "free calculator",
+          "value": 21
+        },
+        {
+          "query": "loan emi calculator",
+          "value": 21
+        },
+        {
+          "query": "google calculator",
+          "value": 21
+        },
+        {
+          "query": "sip calculator",
+          "value": 21
+        }
+      ],
+      "rising": [
+        {
+          "query": "memorie pentru calculator",
+          "value": 2850
+        },
+        {
+          "query": "female delusion calculator",
+          "value": 1300
+        },
+        {
+          "query": "destiny matrix calculator",
+          "value": 250
+        },
+        {
+          "query": "arcana calculator",
+          "value": 120
+        },
+        {
+          "query": "blox fruits calculator",
+          "value": 90
+        },
+        {
+          "query": "blox fruit calculator",
+          "value": 80
+        },
+        {
+          "query": "z score calculator",
+          "value": 80
+        },
+        {
+          "query": "iban calculator",
+          "value": 70
+        },
+        {
+          "query": "gwa calculator",
+          "value": 70
+        },
+        {
+          "query": "blox fruit value calculator",
+          "value": 60
+        },
+        {
+          "query": "cgpa calculator",
+          "value": 60
+        },
+        {
+          "query": "tax refund calculator",
+          "value": 50
+        },
+        {
+          "query": "stock average calculator",
+          "value": 50
+        },
+        {
+          "query": "dave ramsey investment calculator",
+          "value": 50
+        },
+        {
+          "query": "ltp calculator",
+          "value": 50
+        },
+        {
+          "query": "subnet calculator",
+          "value": 50
+        },
+        {
+          "query": "ip subnet calculator",
+          "value": 40
+        },
+        {
+          "query": "ramsey investment calculator",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "keyword": "Sample",
+      "timestamp": "2026-12-24 04:44:51",
+      "filename": "related_queries_Sample_20261224_044451.json",
+      "top": [
+        {
+          "query": "sample paper",
+          "value": 100
+        },
+        {
+          "query": "cbse",
+          "value": 38
+        },
+        {
+          "query": "class 10 sample paper",
+          "value": 34
+        },
+        {
+          "query": "cbse sample paper",
+          "value": 33
+        },
+        {
+          "query": "sample letter",
+          "value": 24
+        },
+        {
+          "query": "pdf sample",
+          "value": 22
+        },
+        {
+          "query": "sample paper class 12",
+          "value": 20
+        },
+        {
+          "query": "sample free",
+          "value": 19
+        },
+        {
+          "query": "sample paper class 10 cbse",
+          "value": 14
+        },
+        {
+          "query": "urine sample",
+          "value": 11
+        },
+        {
+          "query": "sample size",
+          "value": 11
+        },
+        {
+          "query": "maths sample paper",
+          "value": 10
+        },
+        {
+          "query": "cbse sample paper 2026-27",
+          "value": 10
+        },
+        {
+          "query": "science sample paper",
+          "value": 10
+        },
+        {
+          "query": "resume sample",
+          "value": 10
+        },
+        {
+          "query": "sample sale",
+          "value": 10
+        },
+        {
+          "query": "english sample paper",
+          "value": 10
+        },
+        {
+          "query": "sample pack",
+          "value": 8
+        },
+        {
+          "query": "sample papers",
+          "value": 8
+        },
+        {
+          "query": "cbse sample paper class 12",
+          "value": 8
+        },
+        {
+          "query": "samples",
+          "value": 8
+        },
+        {
+          "query": "sample meaning",
+          "value": 7
+        },
+        {
+          "query": "stool sample",
+          "value": 6
+        },
+        {
+          "query": "sample paper class 10 cbse 2026-27",
+          "value": 5
+        },
+        {
+          "query": "class 10 science sample paper",
+          "value": 5
+        }
+      ],
+      "rising": [
+        {
+          "query": "doja central cee sample",
+          "value": 1900
+        },
+        {
+          "query": "mcm sample sale",
+          "value": 650
+        },
+        {
+          "query": "linear regression tries to fit a line while ___________ the distance to each point. maximizing minimizing optimizing squaring",
+          "value": 650
+        },
+        {
+          "query": "songless",
+          "value": 500
+        },
+        {
+          "query": "lidl near me",
+          "value": 300
+        },
+        {
+          "query": "auctiontwin.shop sample page",
+          "value": 60
+        },
+        {
+          "query": "letterhead sample",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "keyword": "Template",
+      "timestamp": "2026-12-24 04:48:58",
+      "filename": "related_queries_Template_20261224_044858.json",
+      "top": [
+        {
+          "query": "capcut template",
+          "value": 100
+        },
+        {
+          "query": "capcut",
+          "value": 97
+        },
+        {
+          "query": "new template",
+          "value": 15
+        },
+        {
+          "query": "christmas template",
+          "value": 13
+        },
+        {
+          "query": "template video",
+          "value": 12
+        },
+        {
+          "query": "letter template",
+          "value": 11
+        },
+        {
+          "query": "resume",
+          "value": 11
+        },
+        {
+          "query": "resume template",
+          "value": 11
+        },
+        {
+          "query": "canva template",
+          "value": 9
+        },
+        {
+          "query": "all template",
+          "value": 9
+        },
+        {
+          "query": "new capcut template",
+          "value": 7
+        },
+        {
+          "query": "template design",
+          "value": 7
+        },
+        {
+          "query": "cap template",
+          "value": 7
+        },
+        {
+          "query": "meme template",
+          "value": 7
+        },
+        {
+          "query": "website template",
+          "value": 7
+        },
+        {
+          "query": "template cv",
+          "value": 6
+        },
+        {
+          "query": "cv",
+          "value": 6
+        },
+        {
+          "query": "use template",
+          "value": 6
+        },
+        {
+          "query": "email template",
+          "value": 6
+        },
+        {
+          "query": "capcut template download",
+          "value": 6
+        },
+        {
+          "query": "capcut download",
+          "value": 5
+        },
+        {
+          "query": "cap cut",
+          "value": 5
+        },
+        {
+          "query": "all capcut template",
+          "value": 5
+        },
+        {
+          "query": "cap cut template",
+          "value": 5
+        },
+        {
+          "query": "trending template",
+          "value": 5
+        }
+      ],
+      "rising": [
+        {
+          "query": "procreate holiday card",
+          "value": 5850
+        },
+        {
+          "query": "cvt template",
+          "value": 1150
+        },
+        {
+          "query": "procreate",
+          "value": 350
+        },
+        {
+          "query": "harada method template",
+          "value": 130
+        },
+        {
+          "query": "osm template",
+          "value": 80
+        },
+        {
+          "query": "letter from santa template free download",
+          "value": 70
+        },
+        {
+          "query": "letter from santa template",
+          "value": 70
+        },
+        {
+          "query": "gift voucher template",
+          "value": 60
+        },
+        {
+          "query": "ticket template",
+          "value": 60
+        },
+        {
+          "query": "voucher template",
+          "value": 60
+        },
+        {
+          "query": "gift certificate template free",
+          "value": 60
+        },
+        {
+          "query": "gift certificate template",
+          "value": 50
+        },
+        {
+          "query": "concert ticket template",
+          "value": 50
+        }
+      ]
+    },
+    {
+      "keyword": "Format",
+      "timestamp": "2026-12-24 04:48:58",
+      "filename": "related_queries_Format_20261224_044858.json",
+      "top": [
+        {
+          "query": "email format",
+          "value": 100
+        },
+        {
+          "query": "file format",
+          "value": 51
+        },
+        {
+          "query": "letter format",
+          "value": 50
+        },
+        {
+          "query": "pdf format",
+          "value": 47
+        },
+        {
+          "query": "excel format",
+          "value": 40
+        },
+        {
+          "query": "date format",
+          "value": 29
+        },
+        {
+          "query": "apa format",
+          "value": 22
+        },
+        {
+          "query": "resume",
+          "value": 19
+        },
+        {
+          "query": "resume format",
+          "value": 19
+        },
+        {
+          "query": "address format",
+          "value": 17
+        },
+        {
+          "query": "ai format",
+          "value": 17
+        },
+        {
+          "query": "format photo",
+          "value": 16
+        },
+        {
+          "query": "format image",
+          "value": 14
+        },
+        {
+          "query": "mla format",
+          "value": 14
+        },
+        {
+          "query": "format cv",
+          "value": 14
+        },
+        {
+          "query": "application format",
+          "value": 14
+        },
+        {
+          "query": "a4 format",
+          "value": 13
+        },
+        {
+          "query": "format meaning",
+          "value": 11
+        },
+        {
+          "query": "format instagram",
+          "value": 10
+        },
+        {
+          "query": "mail format",
+          "value": 9
+        },
+        {
+          "query": "jpg format",
+          "value": 8
+        },
+        {
+          "query": "check format",
+          "value": 8
+        },
+        {
+          "query": "a5 format",
+          "value": 7
+        },
+        {
+          "query": "format a3",
+          "value": 7
+        },
+        {
+          "query": "format json",
+          "value": 6
+        }
+      ],
+      "rising": [
+        {
+          "query": "oldest dj",
+          "value": 2000
+        },
+        {
+          "query": "format ddmmyyyy",
+          "value": 750
+        },
+        {
+          "query": "nfl playoff format",
+          "value": 110
+        },
+        {
+          "query": "portable document format",
+          "value": 70
+        },
+        {
+          "query": "diary entry format",
+          "value": 70
+        },
+        {
+          "query": "rent receipt format",
+          "value": 60
+        },
+        {
+          "query": "note making format",
+          "value": 60
+        },
+        {
+          "query": "format surat rasmi",
+          "value": 50
+        },
+        {
+          "query": "format json online",
+          "value": 50
+        },
+        {
+          "query": "ats format resume",
+          "value": 50
+        },
+        {
+          "query": "format carte postale",
+          "value": 40
+        },
+        {
+          "query": "joining letter format",
+          "value": 40
+        },
+        {
+          "query": "resign letter format",
+          "value": 40
+        },
+        {
+          "query": "guiformat",
+          "value": 40
+        },
+        {
+          "query": "offer letter format",
+          "value": 40
+        }
+      ]
+    }
+  ],
+  "grouped_snapshots": [
+    {
+      "name": "Translation And Creation",
+      "slug": "translation-and-creation",
+      "snapshots": [
+        {
+          "keyword": "Translator",
+          "timestamp": "2026-12-24 04:42:21",
+          "filename": "related_queries_Translator_20261224_044221.json",
+          "top": [
+            {
+              "query": "english translator",
+              "value": 100
+            },
+            {
+              "query": "english",
+              "value": 100
+            },
+            {
+              "query": "translator to english",
+              "value": 77
+            },
+            {
+              "query": "translator google",
+              "value": 62
+            },
+            {
+              "query": "translator tagalog",
+              "value": 22
+            },
+            {
+              "query": "spanish",
+              "value": 20
+            },
+            {
+              "query": "spanish translator",
+              "value": 20
+            },
+            {
+              "query": "language",
+              "value": 20
+            },
+            {
+              "query": "language translator",
+              "value": 19
+            },
+            {
+              "query": "tagalog english translator",
+              "value": 19
+            },
+            {
+              "query": "translator tagalog to english",
+              "value": 16
+            },
+            {
+              "query": "tagalog to english",
+              "value": 16
+            },
+            {
+              "query": "tagalog to english translator",
+              "value": 16
+            },
+            {
+              "query": "code translator",
+              "value": 12
+            },
+            {
+              "query": "hindi translator",
+              "value": 12
+            },
+            {
+              "query": "spanish translator english",
+              "value": 11
+            },
+            {
+              "query": "morse translator",
+              "value": 10
+            },
+            {
+              "query": "morse code translator",
+              "value": 10
+            },
+            {
+              "query": "morse code",
+              "value": 10
+            },
+            {
+              "query": "spanish to english translator",
+              "value": 10
+            },
+            {
+              "query": "translator english to hindi",
+              "value": 9
+            },
+            {
+              "query": "ai translator",
+              "value": 9
+            },
+            {
+              "query": "hindi english translator",
+              "value": 9
+            },
+            {
+              "query": "online translator",
+              "value": 7
+            },
+            {
+              "query": "chinese translator",
+              "value": 7
+            }
+          ],
+          "rising": [
+            {
+              "query": "znp z06 translator",
+              "value": 60
+            },
+            {
+              "query": "dog translator online free",
+              "value": 40
+            },
+            {
+              "query": "rune translator",
+              "value": 40
+            },
+            {
+              "query": "darija translator",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "keyword": "Generator",
+          "timestamp": "2026-12-24 04:42:21",
+          "filename": "related_queries_Generator_20261224_044221.json",
+          "top": [
+            {
+              "query": "ai generator",
+              "value": 100
+            },
+            {
+              "query": "video generator",
+              "value": 46
+            },
+            {
+              "query": "video ai generator",
+              "value": 40
+            },
+            {
+              "query": "random generator",
+              "value": 36
+            },
+            {
+              "query": "font",
+              "value": 30
+            },
+            {
+              "query": "font generator",
+              "value": 30
+            },
+            {
+              "query": "image generator",
+              "value": 30
+            },
+            {
+              "query": "number generator",
+              "value": 30
+            },
+            {
+              "query": "name generator",
+              "value": 25
+            },
+            {
+              "query": "qr generator",
+              "value": 22
+            },
+            {
+              "query": "ai image generator",
+              "value": 21
+            },
+            {
+              "query": "free video generator",
+              "value": 21
+            },
+            {
+              "query": "free video generator ai",
+              "value": 20
+            },
+            {
+              "query": "random number generator",
+              "value": 19
+            },
+            {
+              "query": "qr code",
+              "value": 19
+            },
+            {
+              "query": "qr code generator",
+              "value": 19
+            },
+            {
+              "query": "text generator",
+              "value": 17
+            },
+            {
+              "query": "barcode generator",
+              "value": 13
+            },
+            {
+              "query": "password generator",
+              "value": 12
+            },
+            {
+              "query": "password",
+              "value": 11
+            },
+            {
+              "query": "free image generator",
+              "value": 9
+            },
+            {
+              "query": "voice generator",
+              "value": 9
+            },
+            {
+              "query": "free image generator ai",
+              "value": 8
+            },
+            {
+              "query": "meme generator",
+              "value": 8
+            },
+            {
+              "query": "solar generator",
+              "value": 7
+            }
+          ],
+          "rising": [
+            {
+              "query": "pse outage map",
+              "value": 2150
+            },
+            {
+              "query": "higgsfield free ai cartoon video generator",
+              "value": 1500
+            },
+            {
+              "query": "non-toxic air fryer",
+              "value": 1400
+            },
+            {
+              "query": "best productivity apps 2025",
+              "value": 1350
+            },
+            {
+              "query": "kitchen tech upgrades",
+              "value": 1300
+            },
+            {
+              "query": "tech gadgets 2025",
+              "value": 1250
+            },
+            {
+              "query": "k-pop trending",
+              "value": 1200
+            },
+            {
+              "query": "streaming shows trending",
+              "value": 1150
+            },
+            {
+              "query": "trending beauty hacks",
+              "value": 1100
+            },
+            {
+              "query": "healthy cooking tools",
+              "value": 1100
+            },
+            {
+              "query": "influencer marketing trends",
+              "value": 900
+            },
+            {
+              "query": "aura points / aura slang",
+              "value": 800
+            },
+            {
+              "query": "minimalist lifestyle trend",
+              "value": 800
+            },
+            {
+              "query": "ai personal assistant",
+              "value": 750
+            },
+            {
+              "query": "ai agents",
+              "value": 190
+            },
+            {
+              "query": "zalgo text generator",
+              "value": 130
+            },
+            {
+              "query": "fake detail generator",
+              "value": 100
+            },
+            {
+              "query": "robot voice generator",
+              "value": 50
+            },
+            {
+              "query": "agnes video generator",
+              "value": 50
+            }
+          ]
+        },
+        {
+          "keyword": "Example",
+          "timestamp": "2026-12-24 04:42:21",
+          "filename": "related_queries_Example_20261224_044221.json",
+          "top": [
+            {
+              "query": "example of",
+              "value": 100
+            },
+            {
+              "query": "for example",
+              "value": 58
+            },
+            {
+              "query": "example meaning",
+              "value": 19
+            },
+            {
+              "query": "letter example",
+              "value": 6
+            },
+            {
+              "query": "pdf example",
+              "value": 6
+            },
+            {
+              "query": "resume example",
+              "value": 3
+            },
+            {
+              "query": "check example",
+              "value": 2
+            },
+            {
+              "query": "address example",
+              "value": 2
+            },
+            {
+              "query": "essay example",
+              "value": 2
+            },
+            {
+              "query": "cover letter example",
+              "value": 2
+            },
+            {
+              "query": "example cv",
+              "value": 2
+            },
+            {
+              "query": "id example",
+              "value": 1
+            },
+            {
+              "query": "for example short",
+              "value": 1
+            },
+            {
+              "query": "example synonym",
+              "value": 1
+            },
+            {
+              "query": "a bad example of a perfect curse",
+              "value": 0
+            },
+            {
+              "query": "resignation letter example",
+              "value": 0
+            },
+            {
+              "query": "publicly traded company",
+              "value": 0
+            },
+            {
+              "query": "example resumes",
+              "value": 0
+            },
+            {
+              "query": "vlookup formula in excel with example",
+              "value": 0
+            },
+            {
+              "query": "digital amhara",
+              "value": 0
+            },
+            {
+              "query": "سیکسی meaning in english with example به فارسی pdf",
+              "value": 0
+            },
+            {
+              "query": "glenelg",
+              "value": 0
+            },
+            {
+              "query": "digital amhara.et",
+              "value": 0
+            },
+            {
+              "query": "linear regression tries to fit a line while ___________ the distance to each point. maximizing minimizing optimizing squaring",
+              "value": 0
+            },
+            {
+              "query": "image synonym",
+              "value": 0
+            }
+          ],
+          "rising": [
+            {
+              "query": "glenelg",
+              "value": 1300
+            },
+            {
+              "query": "publicly traded company",
+              "value": 1100
+            },
+            {
+              "query": "linear regression tries to fit a line while ___________ the distance to each point. maximizing minimizing optimizing squaring",
+              "value": 650
+            },
+            {
+              "query": "list some examples of passive leisure.",
+              "value": 250
+            },
+            {
+              "query": "a bad example of a perfect curse",
+              "value": 130
+            },
+            {
+              "query": "digital amhara",
+              "value": 80
+            },
+            {
+              "query": "digital amhara.et",
+              "value": 70
+            },
+            {
+              "query": "سیکسی meaning in english with example به فارسی pdf",
+              "value": 60
+            },
+            {
+              "query": "example resumes",
+              "value": 40
+            },
+            {
+              "query": "resignation letter example",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "keyword": "Convert",
+          "timestamp": "2026-12-24 04:42:21",
+          "filename": "related_queries_Convert_20261224_044221.json",
+          "top": [
+            {
+              "query": "convert pdf",
+              "value": 100
+            },
+            {
+              "query": "convert to pdf",
+              "value": 89
+            },
+            {
+              "query": "convert mp3",
+              "value": 46
+            },
+            {
+              "query": "mp3",
+              "value": 43
+            },
+            {
+              "query": "convert to word",
+              "value": 42
+            },
+            {
+              "query": "free convert",
+              "value": 40
+            },
+            {
+              "query": "word to pdf",
+              "value": 37
+            },
+            {
+              "query": "pdf convert to word",
+              "value": 36
+            },
+            {
+              "query": "youtube convert",
+              "value": 35
+            },
+            {
+              "query": "convert to mp3",
+              "value": 33
+            },
+            {
+              "query": "convert jpg",
+              "value": 31
+            },
+            {
+              "query": "youtube mp3",
+              "value": 29
+            },
+            {
+              "query": "convert youtube mp3",
+              "value": 29
+            },
+            {
+              "query": "convert to jpg",
+              "value": 28
+            },
+            {
+              "query": "youtube to mp3 convert",
+              "value": 22
+            },
+            {
+              "query": "youtube to mp3",
+              "value": 22
+            },
+            {
+              "query": "convert video",
+              "value": 21
+            },
+            {
+              "query": "jpg to pdf convert",
+              "value": 18
+            },
+            {
+              "query": "convert pdf to jpg",
+              "value": 18
+            },
+            {
+              "query": "convert mp4",
+              "value": 15
+            },
+            {
+              "query": "convert to pdf free",
+              "value": 15
+            },
+            {
+              "query": "convert to excel",
+              "value": 14
+            },
+            {
+              "query": "youtube convert mp3 player",
+              "value": 14
+            },
+            {
+              "query": "youtube to mp3 player",
+              "value": 13
+            },
+            {
+              "query": "youtube to mp3 player convert",
+              "value": 13
+            }
+          ],
+          "rising": [
+            {
+              "query": "youtube audio download mp3 convert link",
+              "value": 400
+            },
+            {
+              "query": "youtube to mp3 convert and download free",
+              "value": 300
+            },
+            {
+              "query": "youtube video download mp3 convert online free",
+              "value": 110
+            },
+            {
+              "query": "convert pdf to excell",
+              "value": 60
+            },
+            {
+              "query": "convert pdf to word for free",
+              "value": 50
+            },
+            {
+              "query": "youtube to mp3 online convert download",
+              "value": 50
+            },
+            {
+              "query": "word to pdf convert pdf to word online for free",
+              "value": 50
+            },
+            {
+              "query": "convert pdf to word online free",
+              "value": 40
+            },
+            {
+              "query": "convert pdf to word online",
+              "value": 40
+            },
+            {
+              "query": "youtube video to mp3 download convert online",
+              "value": 40
+            },
+            {
+              "query": "convert word to pdf free",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "keyword": "Online",
+          "timestamp": "2026-12-24 04:42:21",
+          "filename": "related_queries_Online_20261224_044221.json",
+          "top": [
+            {
+              "query": "casino",
+              "value": 100
+            },
+            {
+              "query": "online casino",
+              "value": 99
+            },
+            {
+              "query": "game online",
+              "value": 15
+            },
+            {
+              "query": "online games",
+              "value": 15
+            },
+            {
+              "query": "online casinos",
+              "value": 15
+            },
+            {
+              "query": "gta online",
+              "value": 8
+            },
+            {
+              "query": "casino giocopuro.blog",
+              "value": 7
+            },
+            {
+              "query": "radio online",
+              "value": 5
+            },
+            {
+              "query": "sabarimala online",
+              "value": 5
+            },
+            {
+              "query": "word online",
+              "value": 5
+            },
+            {
+              "query": "casino online www.toptiercasinos.com",
+              "value": 4
+            },
+            {
+              "query": "kamal yojana apply online",
+              "value": 4
+            },
+            {
+              "query": "online sbi",
+              "value": 4
+            },
+            {
+              "query": "sbi online",
+              "value": 4
+            },
+            {
+              "query": "casino www.toptiercasinos.com",
+              "value": 4
+            },
+            {
+              "query": "cm kamal yojana apply online",
+              "value": 4
+            },
+            {
+              "query": "free online games",
+              "value": 4
+            },
+            {
+              "query": "nv casino",
+              "value": 4
+            },
+            {
+              "query": "mail online",
+              "value": 3
+            },
+            {
+              "query": "casino online 🇮🇹 casinogarmin.blog",
+              "value": 3
+            },
+            {
+              "query": "gta 6 online",
+              "value": 3
+            },
+            {
+              "query": "whatsapp online",
+              "value": 3
+            },
+            {
+              "query": "sabarimala online booking",
+              "value": 3
+            },
+            {
+              "query": "migliori casino online 🇮🇹 casinogarmin.blog",
+              "value": 2
+            },
+            {
+              "query": "casino online 🇮🇹 funfark.cc",
+              "value": 2
+            }
+          ],
+          "rising": [
+            {
+              "query": "casino giocopuro.blog",
+              "value": 83600
+            },
+            {
+              "query": "casino online www.toptiercasinos.com",
+              "value": 45000
+            },
+            {
+              "query": "casino www.toptiercasinos.com",
+              "value": 40150
+            },
+            {
+              "query": "casino online 🇮🇹 casinogarmin.blog",
+              "value": 39900
+            },
+            {
+              "query": "migliori casino online 🇮🇹 casinogarmin.blog",
+              "value": 26850
+            },
+            {
+              "query": "casino online 🇮🇹 funfark.cc",
+              "value": 18150
+            },
+            {
+              "query": "migliori casino online www.gamereactor.it",
+              "value": 18100
+            },
+            {
+              "query": "online casino 🇨🇦 jaakocasino.blog",
+              "value": 14600
+            },
+            {
+              "query": "online casino echtgeld 🇩🇪 bonusfibel.blog",
+              "value": 13650
+            },
+            {
+              "query": "casino online 🇩🇰 funfark.cc",
+              "value": 12550
+            },
+            {
+              "query": "online casinos 🇩🇪 jaakocasino.blog",
+              "value": 12200
+            },
+            {
+              "query": "winnita online 🇮🇹 casinogarmin.blog",
+              "value": 11700
+            },
+            {
+              "query": "winnita 🇮🇹 casinogarmin.blog",
+              "value": 11600
+            },
+            {
+              "query": "sabarimala online booking",
+              "value": 70
+            },
+            {
+              "query": "sabarimala online",
+              "value": 50
+            }
+          ]
+        },
+        {
+          "keyword": "Downloader",
+          "timestamp": "2026-12-24 04:42:21",
+          "filename": "related_queries_Downloader_20261224_044221.json",
+          "top": [
+            {
+              "query": "video downloader",
+              "value": 100
+            },
+            {
+              "query": "video",
+              "value": 99
+            },
+            {
+              "query": "downloader youtube",
+              "value": 40
+            },
+            {
+              "query": "instagram downloader",
+              "value": 31
+            },
+            {
+              "query": "downloader tiktok",
+              "value": 27
+            },
+            {
+              "query": "download",
+              "value": 20
+            },
+            {
+              "query": "facebook downloader",
+              "value": 20
+            },
+            {
+              "query": "youtube downloader video",
+              "value": 18
+            },
+            {
+              "query": "mp3 downloader",
+              "value": 17
+            },
+            {
+              "query": "mp3",
+              "value": 16
+            },
+            {
+              "query": "pinterest downloader",
+              "value": 13
+            },
+            {
+              "query": "facebook video downloader",
+              "value": 12
+            },
+            {
+              "query": "video downloader tiktok",
+              "value": 12
+            },
+            {
+              "query": "instagram video downloader",
+              "value": 12
+            },
+            {
+              "query": "music downloader",
+              "value": 10
+            },
+            {
+              "query": "pinterest video downloader",
+              "value": 10
+            },
+            {
+              "query": "download video",
+              "value": 10
+            },
+            {
+              "query": "twitter downloader",
+              "value": 9
+            },
+            {
+              "query": "yt downloader",
+              "value": 7
+            },
+            {
+              "query": "downloader app",
+              "value": 7
+            },
+            {
+              "query": "youtube downloader mp3",
+              "value": 6
+            },
+            {
+              "query": "youtube mp3",
+              "value": 6
+            },
+            {
+              "query": "online video downloader",
+              "value": 6
+            },
+            {
+              "query": "video downloader without watermark",
+              "value": 6
+            },
+            {
+              "query": "free video downloader",
+              "value": 6
+            }
+          ],
+          "rising": [
+            {
+              "query": "x gif downloader",
+              "value": 140
+            },
+            {
+              "query": "twitter gif downloader hd",
+              "value": 80
+            },
+            {
+              "query": "twitter gif downloader",
+              "value": 80
+            },
+            {
+              "query": "youtube video downloader application online",
+              "value": 70
+            },
+            {
+              "query": "youtube downloader audio wav mp3",
+              "value": 60
+            },
+            {
+              "query": "gif downloader",
+              "value": 50
+            },
+            {
+              "query": "ytmp3 downloader",
+              "value": 50
+            }
+          ]
+        },
+        {
+          "keyword": "Maker",
+          "timestamp": "2026-12-24 04:42:21",
+          "filename": "related_queries_Maker_20261224_044221.json",
+          "top": [
+            {
+              "query": "coffee maker",
+              "value": 100
+            },
+            {
+              "query": "ice maker",
+              "value": 88
+            },
+            {
+              "query": "the maker",
+              "value": 82
+            },
+            {
+              "query": "ai maker",
+              "value": 41
+            },
+            {
+              "query": "video maker",
+              "value": 37
+            },
+            {
+              "query": "ninja",
+              "value": 28
+            },
+            {
+              "query": "ice cream maker",
+              "value": 26
+            },
+            {
+              "query": "waffle maker",
+              "value": 20
+            },
+            {
+              "query": "bread maker",
+              "value": 18
+            },
+            {
+              "query": "world maker",
+              "value": 18
+            },
+            {
+              "query": "game maker",
+              "value": 16
+            },
+            {
+              "query": "cricut maker",
+              "value": 13
+            },
+            {
+              "query": "cricut",
+              "value": 12
+            },
+            {
+              "query": "pdf maker",
+              "value": 12
+            },
+            {
+              "query": "ninja coffee maker",
+              "value": 12
+            },
+            {
+              "query": "pfp maker",
+              "value": 12
+            },
+            {
+              "query": "keurig",
+              "value": 12
+            },
+            {
+              "query": "gif maker",
+              "value": 12
+            },
+            {
+              "query": "espresso maker",
+              "value": 12
+            },
+            {
+              "query": "keurig coffee maker",
+              "value": 11
+            },
+            {
+              "query": "gilla",
+              "value": 11
+            },
+            {
+              "query": "gilla pfp",
+              "value": 10
+            },
+            {
+              "query": "gilla maker",
+              "value": 10
+            },
+            {
+              "query": "home maker",
+              "value": 10
+            },
+            {
+              "query": "label maker",
+              "value": 10
+            }
+          ],
+          "rising": [
+            {
+              "query": "gilla pfp",
+              "value": 3500
+            },
+            {
+              "query": "gilla pfp maker",
+              "value": 3250
+            },
+            {
+              "query": "gilla",
+              "value": 2600
+            },
+            {
+              "query": "gilla maker",
+              "value": 2500
+            },
+            {
+              "query": "pfp maker",
+              "value": 650
+            },
+            {
+              "query": "vltd maker",
+              "value": 70
+            },
+            {
+              "query": "kmart slushie maker",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "keyword": "Creator",
+          "timestamp": "2026-12-24 04:42:21",
+          "filename": "related_queries_Creator_20261224_044221.json",
+          "top": [
+            {
+              "query": "the creator",
+              "value": 100
+            },
+            {
+              "query": "content creator",
+              "value": 44
+            },
+            {
+              "query": "ai creator",
+              "value": 26
+            },
+            {
+              "query": "tyler the creator",
+              "value": 24
+            },
+            {
+              "query": "lego creator",
+              "value": 20
+            },
+            {
+              "query": "video creator",
+              "value": 19
+            },
+            {
+              "query": "roblox creator",
+              "value": 18
+            },
+            {
+              "query": "tiktok creator",
+              "value": 14
+            },
+            {
+              "query": "youtube creator",
+              "value": 13
+            },
+            {
+              "query": "creator studio",
+              "value": 10
+            },
+            {
+              "query": "ugc creator",
+              "value": 9
+            },
+            {
+              "query": "game creator",
+              "value": 9
+            },
+            {
+              "query": "ugc",
+              "value": 9
+            },
+            {
+              "query": "image creator",
+              "value": 9
+            },
+            {
+              "query": "character creator",
+              "value": 8
+            },
+            {
+              "query": "creator hub",
+              "value": 7
+            },
+            {
+              "query": "creator 5 pro",
+              "value": 7
+            },
+            {
+              "query": "app creator",
+              "value": 7
+            },
+            {
+              "query": "facebook creator",
+              "value": 7
+            },
+            {
+              "query": "digital creator",
+              "value": 7
+            },
+            {
+              "query": "top 10 creator",
+              "value": 6
+            },
+            {
+              "query": "google creator",
+              "value": 6
+            },
+            {
+              "query": "flashforge",
+              "value": 6
+            },
+            {
+              "query": "dji",
+              "value": 6
+            },
+            {
+              "query": "creator point",
+              "value": 6
+            }
+          ],
+          "rising": [
+            {
+              "query": "31134 la navette spatiale lego creator",
+              "value": 1600
+            },
+            {
+              "query": "unfinished novel by jane austen crossword clue",
+              "value": 1050
+            },
+            {
+              "query": "wunderkind crossword",
+              "value": 850
+            },
+            {
+              "query": "creater point",
+              "value": 750
+            },
+            {
+              "query": "donkey kong creator",
+              "value": 650
+            },
+            {
+              "query": "holiness crossword clue",
+              "value": 400
+            },
+            {
+              "query": "creator point",
+              "value": 300
+            },
+            {
+              "query": "beta creator",
+              "value": 300
+            },
+            {
+              "query": "creator of www",
+              "value": 160
+            },
+            {
+              "query": "zelda creator",
+              "value": 160
+            },
+            {
+              "query": "www creator",
+              "value": 130
+            },
+            {
+              "query": "crunch creator 2027",
+              "value": 120
+            },
+            {
+              "query": "deadpool creator",
+              "value": 100
+            },
+            {
+              "query": "creator of deadpool",
+              "value": 100
+            },
+            {
+              "query": "crunch creator",
+              "value": 70
+            },
+            {
+              "query": "fortnite creator portal",
+              "value": 50
+            },
+            {
+              "query": "crunch creator 2",
+              "value": 40
+            },
+            {
+              "query": "minecraft painting creator",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "keyword": "Editor",
+          "timestamp": "2026-12-24 04:42:21",
+          "filename": "related_queries_Editor_20261224_044221.json",
+          "top": [
+            {
+              "query": "pdf editor",
+              "value": 100
+            },
+            {
+              "query": "pdf",
+              "value": 98
+            },
+            {
+              "query": "editor video",
+              "value": 69
+            },
+            {
+              "query": "online editor",
+              "value": 58
+            },
+            {
+              "query": "ai editor",
+              "value": 55
+            },
+            {
+              "query": "photo editor",
+              "value": 48
+            },
+            {
+              "query": "pdf editor online",
+              "value": 24
+            },
+            {
+              "query": "photo editor ai",
+              "value": 23
+            },
+            {
+              "query": "image editor",
+              "value": 21
+            },
+            {
+              "query": "pdf editor free",
+              "value": 20
+            },
+            {
+              "query": "text editor",
+              "value": 14
+            },
+            {
+              "query": "free ai editor",
+              "value": 13
+            },
+            {
+              "query": "vs editor",
+              "value": 13
+            },
+            {
+              "query": "save editor",
+              "value": 12
+            },
+            {
+              "query": "video editor free",
+              "value": 12
+            },
+            {
+              "query": "video editor ai",
+              "value": 11
+            },
+            {
+              "query": "pdf to editor",
+              "value": 11
+            },
+            {
+              "query": "free photo editor",
+              "value": 10
+            },
+            {
+              "query": "image editor ai",
+              "value": 10
+            },
+            {
+              "query": "sejda",
+              "value": 9
+            },
+            {
+              "query": "sejda pdf",
+              "value": 9
+            },
+            {
+              "query": "pdf editor sejda",
+              "value": 9
+            },
+            {
+              "query": "pdf editor online free",
+              "value": 9
+            },
+            {
+              "query": "capcut",
+              "value": 9
+            },
+            {
+              "query": "online pdf editor free",
+              "value": 9
+            }
+          ],
+          "rising": [
+            {
+              "query": "preset editor",
+              "value": 600
+            },
+            {
+              "query": "pdf to word convert pdf to word online for free",
+              "value": 80
+            },
+            {
+              "query": "tradingview pine editor",
+              "value": 70
+            },
+            {
+              "query": "swagger editor",
+              "value": 60
+            }
+          ]
+        },
+        {
+          "keyword": "Processor",
+          "timestamp": "2026-12-24 04:42:21",
+          "filename": "related_queries_Processor_20261224_044221.json",
+          "top": [
+            {
+              "query": "food processor",
+              "value": 100
+            },
+            {
+              "query": "intel processor",
+              "value": 33
+            },
+            {
+              "query": "intel",
+              "value": 32
+            },
+            {
+              "query": "best processor",
+              "value": 30
+            },
+            {
+              "query": "amd processor",
+              "value": 23
+            },
+            {
+              "query": "ryzen processor",
+              "value": 21
+            },
+            {
+              "query": "laptop processor",
+              "value": 21
+            },
+            {
+              "query": "laptop",
+              "value": 20
+            },
+            {
+              "query": "ram",
+              "value": 17
+            },
+            {
+              "query": "snapdragon",
+              "value": 13
+            },
+            {
+              "query": "ninja",
+              "value": 13
+            },
+            {
+              "query": "blender",
+              "value": 12
+            },
+            {
+              "query": "ninja processor",
+              "value": 12
+            },
+            {
+              "query": "snapdragon processor",
+              "value": 12
+            },
+            {
+              "query": "i5 processor",
+              "value": 12
+            },
+            {
+              "query": "blender food processor",
+              "value": 11
+            },
+            {
+              "query": "food blender",
+              "value": 11
+            },
+            {
+              "query": "food processor ninja",
+              "value": 11
+            },
+            {
+              "query": "i7 processor",
+              "value": 9
+            },
+            {
+              "query": "cuisinart",
+              "value": 8
+            },
+            {
+              "query": "cuisinart food processor",
+              "value": 8
+            },
+            {
+              "query": "cpu",
+              "value": 8
+            },
+            {
+              "query": "hp",
+              "value": 8
+            },
+            {
+              "query": "payment processor",
+              "value": 7
+            },
+            {
+              "query": "best food processor",
+              "value": 7
+            }
+          ],
+          "rising": [
+            {
+              "query": "ronald food processor",
+              "value": 3200
+            },
+            {
+              "query": "amd ryzen 9 9950x3d 16-core processor",
+              "value": 350
+            },
+            {
+              "query": "quantum processor",
+              "value": 160
+            },
+            {
+              "query": "amd ryzen 9 9950x3d processor",
+              "value": 140
+            },
+            {
+              "query": "cuisinart food processor not turning on",
+              "value": 100
+            },
+            {
+              "query": "how to crush oreos without a food processor",
+              "value": 70
+            },
+            {
+              "query": "argos food processor",
+              "value": 70
+            },
+            {
+              "query": "kenwood multipro go food processor",
+              "value": 40
+            }
+          ]
+        }
+      ],
+      "missing_keywords": [],
+      "configured_keywords": 10,
+      "successful_keywords": 10
+    },
+    {
+      "name": "Design And Delivery",
+      "slug": "design-and-delivery",
+      "snapshots": [
+        {
+          "keyword": "Designer",
+          "timestamp": "2026-12-24 04:44:51",
+          "filename": "related_queries_Designer_20261224_044451.json",
+          "top": [
+            {
+              "query": "the designer",
+              "value": 100
+            },
+            {
+              "query": "designer bag",
+              "value": 56
+            },
+            {
+              "query": "designer outlet",
+              "value": 52
+            },
+            {
+              "query": "mens designer",
+              "value": 44
+            },
+            {
+              "query": "designer bags",
+              "value": 43
+            },
+            {
+              "query": "interior designer",
+              "value": 43
+            },
+            {
+              "query": "graphic designer",
+              "value": 41
+            },
+            {
+              "query": "designer sale",
+              "value": 38
+            },
+            {
+              "query": "fashion designer",
+              "value": 36
+            },
+            {
+              "query": "designer shoes",
+              "value": 30
+            },
+            {
+              "query": "shoes",
+              "value": 30
+            },
+            {
+              "query": "dunnes affordable designer lookalike jumper",
+              "value": 20
+            },
+            {
+              "query": "designer dress",
+              "value": 20
+            },
+            {
+              "query": "designer brands",
+              "value": 19
+            },
+            {
+              "query": "web designer",
+              "value": 19
+            },
+            {
+              "query": "designer clothes",
+              "value": 18
+            },
+            {
+              "query": "website designer",
+              "value": 17
+            },
+            {
+              "query": "designer shirt",
+              "value": 17
+            },
+            {
+              "query": "gucci",
+              "value": 16
+            },
+            {
+              "query": "studio designer",
+              "value": 15
+            },
+            {
+              "query": "home designer",
+              "value": 14
+            },
+            {
+              "query": "coach",
+              "value": 14
+            },
+            {
+              "query": "ux designer",
+              "value": 14
+            },
+            {
+              "query": "louis vuitton",
+              "value": 13
+            },
+            {
+              "query": "designer clothing",
+              "value": 13
+            }
+          ],
+          "rising": [
+            {
+              "query": "dunnes affordable designer lookalike jumper",
+              "value": 156750
+            },
+            {
+              "query": "fair lady designer pvt ltd owner",
+              "value": 120
+            },
+            {
+              "query": "zora designer",
+              "value": 80
+            },
+            {
+              "query": "designer outlet malaga",
+              "value": 70
+            },
+            {
+              "query": "web designer near me",
+              "value": 70
+            },
+            {
+              "query": "nordstrom designer sale",
+              "value": 60
+            },
+            {
+              "query": "cotswolds designer outlet",
+              "value": 50
+            },
+            {
+              "query": "marvelous designer",
+              "value": 50
+            }
+          ]
+        },
+        {
+          "keyword": "Compiler",
+          "timestamp": "2026-12-24 04:44:51",
+          "filename": "related_queries_Compiler_20261224_044451.json",
+          "top": [
+            {
+              "query": "compiler online",
+              "value": 100
+            },
+            {
+              "query": "online",
+              "value": 98
+            },
+            {
+              "query": "compiler python",
+              "value": 47
+            },
+            {
+              "query": "python",
+              "value": 46
+            },
+            {
+              "query": "online compiler python",
+              "value": 30
+            },
+            {
+              "query": "python online",
+              "value": 30
+            },
+            {
+              "query": "online python compiler",
+              "value": 30
+            },
+            {
+              "query": "compiler java",
+              "value": 21
+            },
+            {
+              "query": "java",
+              "value": 20
+            },
+            {
+              "query": "online c compiler",
+              "value": 18
+            },
+            {
+              "query": "compiler c++",
+              "value": 17
+            },
+            {
+              "query": "c++",
+              "value": 17
+            },
+            {
+              "query": "online java compiler",
+              "value": 15
+            },
+            {
+              "query": "online c++ compiler",
+              "value": 10
+            },
+            {
+              "query": "one compiler",
+              "value": 9
+            },
+            {
+              "query": "html compiler",
+              "value": 8
+            },
+            {
+              "query": "html",
+              "value": 8
+            },
+            {
+              "query": "code compiler",
+              "value": 7
+            },
+            {
+              "query": "gdb compiler",
+              "value": 5
+            },
+            {
+              "query": "sql",
+              "value": 5
+            },
+            {
+              "query": "sql compiler",
+              "value": 5
+            },
+            {
+              "query": "programiz compiler",
+              "value": 4
+            },
+            {
+              "query": "programiz",
+              "value": 4
+            },
+            {
+              "query": "what is compiler",
+              "value": 4
+            },
+            {
+              "query": "online compiler html",
+              "value": 4
+            }
+          ],
+          "rising": [
+            {
+              "query": "dbms online compiler",
+              "value": 300
+            },
+            {
+              "query": "dontpad",
+              "value": 200
+            },
+            {
+              "query": "postgresql online compiler",
+              "value": 200
+            },
+            {
+              "query": "octave online compiler",
+              "value": 140
+            },
+            {
+              "query": "google collab",
+              "value": 140
+            },
+            {
+              "query": "emu8086 online compiler",
+              "value": 100
+            },
+            {
+              "query": "programiz sql compiler",
+              "value": 80
+            },
+            {
+              "query": "one compiler sql",
+              "value": 70
+            },
+            {
+              "query": "online clipboard",
+              "value": 70
+            },
+            {
+              "query": "assistant compiler jkssb syllabus",
+              "value": 60
+            },
+            {
+              "query": "google colab python online compiler",
+              "value": 50
+            },
+            {
+              "query": "w3schools python",
+              "value": 50
+            },
+            {
+              "query": "abhyas ai",
+              "value": 50
+            },
+            {
+              "query": "online r compiler",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "keyword": "Analyzer",
+          "timestamp": "2026-12-24 04:44:51",
+          "filename": "related_queries_Analyzer_20261224_044451.json",
+          "top": [
+            {
+              "query": "trade analyzer",
+              "value": 100
+            },
+            {
+              "query": "spectrum analyzer",
+              "value": 81
+            },
+            {
+              "query": "ai analyzer",
+              "value": 80
+            },
+            {
+              "query": "fantasy analyzer",
+              "value": 73
+            },
+            {
+              "query": "fantasy trade analyzer",
+              "value": 59
+            },
+            {
+              "query": "chess analyzer",
+              "value": 53
+            },
+            {
+              "query": "gas analyzer",
+              "value": 50
+            },
+            {
+              "query": "wifi analyzer",
+              "value": 48
+            },
+            {
+              "query": "body composition analyzer",
+              "value": 44
+            },
+            {
+              "query": "logic analyzer",
+              "value": 43
+            },
+            {
+              "query": "power analyzer",
+              "value": 38
+            },
+            {
+              "query": "network analyzer",
+              "value": 37
+            },
+            {
+              "query": "website analyzer",
+              "value": 33
+            },
+            {
+              "query": "hematology analyzer",
+              "value": 32
+            },
+            {
+              "query": "faceit",
+              "value": 32
+            },
+            {
+              "query": "faceit analyzer",
+              "value": 31
+            },
+            {
+              "query": "trade analyzer nba",
+              "value": 30
+            },
+            {
+              "query": "moisture analyzer",
+              "value": 26
+            },
+            {
+              "query": "audio analyzer",
+              "value": 25
+            },
+            {
+              "query": "data analyzer",
+              "value": 24
+            },
+            {
+              "query": "seo analyzer",
+              "value": 22
+            },
+            {
+              "query": "body fat analyzer",
+              "value": 21
+            },
+            {
+              "query": "nba trade analyzer fantasy",
+              "value": 20
+            },
+            {
+              "query": "trade analyzer basketball",
+              "value": 20
+            },
+            {
+              "query": "nba fantasy trade analyzer",
+              "value": 19
+            }
+          ],
+          "rising": [
+            {
+              "query": "body composition analyzer",
+              "value": 350
+            },
+            {
+              "query": "body fat analyzer",
+              "value": 350
+            },
+            {
+              "query": "mr sinha x",
+              "value": 160
+            },
+            {
+              "query": "followers analyzer",
+              "value": 160
+            },
+            {
+              "query": "bhiku mhatre twitter",
+              "value": 140
+            },
+            {
+              "query": "mr sinha twitter",
+              "value": 100
+            },
+            {
+              "query": "tiktok account analyzer",
+              "value": 90
+            },
+            {
+              "query": "dynasty league analyzer",
+              "value": 90
+            },
+            {
+              "query": "color contrast analyzer",
+              "value": 80
+            }
+          ]
+        },
+        {
+          "keyword": "Evaluator",
+          "timestamp": "2026-12-24 04:44:51",
+          "filename": "related_queries_Evaluator_20261224_044451.json",
+          "top": [
+            {
+              "query": "the evaluator",
+              "value": 100
+            },
+            {
+              "query": "search engine evaluator",
+              "value": 28
+            },
+            {
+              "query": "ai evaluator jobs",
+              "value": 27
+            },
+            {
+              "query": "rws",
+              "value": 16
+            },
+            {
+              "query": "evaluator meaning",
+              "value": 16
+            },
+            {
+              "query": "house evaluator",
+              "value": 11
+            },
+            {
+              "query": "csp evaluator",
+              "value": 10
+            },
+            {
+              "query": "chess evaluator",
+              "value": 9
+            },
+            {
+              "query": "search engine evaluator jobs",
+              "value": 7
+            },
+            {
+              "query": "ep evaluator",
+              "value": 7
+            },
+            {
+              "query": "aws migration evaluator",
+              "value": 4
+            },
+            {
+              "query": "pokemon card evaluator",
+              "value": 3
+            },
+            {
+              "query": "indeed",
+              "value": 3
+            },
+            {
+              "query": "fairy agent evaluator",
+              "value": 2
+            },
+            {
+              "query": "cron expression evaluator",
+              "value": 1
+            }
+          ],
+          "rising": [
+            {
+              "query": "aws migration evaluator",
+              "value": 130
+            },
+            {
+              "query": "indeed",
+              "value": 130
+            }
+          ]
+        },
+        {
+          "keyword": "Sender",
+          "timestamp": "2026-12-24 04:44:51",
+          "filename": "related_queries_Sender_20261224_044451.json",
+          "top": [
+            {
+              "query": "ard",
+              "value": 100
+            },
+            {
+              "query": "ard alpha sender verschwunden",
+              "value": 68
+            },
+            {
+              "query": "tv sender",
+              "value": 61
+            },
+            {
+              "query": "email sender",
+              "value": 58
+            },
+            {
+              "query": "return to sender",
+              "value": 54
+            },
+            {
+              "query": "one sender",
+              "value": 36
+            },
+            {
+              "query": "mail sender",
+              "value": 34
+            },
+            {
+              "query": "fernsehprogramm heute",
+              "value": 33
+            },
+            {
+              "query": "fernsehprogramm heute alle sender",
+              "value": 33
+            },
+            {
+              "query": "fernsehprogramm heute abend alle sender",
+              "value": 30
+            },
+            {
+              "query": "fernsehprogramm heute abend",
+              "value": 30
+            },
+            {
+              "query": "fernsehprogramm heute 20.15 alle sender",
+              "value": 29
+            },
+            {
+              "query": "fernsehprogramm heute abend 20.15 alle sender",
+              "value": 27
+            },
+            {
+              "query": "ard sender eingestellt",
+              "value": 16
+            },
+            {
+              "query": "radio sender",
+              "value": 16
+            },
+            {
+              "query": "whatsapp sender",
+              "value": 16
+            },
+            {
+              "query": "fernsehprogramm heute abend 20.15 alle sender hörzu",
+              "value": 16
+            },
+            {
+              "query": "tv heute",
+              "value": 15
+            },
+            {
+              "query": "sender app",
+              "value": 14
+            },
+            {
+              "query": "sms sender",
+              "value": 11
+            },
+            {
+              "query": "how to return to sender",
+              "value": 11
+            },
+            {
+              "query": "tv heute 20.15 alle sender",
+              "value": 11
+            },
+            {
+              "query": "tv heute abend 20.15 alle sender",
+              "value": 9
+            },
+            {
+              "query": "tv programm",
+              "value": 8
+            },
+            {
+              "query": "bulk sender",
+              "value": 8
+            }
+          ],
+          "rising": [
+            {
+              "query": "ard alpha sender verschwunden",
+              "value": 731800
+            },
+            {
+              "query": "peek & cloppenburg",
+              "value": 36300
+            },
+            {
+              "query": "škoda epiq",
+              "value": 31050
+            },
+            {
+              "query": "peek und cloppenburg stuttgart",
+              "value": 25900
+            },
+            {
+              "query": "xbox störung",
+              "value": 15850
+            },
+            {
+              "query": "bargeld",
+              "value": 14250
+            },
+            {
+              "query": "gebäudemodernisierungsgesetz",
+              "value": 7650
+            },
+            {
+              "query": "notarzt weimar explosion tot",
+              "value": 7500
+            },
+            {
+              "query": "florian silbereisen",
+              "value": 4200
+            },
+            {
+              "query": "steuerzahler",
+              "value": 3600
+            },
+            {
+              "query": "sergei alexandrowitsch balandin",
+              "value": 3500
+            },
+            {
+              "query": "mers coronavirus",
+              "value": 3350
+            },
+            {
+              "query": "hamburg hauptbahnhof",
+              "value": 3150
+            },
+            {
+              "query": "bargeld banken",
+              "value": 3100
+            },
+            {
+              "query": "når sender nrk grevinnen og hovmesteren",
+              "value": 2900
+            },
+            {
+              "query": "einkaufen",
+              "value": 2500
+            },
+            {
+              "query": "sturmflut",
+              "value": 2500
+            },
+            {
+              "query": "horst lichter",
+              "value": 2100
+            },
+            {
+              "query": "eva pinkelnig",
+              "value": 1950
+            },
+            {
+              "query": "atomausstieg",
+              "value": 1900
+            },
+            {
+              "query": "neue corona-variante",
+              "value": 1850
+            },
+            {
+              "query": "stade",
+              "value": 1800
+            },
+            {
+              "query": "getränk",
+              "value": 1750
+            },
+            {
+              "query": "sänger",
+              "value": 1100
+            },
+            {
+              "query": "ard",
+              "value": 550
+            }
+          ]
+        },
+        {
+          "keyword": "Receiver",
+          "timestamp": "2026-12-24 04:44:51",
+          "filename": "related_queries_Receiver_20261224_044451.json",
+          "top": [
+            {
+              "query": "wide receiver",
+              "value": 100
+            },
+            {
+              "query": "bluetooth receiver",
+              "value": 56
+            },
+            {
+              "query": "bluetooth",
+              "value": 56
+            },
+            {
+              "query": "wireless receiver",
+              "value": 54
+            },
+            {
+              "query": "receiver tv",
+              "value": 38
+            },
+            {
+              "query": "audio receiver",
+              "value": 36
+            },
+            {
+              "query": "av receiver",
+              "value": 35
+            },
+            {
+              "query": "hitch receiver",
+              "value": 33
+            },
+            {
+              "query": "stereo receiver",
+              "value": 28
+            },
+            {
+              "query": "usb receiver",
+              "value": 28
+            },
+            {
+              "query": "upper receiver",
+              "value": 27
+            },
+            {
+              "query": "yamaha receiver",
+              "value": 27
+            },
+            {
+              "query": "transmitter and receiver",
+              "value": 27
+            },
+            {
+              "query": "lower receiver",
+              "value": 27
+            },
+            {
+              "query": "receiver denon",
+              "value": 26
+            },
+            {
+              "query": "denon",
+              "value": 26
+            },
+            {
+              "query": "hdmi receiver",
+              "value": 22
+            },
+            {
+              "query": "radio receiver",
+              "value": 20
+            },
+            {
+              "query": "sony receiver",
+              "value": 18
+            },
+            {
+              "query": "logitech",
+              "value": 17
+            },
+            {
+              "query": "logitech receiver",
+              "value": 17
+            },
+            {
+              "query": "mic receiver",
+              "value": 15
+            },
+            {
+              "query": "onkyo receiver",
+              "value": 15
+            },
+            {
+              "query": "onkyo",
+              "value": 15
+            },
+            {
+              "query": "pioneer",
+              "value": 14
+            }
+          ],
+          "rising": [
+            {
+              "query": "bucs receiver misses rest season",
+              "value": 34500
+            },
+            {
+              "query": "free agent wide receiver darius slayton is reportedly signing with the minnesota vikings following a recent workout with the team.",
+              "value": 7500
+            },
+            {
+              "query": "week 16 wide receiver rankings",
+              "value": 1550
+            },
+            {
+              "query": "boise state receiver rasean jones",
+              "value": 1200
+            },
+            {
+              "query": "notre dame wide receiver arrested",
+              "value": 1050
+            },
+            {
+              "query": "notre dame receiver arrested",
+              "value": 850
+            },
+            {
+              "query": "mack hollins",
+              "value": 850
+            },
+            {
+              "query": "notre dame wide receiver",
+              "value": 400
+            },
+            {
+              "query": "logan saldate",
+              "value": 300
+            },
+            {
+              "query": "notre dame receiver",
+              "value": 300
+            },
+            {
+              "query": "patrick mahomes stats",
+              "value": 250
+            }
+          ]
+        },
+        {
+          "keyword": "Interpreter",
+          "timestamp": "2026-12-24 04:44:51",
+          "filename": "related_queries_Interpreter_20261224_044451.json",
+          "top": [
+            {
+              "query": "the interpreter",
+              "value": 100
+            },
+            {
+              "query": "language interpreter",
+              "value": 49
+            },
+            {
+              "query": "python interpreter",
+              "value": 38
+            },
+            {
+              "query": "python",
+              "value": 38
+            },
+            {
+              "query": "interpreter jobs",
+              "value": 36
+            },
+            {
+              "query": "medical interpreter",
+              "value": 34
+            },
+            {
+              "query": "what is interpreter",
+              "value": 34
+            },
+            {
+              "query": "spanish interpreter",
+              "value": 23
+            },
+            {
+              "query": "asl interpreter",
+              "value": 23
+            },
+            {
+              "query": "sign language",
+              "value": 21
+            },
+            {
+              "query": "sign language interpreter",
+              "value": 21
+            },
+            {
+              "query": "court interpreter",
+              "value": 21
+            },
+            {
+              "query": "interpreter services",
+              "value": 21
+            },
+            {
+              "query": "what is a interpreter",
+              "value": 19
+            },
+            {
+              "query": "compiler",
+              "value": 18
+            },
+            {
+              "query": "code interpreter",
+              "value": 18
+            },
+            {
+              "query": "online interpreter",
+              "value": 18
+            },
+            {
+              "query": "ai interpreter",
+              "value": 18
+            },
+            {
+              "query": "open interpreter",
+              "value": 18
+            },
+            {
+              "query": "interpreter translator",
+              "value": 16
+            },
+            {
+              "query": "my interpreter",
+              "value": 15
+            },
+            {
+              "query": "interpreter meaning",
+              "value": 14
+            },
+            {
+              "query": "interpreter job",
+              "value": 13
+            },
+            {
+              "query": "what is an interpreter",
+              "value": 12
+            },
+            {
+              "query": "interpreter of maladies",
+              "value": 12
+            }
+          ],
+          "rising": [
+            {
+              "query": "interpreter แปล ว่า",
+              "value": 170
+            },
+            {
+              "query": "apa itu interpreter",
+              "value": 130
+            },
+            {
+              "query": "interpreter meaning in hindi",
+              "value": 80
+            },
+            {
+              "query": "interpreter meaning in bengali",
+              "value": 80
+            }
+          ]
+        },
+        {
+          "keyword": "Uploader",
+          "timestamp": "2026-12-24 04:44:51",
+          "filename": "related_queries_Uploader_20261224_044451.json",
+          "top": [
+            {
+              "query": "video uploader",
+              "value": 100
+            },
+            {
+              "query": "file uploader",
+              "value": 69
+            },
+            {
+              "query": "image uploader",
+              "value": 61
+            },
+            {
+              "query": "youtube uploader",
+              "value": 47
+            },
+            {
+              "query": "the uploader has not made this video available in your country",
+              "value": 33
+            },
+            {
+              "query": "photo uploader",
+              "value": 18
+            },
+            {
+              "query": "drive uploader",
+              "value": 15
+            },
+            {
+              "query": "wwe image uploader",
+              "value": 14
+            },
+            {
+              "query": "card uploader",
+              "value": 12
+            },
+            {
+              "query": "bbc introducing uploader",
+              "value": 7
+            },
+            {
+              "query": "aura web uploader",
+              "value": 7
+            },
+            {
+              "query": "imgur",
+              "value": 6
+            },
+            {
+              "query": "wwe 2k image uploader",
+              "value": 5
+            },
+            {
+              "query": "free image uploader",
+              "value": 5
+            },
+            {
+              "query": "asset creation failed. uploader is not id verified.",
+              "value": 5
+            },
+            {
+              "query": "warcraft logs uploader",
+              "value": 5
+            },
+            {
+              "query": "pictime uploader",
+              "value": 3
+            },
+            {
+              "query": "fflogs uploader",
+              "value": 2
+            }
+          ],
+          "rising": [
+            {
+              "query": "pictime uploader",
+              "value": 160
+            },
+            {
+              "query": "bbc introducing uploader",
+              "value": 90
+            },
+            {
+              "query": "free image uploader",
+              "value": 50
+            },
+            {
+              "query": "asset creation failed. uploader is not id verified.",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "keyword": "Calculator",
+          "timestamp": "2026-12-24 04:44:51",
+          "filename": "related_queries_Calculator_20261224_044451.json",
+          "top": [
+            {
+              "query": "loan calculator",
+              "value": 100
+            },
+            {
+              "query": "age calculator",
+              "value": 95
+            },
+            {
+              "query": "bmi calculator",
+              "value": 82
+            },
+            {
+              "query": "bmi",
+              "value": 81
+            },
+            {
+              "query": "tax calculator",
+              "value": 69
+            },
+            {
+              "query": "grade calculator",
+              "value": 57
+            },
+            {
+              "query": "emi calculator",
+              "value": 56
+            },
+            {
+              "query": "mortgage calculator",
+              "value": 54
+            },
+            {
+              "query": "time calculator",
+              "value": 46
+            },
+            {
+              "query": "interest calculator",
+              "value": 46
+            },
+            {
+              "query": "date calculator",
+              "value": 45
+            },
+            {
+              "query": "calculator online",
+              "value": 38
+            },
+            {
+              "query": "gpa calculator",
+              "value": 35
+            },
+            {
+              "query": "pay calculator",
+              "value": 33
+            },
+            {
+              "query": "salary calculator",
+              "value": 29
+            },
+            {
+              "query": "calorie calculator",
+              "value": 26
+            },
+            {
+              "query": "calculator price",
+              "value": 26
+            },
+            {
+              "query": "weight calculator",
+              "value": 24
+            },
+            {
+              "query": "payment calculator",
+              "value": 23
+            },
+            {
+              "query": "percentage calculator",
+              "value": 22
+            },
+            {
+              "query": "paycheck calculator",
+              "value": 21
+            },
+            {
+              "query": "free calculator",
+              "value": 21
+            },
+            {
+              "query": "loan emi calculator",
+              "value": 21
+            },
+            {
+              "query": "google calculator",
+              "value": 21
+            },
+            {
+              "query": "sip calculator",
+              "value": 21
+            }
+          ],
+          "rising": [
+            {
+              "query": "memorie pentru calculator",
+              "value": 2850
+            },
+            {
+              "query": "female delusion calculator",
+              "value": 1300
+            },
+            {
+              "query": "destiny matrix calculator",
+              "value": 250
+            },
+            {
+              "query": "arcana calculator",
+              "value": 120
+            },
+            {
+              "query": "blox fruits calculator",
+              "value": 90
+            },
+            {
+              "query": "blox fruit calculator",
+              "value": 80
+            },
+            {
+              "query": "z score calculator",
+              "value": 80
+            },
+            {
+              "query": "iban calculator",
+              "value": 70
+            },
+            {
+              "query": "gwa calculator",
+              "value": 70
+            },
+            {
+              "query": "blox fruit value calculator",
+              "value": 60
+            },
+            {
+              "query": "cgpa calculator",
+              "value": 60
+            },
+            {
+              "query": "tax refund calculator",
+              "value": 50
+            },
+            {
+              "query": "stock average calculator",
+              "value": 50
+            },
+            {
+              "query": "dave ramsey investment calculator",
+              "value": 50
+            },
+            {
+              "query": "ltp calculator",
+              "value": 50
+            },
+            {
+              "query": "subnet calculator",
+              "value": 50
+            },
+            {
+              "query": "ip subnet calculator",
+              "value": 40
+            },
+            {
+              "query": "ramsey investment calculator",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "keyword": "Sample",
+          "timestamp": "2026-12-24 04:44:51",
+          "filename": "related_queries_Sample_20261224_044451.json",
+          "top": [
+            {
+              "query": "sample paper",
+              "value": 100
+            },
+            {
+              "query": "cbse",
+              "value": 38
+            },
+            {
+              "query": "class 10 sample paper",
+              "value": 34
+            },
+            {
+              "query": "cbse sample paper",
+              "value": 33
+            },
+            {
+              "query": "sample letter",
+              "value": 24
+            },
+            {
+              "query": "pdf sample",
+              "value": 22
+            },
+            {
+              "query": "sample paper class 12",
+              "value": 20
+            },
+            {
+              "query": "sample free",
+              "value": 19
+            },
+            {
+              "query": "sample paper class 10 cbse",
+              "value": 14
+            },
+            {
+              "query": "urine sample",
+              "value": 11
+            },
+            {
+              "query": "sample size",
+              "value": 11
+            },
+            {
+              "query": "maths sample paper",
+              "value": 10
+            },
+            {
+              "query": "cbse sample paper 2026-27",
+              "value": 10
+            },
+            {
+              "query": "science sample paper",
+              "value": 10
+            },
+            {
+              "query": "resume sample",
+              "value": 10
+            },
+            {
+              "query": "sample sale",
+              "value": 10
+            },
+            {
+              "query": "english sample paper",
+              "value": 10
+            },
+            {
+              "query": "sample pack",
+              "value": 8
+            },
+            {
+              "query": "sample papers",
+              "value": 8
+            },
+            {
+              "query": "cbse sample paper class 12",
+              "value": 8
+            },
+            {
+              "query": "samples",
+              "value": 8
+            },
+            {
+              "query": "sample meaning",
+              "value": 7
+            },
+            {
+              "query": "stool sample",
+              "value": 6
+            },
+            {
+              "query": "sample paper class 10 cbse 2026-27",
+              "value": 5
+            },
+            {
+              "query": "class 10 science sample paper",
+              "value": 5
+            }
+          ],
+          "rising": [
+            {
+              "query": "doja central cee sample",
+              "value": 1900
+            },
+            {
+              "query": "mcm sample sale",
+              "value": 650
+            },
+            {
+              "query": "linear regression tries to fit a line while ___________ the distance to each point. maximizing minimizing optimizing squaring",
+              "value": 650
+            },
+            {
+              "query": "songless",
+              "value": 500
+            },
+            {
+              "query": "lidl near me",
+              "value": 300
+            },
+            {
+              "query": "auctiontwin.shop sample page",
+              "value": 60
+            },
+            {
+              "query": "letterhead sample",
+              "value": 40
+            }
+          ]
+        }
+      ],
+      "missing_keywords": [],
+      "configured_keywords": 10,
+      "successful_keywords": 10
+    },
+    {
+      "name": "Templates And Discovery",
+      "slug": "templates-and-discovery",
+      "snapshots": [
+        {
+          "keyword": "Template",
+          "timestamp": "2026-12-24 04:48:58",
+          "filename": "related_queries_Template_20261224_044858.json",
+          "top": [
+            {
+              "query": "capcut template",
+              "value": 100
+            },
+            {
+              "query": "capcut",
+              "value": 97
+            },
+            {
+              "query": "new template",
+              "value": 15
+            },
+            {
+              "query": "christmas template",
+              "value": 13
+            },
+            {
+              "query": "template video",
+              "value": 12
+            },
+            {
+              "query": "letter template",
+              "value": 11
+            },
+            {
+              "query": "resume",
+              "value": 11
+            },
+            {
+              "query": "resume template",
+              "value": 11
+            },
+            {
+              "query": "canva template",
+              "value": 9
+            },
+            {
+              "query": "all template",
+              "value": 9
+            },
+            {
+              "query": "new capcut template",
+              "value": 7
+            },
+            {
+              "query": "template design",
+              "value": 7
+            },
+            {
+              "query": "cap template",
+              "value": 7
+            },
+            {
+              "query": "meme template",
+              "value": 7
+            },
+            {
+              "query": "website template",
+              "value": 7
+            },
+            {
+              "query": "template cv",
+              "value": 6
+            },
+            {
+              "query": "cv",
+              "value": 6
+            },
+            {
+              "query": "use template",
+              "value": 6
+            },
+            {
+              "query": "email template",
+              "value": 6
+            },
+            {
+              "query": "capcut template download",
+              "value": 6
+            },
+            {
+              "query": "capcut download",
+              "value": 5
+            },
+            {
+              "query": "cap cut",
+              "value": 5
+            },
+            {
+              "query": "all capcut template",
+              "value": 5
+            },
+            {
+              "query": "cap cut template",
+              "value": 5
+            },
+            {
+              "query": "trending template",
+              "value": 5
+            }
+          ],
+          "rising": [
+            {
+              "query": "procreate holiday card",
+              "value": 5850
+            },
+            {
+              "query": "cvt template",
+              "value": 1150
+            },
+            {
+              "query": "procreate",
+              "value": 350
+            },
+            {
+              "query": "harada method template",
+              "value": 130
+            },
+            {
+              "query": "osm template",
+              "value": 80
+            },
+            {
+              "query": "letter from santa template free download",
+              "value": 70
+            },
+            {
+              "query": "letter from santa template",
+              "value": 70
+            },
+            {
+              "query": "gift voucher template",
+              "value": 60
+            },
+            {
+              "query": "ticket template",
+              "value": 60
+            },
+            {
+              "query": "voucher template",
+              "value": 60
+            },
+            {
+              "query": "gift certificate template free",
+              "value": 60
+            },
+            {
+              "query": "gift certificate template",
+              "value": 50
+            },
+            {
+              "query": "concert ticket template",
+              "value": 50
+            }
+          ]
+        },
+        {
+          "keyword": "Format",
+          "timestamp": "2026-12-24 04:48:58",
+          "filename": "related_queries_Format_20261224_044858.json",
+          "top": [
+            {
+              "query": "email format",
+              "value": 100
+            },
+            {
+              "query": "file format",
+              "value": 51
+            },
+            {
+              "query": "letter format",
+              "value": 50
+            },
+            {
+              "query": "pdf format",
+              "value": 47
+            },
+            {
+              "query": "excel format",
+              "value": 40
+            },
+            {
+              "query": "date format",
+              "value": 29
+            },
+            {
+              "query": "apa format",
+              "value": 22
+            },
+            {
+              "query": "resume",
+              "value": 19
+            },
+            {
+              "query": "resume format",
+              "value": 19
+            },
+            {
+              "query": "address format",
+              "value": 17
+            },
+            {
+              "query": "ai format",
+              "value": 17
+            },
+            {
+              "query": "format photo",
+              "value": 16
+            },
+            {
+              "query": "format image",
+              "value": 14
+            },
+            {
+              "query": "mla format",
+              "value": 14
+            },
+            {
+              "query": "format cv",
+              "value": 14
+            },
+            {
+              "query": "application format",
+              "value": 14
+            },
+            {
+              "query": "a4 format",
+              "value": 13
+            },
+            {
+              "query": "format meaning",
+              "value": 11
+            },
+            {
+              "query": "format instagram",
+              "value": 10
+            },
+            {
+              "query": "mail format",
+              "value": 9
+            },
+            {
+              "query": "jpg format",
+              "value": 8
+            },
+            {
+              "query": "check format",
+              "value": 8
+            },
+            {
+              "query": "a5 format",
+              "value": 7
+            },
+            {
+              "query": "format a3",
+              "value": 7
+            },
+            {
+              "query": "format json",
+              "value": 6
+            }
+          ],
+          "rising": [
+            {
+              "query": "oldest dj",
+              "value": 2000
+            },
+            {
+              "query": "format ddmmyyyy",
+              "value": 750
+            },
+            {
+              "query": "nfl playoff format",
+              "value": 110
+            },
+            {
+              "query": "portable document format",
+              "value": 70
+            },
+            {
+              "query": "diary entry format",
+              "value": 70
+            },
+            {
+              "query": "rent receipt format",
+              "value": 60
+            },
+            {
+              "query": "note making format",
+              "value": 60
+            },
+            {
+              "query": "format surat rasmi",
+              "value": 50
+            },
+            {
+              "query": "format json online",
+              "value": 50
+            },
+            {
+              "query": "ats format resume",
+              "value": 50
+            },
+            {
+              "query": "format carte postale",
+              "value": 40
+            },
+            {
+              "query": "joining letter format",
+              "value": 40
+            },
+            {
+              "query": "resign letter format",
+              "value": 40
+            },
+            {
+              "query": "guiformat",
+              "value": 40
+            },
+            {
+              "query": "offer letter format",
+              "value": 40
+            }
+          ]
+        }
+      ],
+      "missing_keywords": [
+        "Builder",
+        "Scheme",
+        "Pattern",
+        "Checker",
+        "Detector",
+        "Scraper",
+        "Manager",
+        "Explorer"
+      ],
+      "configured_keywords": 10,
+      "successful_keywords": 2
+    },
+    {
+      "name": "Planning And Tracking",
+      "slug": "planning-and-tracking",
+      "snapshots": [],
+      "missing_keywords": [
+        "Dashboard",
+        "Planner",
+        "Tracker",
+        "Recorder",
+        "Optimizer"
+      ],
+      "configured_keywords": 5,
+      "successful_keywords": 0
+    },
+    {
+      "name": "Automation And Monitoring",
+      "slug": "automation-and-monitoring",
+      "snapshots": [],
+      "missing_keywords": [
+        "Scheduler",
+        "Converter",
+        "Viewer",
+        "Extractor",
+        "Monitor",
+        "Notifier",
+        "Verifier",
+        "Simulator",
+        "Assistant",
+        "Constructor"
+      ],
+      "configured_keywords": 10,
+      "successful_keywords": 0
+    },
+    {
+      "name": "Navigation And Response",
+      "slug": "navigation-and-response",
+      "snapshots": [],
+      "missing_keywords": [
+        "Comparator",
+        "Navigator",
+        "Syncer",
+        "Connector",
+        "Cataloger",
+        "Responder"
+      ],
+      "configured_keywords": 6,
+      "successful_keywords": 0
+    }
+  ],
+  "high_rising_trends": [
+    {
+      "keyword": "Generator",
+      "query": "pse outage map",
+      "value": 2150
+    },
+    {
+      "keyword": "Generator",
+      "query": "higgsfield free ai cartoon video generator",
+      "value": 1500
+    },
+    {
+      "keyword": "Generator",
+      "query": "non-toxic air fryer",
+      "value": 1400
+    },
+    {
+      "keyword": "Generator",
+      "query": "best productivity apps 2025",
+      "value": 1350
+    },
+    {
+      "keyword": "Generator",
+      "query": "kitchen tech upgrades",
+      "value": 1300
+    },
+    {
+      "keyword": "Generator",
+      "query": "tech gadgets 2025",
+      "value": 1250
+    },
+    {
+      "keyword": "Generator",
+      "query": "k-pop trending",
+      "value": 1200
+    },
+    {
+      "keyword": "Generator",
+      "query": "streaming shows trending",
+      "value": 1150
+    },
+    {
+      "keyword": "Generator",
+      "query": "trending beauty hacks",
+      "value": 1100
+    },
+    {
+      "keyword": "Generator",
+      "query": "healthy cooking tools",
+      "value": 1100
+    },
+    {
+      "keyword": "Generator",
+      "query": "influencer marketing trends",
+      "value": 900
+    },
+    {
+      "keyword": "Generator",
+      "query": "aura points / aura slang",
+      "value": 800
+    },
+    {
+      "keyword": "Generator",
+      "query": "minimalist lifestyle trend",
+      "value": 800
+    },
+    {
+      "keyword": "Generator",
+      "query": "ai personal assistant",
+      "value": 750
+    },
+    {
+      "keyword": "Example",
+      "query": "glenelg",
+      "value": 1300
+    },
+    {
+      "keyword": "Example",
+      "query": "publicly traded company",
+      "value": 1100
+    },
+    {
+      "keyword": "Example",
+      "query": "linear regression tries to fit a line while ___________ the distance to each point. maximizing minimizing optimizing squaring",
+      "value": 650
+    },
+    {
+      "keyword": "Online",
+      "query": "casino giocopuro.blog",
+      "value": 83600
+    },
+    {
+      "keyword": "Online",
+      "query": "casino online www.toptiercasinos.com",
+      "value": 45000
+    },
+    {
+      "keyword": "Online",
+      "query": "casino www.toptiercasinos.com",
+      "value": 40150
+    },
+    {
+      "keyword": "Online",
+      "query": "casino online 🇮🇹 casinogarmin.blog",
+      "value": 39900
+    },
+    {
+      "keyword": "Online",
+      "query": "migliori casino online 🇮🇹 casinogarmin.blog",
+      "value": 26850
+    },
+    {
+      "keyword": "Online",
+      "query": "casino online 🇮🇹 funfark.cc",
+      "value": 18150
+    },
+    {
+      "keyword": "Online",
+      "query": "migliori casino online www.gamereactor.it",
+      "value": 18100
+    },
+    {
+      "keyword": "Online",
+      "query": "online casino 🇨🇦 jaakocasino.blog",
+      "value": 14600
+    },
+    {
+      "keyword": "Online",
+      "query": "online casino echtgeld 🇩🇪 bonusfibel.blog",
+      "value": 13650
+    },
+    {
+      "keyword": "Online",
+      "query": "casino online 🇩🇰 funfark.cc",
+      "value": 12550
+    },
+    {
+      "keyword": "Online",
+      "query": "online casinos 🇩🇪 jaakocasino.blog",
+      "value": 12200
+    },
+    {
+      "keyword": "Online",
+      "query": "winnita online 🇮🇹 casinogarmin.blog",
+      "value": 11700
+    },
+    {
+      "keyword": "Online",
+      "query": "winnita 🇮🇹 casinogarmin.blog",
+      "value": 11600
+    },
+    {
+      "keyword": "Maker",
+      "query": "gilla pfp",
+      "value": 3500
+    },
+    {
+      "keyword": "Maker",
+      "query": "gilla pfp maker",
+      "value": 3250
+    },
+    {
+      "keyword": "Maker",
+      "query": "gilla",
+      "value": 2600
+    },
+    {
+      "keyword": "Maker",
+      "query": "gilla maker",
+      "value": 2500
+    },
+    {
+      "keyword": "Maker",
+      "query": "pfp maker",
+      "value": 650
+    },
+    {
+      "keyword": "Creator",
+      "query": "31134 la navette spatiale lego creator",
+      "value": 1600
+    },
+    {
+      "keyword": "Creator",
+      "query": "unfinished novel by jane austen crossword clue",
+      "value": 1050
+    },
+    {
+      "keyword": "Creator",
+      "query": "wunderkind crossword",
+      "value": 850
+    },
+    {
+      "keyword": "Creator",
+      "query": "creater point",
+      "value": 750
+    },
+    {
+      "keyword": "Creator",
+      "query": "donkey kong creator",
+      "value": 650
+    },
+    {
+      "keyword": "Editor",
+      "query": "preset editor",
+      "value": 600
+    },
+    {
+      "keyword": "Processor",
+      "query": "ronald food processor",
+      "value": 3200
+    },
+    {
+      "keyword": "Designer",
+      "query": "dunnes affordable designer lookalike jumper",
+      "value": 156750
+    },
+    {
+      "keyword": "Sender",
+      "query": "ard alpha sender verschwunden",
+      "value": 731800
+    },
+    {
+      "keyword": "Sender",
+      "query": "peek & cloppenburg",
+      "value": 36300
+    },
+    {
+      "keyword": "Sender",
+      "query": "škoda epiq",
+      "value": 31050
+    },
+    {
+      "keyword": "Sender",
+      "query": "peek und cloppenburg stuttgart",
+      "value": 25900
+    },
+    {
+      "keyword": "Sender",
+      "query": "xbox störung",
+      "value": 15850
+    },
+    {
+      "keyword": "Sender",
+      "query": "bargeld",
+      "value": 14250
+    },
+    {
+      "keyword": "Sender",
+      "query": "gebäudemodernisierungsgesetz",
+      "value": 7650
+    },
+    {
+      "keyword": "Sender",
+      "query": "notarzt weimar explosion tot",
+      "value": 7500
+    },
+    {
+      "keyword": "Sender",
+      "query": "florian silbereisen",
+      "value": 4200
+    },
+    {
+      "keyword": "Sender",
+      "query": "steuerzahler",
+      "value": 3600
+    },
+    {
+      "keyword": "Sender",
+      "query": "sergei alexandrowitsch balandin",
+      "value": 3500
+    },
+    {
+      "keyword": "Sender",
+      "query": "mers coronavirus",
+      "value": 3350
+    },
+    {
+      "keyword": "Sender",
+      "query": "hamburg hauptbahnhof",
+      "value": 3150
+    },
+    {
+      "keyword": "Sender",
+      "query": "bargeld banken",
+      "value": 3100
+    },
+    {
+      "keyword": "Sender",
+      "query": "når sender nrk grevinnen og hovmesteren",
+      "value": 2900
+    },
+    {
+      "keyword": "Sender",
+      "query": "einkaufen",
+      "value": 2500
+    },
+    {
+      "keyword": "Sender",
+      "query": "sturmflut",
+      "value": 2500
+    },
+    {
+      "keyword": "Sender",
+      "query": "horst lichter",
+      "value": 2100
+    },
+    {
+      "keyword": "Sender",
+      "query": "eva pinkelnig",
+      "value": 1950
+    },
+    {
+      "keyword": "Sender",
+      "query": "atomausstieg",
+      "value": 1900
+    },
+    {
+      "keyword": "Sender",
+      "query": "neue corona-variante",
+      "value": 1850
+    },
+    {
+      "keyword": "Sender",
+      "query": "stade",
+      "value": 1800
+    },
+    {
+      "keyword": "Sender",
+      "query": "getränk",
+      "value": 1750
+    },
+    {
+      "keyword": "Sender",
+      "query": "sänger",
+      "value": 1100
+    },
+    {
+      "keyword": "Sender",
+      "query": "ard",
+      "value": 550
+    },
+    {
+      "keyword": "Receiver",
+      "query": "bucs receiver misses rest season",
+      "value": 34500
+    },
+    {
+      "keyword": "Receiver",
+      "query": "free agent wide receiver darius slayton is reportedly signing with the minnesota vikings following a recent workout with the team.",
+      "value": 7500
+    },
+    {
+      "keyword": "Receiver",
+      "query": "week 16 wide receiver rankings",
+      "value": 1550
+    },
+    {
+      "keyword": "Receiver",
+      "query": "boise state receiver rasean jones",
+      "value": 1200
+    },
+    {
+      "keyword": "Receiver",
+      "query": "notre dame wide receiver arrested",
+      "value": 1050
+    },
+    {
+      "keyword": "Receiver",
+      "query": "notre dame receiver arrested",
+      "value": 850
+    },
+    {
+      "keyword": "Receiver",
+      "query": "mack hollins",
+      "value": 850
+    },
+    {
+      "keyword": "Calculator",
+      "query": "memorie pentru calculator",
+      "value": 2850
+    },
+    {
+      "keyword": "Calculator",
+      "query": "female delusion calculator",
+      "value": 1300
+    },
+    {
+      "keyword": "Sample",
+      "query": "doja central cee sample",
+      "value": 1900
+    },
+    {
+      "keyword": "Sample",
+      "query": "mcm sample sale",
+      "value": 650
+    },
+    {
+      "keyword": "Sample",
+      "query": "linear regression tries to fit a line while ___________ the distance to each point. maximizing minimizing optimizing squaring",
+      "value": 650
+    },
+    {
+      "keyword": "Template",
+      "query": "procreate holiday card",
+      "value": 5850
+    },
+    {
+      "keyword": "Template",
+      "query": "cvt template",
+      "value": 1150
+    },
+    {
+      "keyword": "Format",
+      "query": "oldest dj",
+      "value": 2000
+    },
+    {
+      "keyword": "Format",
+      "query": "format ddmmyyyy",
+      "value": 750
+    }
+  ],
+  "summary": {
+    "configured_keywords": 51,
+    "successful_keywords": 22,
+    "failed_keywords": 29,
+    "high_rising_count": 84
+  },
+  "files": {
+    "csv": "data/20261224/daily_report_20261224.csv",
+    "json": "data/20261224/snapshot.json",
+    "history": "data/history.json",
+    "assets": [
+      "data/20261224/daily_report_20261224.csv",
+      "data/20261224/related_queries_Analyzer_20261224_044451.json",
+      "data/20261224/related_queries_Calculator_20261224_044451.json",
+      "data/20261224/related_queries_Compiler_20261224_044451.json",
+      "data/20261224/related_queries_Convert_20261224_044221.json",
+      "data/20261224/related_queries_Creator_20261224_044221.json",
+      "data/20261224/related_queries_Designer_20261224_044451.json",
+      "data/20261224/related_queries_Downloader_20261224_044221.json",
+      "data/20261224/related_queries_Editor_20261224_044221.json",
+      "data/20261224/related_queries_Evaluator_20261224_044451.json",
+      "data/20261224/related_queries_Example_20261224_044221.json",
+      "data/20261224/related_queries_Format_20261224_044858.json",
+      "data/20261224/related_queries_Generator_20261224_044221.json",
+      "data/20261224/related_queries_Interpreter_20261224_044451.json",
+      "data/20261224/related_queries_Maker_20261224_044221.json",
+      "data/20261224/related_queries_Online_20261224_044221.json",
+      "data/20261224/related_queries_Processor_20261224_044221.json",
+      "data/20261224/related_queries_Receiver_20261224_044451.json",
+      "data/20261224/related_queries_Sample_20261224_044451.json",
+      "data/20261224/related_queries_Sender_20261224_044451.json",
+      "data/20261224/related_queries_Template_20261224_044858.json",
+      "data/20261224/related_queries_Translator_20261224_044221.json",
+      "data/20261224/related_queries_Uploader_20261224_044451.json"
+    ]
+  }
+}
