@@ -1,0 +1,1320 @@
+{
+  "date": "20261231",
+  "generated_at": "2026-12-31 08:06:33",
+  "requested_timeframe": "last-3-d",
+  "resolved_timeframe": "2026-12-28 2026-12-31",
+  "region": "Global",
+  "source_directory": "data_20261231",
+  "snapshots": [
+    {
+      "keyword": "Creator",
+      "timestamp": "2026-12-31 07:45:01",
+      "filename": "related_queries_Creator_20261231_074501.json",
+      "top": [
+        {
+          "query": "the creator",
+          "value": 100
+        },
+        {
+          "query": "content creator",
+          "value": 44
+        },
+        {
+          "query": "tyler the creator",
+          "value": 23
+        },
+        {
+          "query": "ai creator",
+          "value": 23
+        },
+        {
+          "query": "creator roblox",
+          "value": 20
+        },
+        {
+          "query": "video creator",
+          "value": 17
+        },
+        {
+          "query": "lego creator",
+          "value": 16
+        },
+        {
+          "query": "tiktok creator",
+          "value": 13
+        },
+        {
+          "query": "youtube creator",
+          "value": 13
+        },
+        {
+          "query": "ugc",
+          "value": 10
+        },
+        {
+          "query": "ugc creator",
+          "value": 10
+        },
+        {
+          "query": "creator studio",
+          "value": 9
+        },
+        {
+          "query": "creator 5 pro",
+          "value": 9
+        },
+        {
+          "query": "game creator",
+          "value": 9
+        },
+        {
+          "query": "creator hub",
+          "value": 8
+        },
+        {
+          "query": "flashforge",
+          "value": 8
+        },
+        {
+          "query": "image creator",
+          "value": 8
+        },
+        {
+          "query": "flashforge creator 5",
+          "value": 8
+        },
+        {
+          "query": "character creator",
+          "value": 8
+        },
+        {
+          "query": "digital creator",
+          "value": 7
+        },
+        {
+          "query": "app creator",
+          "value": 7
+        },
+        {
+          "query": "facebook creator",
+          "value": 6
+        },
+        {
+          "query": "creator code",
+          "value": 6
+        },
+        {
+          "query": "walmart creator",
+          "value": 6
+        },
+        {
+          "query": "avatar creator",
+          "value": 6
+        }
+      ],
+      "rising": [
+        {
+          "query": "machu picchu creator",
+          "value": 1600
+        },
+        {
+          "query": "te deum",
+          "value": 450
+        },
+        {
+          "query": "veni creator",
+          "value": 200
+        },
+        {
+          "query": "veni creator spiritus",
+          "value": 160
+        },
+        {
+          "query": "walmart creator program",
+          "value": 130
+        },
+        {
+          "query": "zoho creator login",
+          "value": 120
+        },
+        {
+          "query": "james bond creator",
+          "value": 110
+        },
+        {
+          "query": "ltk creator",
+          "value": 100
+        },
+        {
+          "query": "dj drop creator",
+          "value": 100
+        },
+        {
+          "query": "zoho creator",
+          "value": 90
+        },
+        {
+          "query": "pdf24 creator download",
+          "value": 90
+        },
+        {
+          "query": "walmart creator",
+          "value": 90
+        },
+        {
+          "query": "amazon creator hub",
+          "value": 90
+        },
+        {
+          "query": "shein creator",
+          "value": 70
+        },
+        {
+          "query": "sideshift",
+          "value": 70
+        },
+        {
+          "query": "pdf24 creator",
+          "value": 60
+        },
+        {
+          "query": "lidl near me",
+          "value": 60
+        },
+        {
+          "query": "ugc content creator",
+          "value": 60
+        },
+        {
+          "query": "content creator jobs",
+          "value": 60
+        },
+        {
+          "query": "what is ugc creator",
+          "value": 60
+        },
+        {
+          "query": "wedding content creator",
+          "value": 60
+        },
+        {
+          "query": "target creator program",
+          "value": 60
+        },
+        {
+          "query": "pdf 24 creator",
+          "value": 60
+        },
+        {
+          "query": "what is a ugc creator",
+          "value": 50
+        },
+        {
+          "query": "shein creator center",
+          "value": 50
+        }
+      ]
+    },
+    {
+      "keyword": "Editor",
+      "timestamp": "2026-12-31 07:45:01",
+      "filename": "related_queries_Editor_20261231_074501.json",
+      "top": [
+        {
+          "query": "pdf",
+          "value": 100
+        },
+        {
+          "query": "editor pdf",
+          "value": 98
+        },
+        {
+          "query": "editor video",
+          "value": 77
+        },
+        {
+          "query": "ai editor",
+          "value": 65
+        },
+        {
+          "query": "online editor",
+          "value": 58
+        },
+        {
+          "query": "photo editor",
+          "value": 54
+        },
+        {
+          "query": "photo ai editor",
+          "value": 25
+        },
+        {
+          "query": "ai photo",
+          "value": 25
+        },
+        {
+          "query": "pdf online editor",
+          "value": 25
+        },
+        {
+          "query": "image editor",
+          "value": 25
+        },
+        {
+          "query": "pdf editor free",
+          "value": 19
+        },
+        {
+          "query": "vs editor",
+          "value": 17
+        },
+        {
+          "query": "free ai editor",
+          "value": 15
+        },
+        {
+          "query": "save editor",
+          "value": 15
+        },
+        {
+          "query": "video editor ai",
+          "value": 14
+        },
+        {
+          "query": "free video editor",
+          "value": 14
+        },
+        {
+          "query": "text editor",
+          "value": 13
+        },
+        {
+          "query": "ai image editor",
+          "value": 12
+        },
+        {
+          "query": "free photo editor",
+          "value": 12
+        },
+        {
+          "query": "capcut",
+          "value": 9
+        },
+        {
+          "query": "free pdf editor online",
+          "value": 9
+        },
+        {
+          "query": "sejda",
+          "value": 9
+        },
+        {
+          "query": "vn",
+          "value": 8
+        },
+        {
+          "query": "vn editor",
+          "value": 8
+        },
+        {
+          "query": "pdf editor sejda",
+          "value": 8
+        }
+      ],
+      "rising": [
+        {
+          "query": "swagger editor",
+          "value": 160
+        },
+        {
+          "query": "editar pdf",
+          "value": 150
+        },
+        {
+          "query": "editor de pdf gratuito",
+          "value": 130
+        },
+        {
+          "query": "editor de pdf gratis",
+          "value": 110
+        },
+        {
+          "query": "editor de pdf",
+          "value": 110
+        },
+        {
+          "query": "editor pdf gratis",
+          "value": 110
+        },
+        {
+          "query": "editor nghiệp dư",
+          "value": 90
+        },
+        {
+          "query": "pdf editor online gratis",
+          "value": 80
+        },
+        {
+          "query": "pdf xchange editor",
+          "value": 70
+        },
+        {
+          "query": "sedge pdf editor",
+          "value": 70
+        },
+        {
+          "query": "vi editor in",
+          "value": 50
+        },
+        {
+          "query": "pdf",
+          "value": 50
+        },
+        {
+          "query": "ilovepdf editor",
+          "value": 50
+        },
+        {
+          "query": "ilovepdf",
+          "value": 50
+        },
+        {
+          "query": "pdf editor online free edit text",
+          "value": 50
+        },
+        {
+          "query": "editor pdf",
+          "value": 50
+        },
+        {
+          "query": "pdf edit",
+          "value": 50
+        },
+        {
+          "query": "adobe pdf editor",
+          "value": 50
+        },
+        {
+          "query": "edit pdf online free",
+          "value": 50
+        },
+        {
+          "query": "pdf online editor",
+          "value": 50
+        },
+        {
+          "query": "merge pdf",
+          "value": 50
+        },
+        {
+          "query": "pdf gear",
+          "value": 50
+        },
+        {
+          "query": "edit pdf online",
+          "value": 50
+        },
+        {
+          "query": "sql editor",
+          "value": 40
+        },
+        {
+          "query": "sandbox editor",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "keyword": "Processor",
+      "timestamp": "2026-12-31 07:45:01",
+      "filename": "related_queries_Processor_20261231_074501.json",
+      "top": [
+        {
+          "query": "food processor",
+          "value": 100
+        },
+        {
+          "query": "intel processor",
+          "value": 37
+        },
+        {
+          "query": "intel",
+          "value": 37
+        },
+        {
+          "query": "best processor",
+          "value": 32
+        },
+        {
+          "query": "amd",
+          "value": 28
+        },
+        {
+          "query": "amd processor",
+          "value": 28
+        },
+        {
+          "query": "ryzen processor",
+          "value": 25
+        },
+        {
+          "query": "laptop",
+          "value": 24
+        },
+        {
+          "query": "ram",
+          "value": 20
+        },
+        {
+          "query": "ninja processor",
+          "value": 15
+        },
+        {
+          "query": "ninja",
+          "value": 15
+        },
+        {
+          "query": "snapdragon processor",
+          "value": 15
+        },
+        {
+          "query": "snapdragon",
+          "value": 15
+        },
+        {
+          "query": "i5 processor",
+          "value": 14
+        },
+        {
+          "query": "ninja food processor",
+          "value": 13
+        },
+        {
+          "query": "blender",
+          "value": 13
+        },
+        {
+          "query": "good processor",
+          "value": 12
+        },
+        {
+          "query": "pc processor",
+          "value": 12
+        },
+        {
+          "query": "i7 processor",
+          "value": 11
+        },
+        {
+          "query": "cpu",
+          "value": 9
+        },
+        {
+          "query": "cpu processor",
+          "value": 9
+        },
+        {
+          "query": "hp",
+          "value": 9
+        },
+        {
+          "query": "cuisinart",
+          "value": 8
+        },
+        {
+          "query": "ssd",
+          "value": 8
+        },
+        {
+          "query": "amd ryzen 5",
+          "value": 8
+        }
+      ],
+      "rising": [
+        {
+          "query": "death star stadium",
+          "value": 17200
+        },
+        {
+          "query": "stadium named after smartphone processor",
+          "value": 12650
+        },
+        {
+          "query": "panterla film processor",
+          "value": 3300
+        },
+        {
+          "query": "asus v16 16 2k gaming laptop intel core 5 processor 210h with nvidia geforce rtx 3050",
+          "value": 250
+        },
+        {
+          "query": "realme p4 5g mediatek dimensity 7400 octa-core processor",
+          "value": 200
+        },
+        {
+          "query": "vermeer bale processor",
+          "value": 180
+        },
+        {
+          "query": "nothing 4c processor",
+          "value": 110
+        },
+        {
+          "query": "smartphone processor",
+          "value": 90
+        },
+        {
+          "query": "loan processor",
+          "value": 80
+        },
+        {
+          "query": "ninja detect power blender & processor pro tb401uk",
+          "value": 70
+        },
+        {
+          "query": "gestalt language processor",
+          "value": 70
+        },
+        {
+          "query": "specimen processor jobs",
+          "value": 60
+        },
+        {
+          "query": "lava agni 4 5g metal body mtk dimensity 8350 processor",
+          "value": 60
+        },
+        {
+          "query": "loan processor jobs",
+          "value": 40
+        }
+      ]
+    }
+  ],
+  "grouped_snapshots": [
+    {
+      "name": "Translation And Creation",
+      "slug": "translation-and-creation",
+      "snapshots": [
+        {
+          "keyword": "Creator",
+          "timestamp": "2026-12-31 07:45:01",
+          "filename": "related_queries_Creator_20261231_074501.json",
+          "top": [
+            {
+              "query": "the creator",
+              "value": 100
+            },
+            {
+              "query": "content creator",
+              "value": 44
+            },
+            {
+              "query": "tyler the creator",
+              "value": 23
+            },
+            {
+              "query": "ai creator",
+              "value": 23
+            },
+            {
+              "query": "creator roblox",
+              "value": 20
+            },
+            {
+              "query": "video creator",
+              "value": 17
+            },
+            {
+              "query": "lego creator",
+              "value": 16
+            },
+            {
+              "query": "tiktok creator",
+              "value": 13
+            },
+            {
+              "query": "youtube creator",
+              "value": 13
+            },
+            {
+              "query": "ugc",
+              "value": 10
+            },
+            {
+              "query": "ugc creator",
+              "value": 10
+            },
+            {
+              "query": "creator studio",
+              "value": 9
+            },
+            {
+              "query": "creator 5 pro",
+              "value": 9
+            },
+            {
+              "query": "game creator",
+              "value": 9
+            },
+            {
+              "query": "creator hub",
+              "value": 8
+            },
+            {
+              "query": "flashforge",
+              "value": 8
+            },
+            {
+              "query": "image creator",
+              "value": 8
+            },
+            {
+              "query": "flashforge creator 5",
+              "value": 8
+            },
+            {
+              "query": "character creator",
+              "value": 8
+            },
+            {
+              "query": "digital creator",
+              "value": 7
+            },
+            {
+              "query": "app creator",
+              "value": 7
+            },
+            {
+              "query": "facebook creator",
+              "value": 6
+            },
+            {
+              "query": "creator code",
+              "value": 6
+            },
+            {
+              "query": "walmart creator",
+              "value": 6
+            },
+            {
+              "query": "avatar creator",
+              "value": 6
+            }
+          ],
+          "rising": [
+            {
+              "query": "machu picchu creator",
+              "value": 1600
+            },
+            {
+              "query": "te deum",
+              "value": 450
+            },
+            {
+              "query": "veni creator",
+              "value": 200
+            },
+            {
+              "query": "veni creator spiritus",
+              "value": 160
+            },
+            {
+              "query": "walmart creator program",
+              "value": 130
+            },
+            {
+              "query": "zoho creator login",
+              "value": 120
+            },
+            {
+              "query": "james bond creator",
+              "value": 110
+            },
+            {
+              "query": "ltk creator",
+              "value": 100
+            },
+            {
+              "query": "dj drop creator",
+              "value": 100
+            },
+            {
+              "query": "zoho creator",
+              "value": 90
+            },
+            {
+              "query": "pdf24 creator download",
+              "value": 90
+            },
+            {
+              "query": "walmart creator",
+              "value": 90
+            },
+            {
+              "query": "amazon creator hub",
+              "value": 90
+            },
+            {
+              "query": "shein creator",
+              "value": 70
+            },
+            {
+              "query": "sideshift",
+              "value": 70
+            },
+            {
+              "query": "pdf24 creator",
+              "value": 60
+            },
+            {
+              "query": "lidl near me",
+              "value": 60
+            },
+            {
+              "query": "ugc content creator",
+              "value": 60
+            },
+            {
+              "query": "content creator jobs",
+              "value": 60
+            },
+            {
+              "query": "what is ugc creator",
+              "value": 60
+            },
+            {
+              "query": "wedding content creator",
+              "value": 60
+            },
+            {
+              "query": "target creator program",
+              "value": 60
+            },
+            {
+              "query": "pdf 24 creator",
+              "value": 60
+            },
+            {
+              "query": "what is a ugc creator",
+              "value": 50
+            },
+            {
+              "query": "shein creator center",
+              "value": 50
+            }
+          ]
+        },
+        {
+          "keyword": "Editor",
+          "timestamp": "2026-12-31 07:45:01",
+          "filename": "related_queries_Editor_20261231_074501.json",
+          "top": [
+            {
+              "query": "pdf",
+              "value": 100
+            },
+            {
+              "query": "editor pdf",
+              "value": 98
+            },
+            {
+              "query": "editor video",
+              "value": 77
+            },
+            {
+              "query": "ai editor",
+              "value": 65
+            },
+            {
+              "query": "online editor",
+              "value": 58
+            },
+            {
+              "query": "photo editor",
+              "value": 54
+            },
+            {
+              "query": "photo ai editor",
+              "value": 25
+            },
+            {
+              "query": "ai photo",
+              "value": 25
+            },
+            {
+              "query": "pdf online editor",
+              "value": 25
+            },
+            {
+              "query": "image editor",
+              "value": 25
+            },
+            {
+              "query": "pdf editor free",
+              "value": 19
+            },
+            {
+              "query": "vs editor",
+              "value": 17
+            },
+            {
+              "query": "free ai editor",
+              "value": 15
+            },
+            {
+              "query": "save editor",
+              "value": 15
+            },
+            {
+              "query": "video editor ai",
+              "value": 14
+            },
+            {
+              "query": "free video editor",
+              "value": 14
+            },
+            {
+              "query": "text editor",
+              "value": 13
+            },
+            {
+              "query": "ai image editor",
+              "value": 12
+            },
+            {
+              "query": "free photo editor",
+              "value": 12
+            },
+            {
+              "query": "capcut",
+              "value": 9
+            },
+            {
+              "query": "free pdf editor online",
+              "value": 9
+            },
+            {
+              "query": "sejda",
+              "value": 9
+            },
+            {
+              "query": "vn",
+              "value": 8
+            },
+            {
+              "query": "vn editor",
+              "value": 8
+            },
+            {
+              "query": "pdf editor sejda",
+              "value": 8
+            }
+          ],
+          "rising": [
+            {
+              "query": "swagger editor",
+              "value": 160
+            },
+            {
+              "query": "editar pdf",
+              "value": 150
+            },
+            {
+              "query": "editor de pdf gratuito",
+              "value": 130
+            },
+            {
+              "query": "editor de pdf gratis",
+              "value": 110
+            },
+            {
+              "query": "editor de pdf",
+              "value": 110
+            },
+            {
+              "query": "editor pdf gratis",
+              "value": 110
+            },
+            {
+              "query": "editor nghiệp dư",
+              "value": 90
+            },
+            {
+              "query": "pdf editor online gratis",
+              "value": 80
+            },
+            {
+              "query": "pdf xchange editor",
+              "value": 70
+            },
+            {
+              "query": "sedge pdf editor",
+              "value": 70
+            },
+            {
+              "query": "vi editor in",
+              "value": 50
+            },
+            {
+              "query": "pdf",
+              "value": 50
+            },
+            {
+              "query": "ilovepdf editor",
+              "value": 50
+            },
+            {
+              "query": "ilovepdf",
+              "value": 50
+            },
+            {
+              "query": "pdf editor online free edit text",
+              "value": 50
+            },
+            {
+              "query": "editor pdf",
+              "value": 50
+            },
+            {
+              "query": "pdf edit",
+              "value": 50
+            },
+            {
+              "query": "adobe pdf editor",
+              "value": 50
+            },
+            {
+              "query": "edit pdf online free",
+              "value": 50
+            },
+            {
+              "query": "pdf online editor",
+              "value": 50
+            },
+            {
+              "query": "merge pdf",
+              "value": 50
+            },
+            {
+              "query": "pdf gear",
+              "value": 50
+            },
+            {
+              "query": "edit pdf online",
+              "value": 50
+            },
+            {
+              "query": "sql editor",
+              "value": 40
+            },
+            {
+              "query": "sandbox editor",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "keyword": "Processor",
+          "timestamp": "2026-12-31 07:45:01",
+          "filename": "related_queries_Processor_20261231_074501.json",
+          "top": [
+            {
+              "query": "food processor",
+              "value": 100
+            },
+            {
+              "query": "intel processor",
+              "value": 37
+            },
+            {
+              "query": "intel",
+              "value": 37
+            },
+            {
+              "query": "best processor",
+              "value": 32
+            },
+            {
+              "query": "amd",
+              "value": 28
+            },
+            {
+              "query": "amd processor",
+              "value": 28
+            },
+            {
+              "query": "ryzen processor",
+              "value": 25
+            },
+            {
+              "query": "laptop",
+              "value": 24
+            },
+            {
+              "query": "ram",
+              "value": 20
+            },
+            {
+              "query": "ninja processor",
+              "value": 15
+            },
+            {
+              "query": "ninja",
+              "value": 15
+            },
+            {
+              "query": "snapdragon processor",
+              "value": 15
+            },
+            {
+              "query": "snapdragon",
+              "value": 15
+            },
+            {
+              "query": "i5 processor",
+              "value": 14
+            },
+            {
+              "query": "ninja food processor",
+              "value": 13
+            },
+            {
+              "query": "blender",
+              "value": 13
+            },
+            {
+              "query": "good processor",
+              "value": 12
+            },
+            {
+              "query": "pc processor",
+              "value": 12
+            },
+            {
+              "query": "i7 processor",
+              "value": 11
+            },
+            {
+              "query": "cpu",
+              "value": 9
+            },
+            {
+              "query": "cpu processor",
+              "value": 9
+            },
+            {
+              "query": "hp",
+              "value": 9
+            },
+            {
+              "query": "cuisinart",
+              "value": 8
+            },
+            {
+              "query": "ssd",
+              "value": 8
+            },
+            {
+              "query": "amd ryzen 5",
+              "value": 8
+            }
+          ],
+          "rising": [
+            {
+              "query": "death star stadium",
+              "value": 17200
+            },
+            {
+              "query": "stadium named after smartphone processor",
+              "value": 12650
+            },
+            {
+              "query": "panterla film processor",
+              "value": 3300
+            },
+            {
+              "query": "asus v16 16 2k gaming laptop intel core 5 processor 210h with nvidia geforce rtx 3050",
+              "value": 250
+            },
+            {
+              "query": "realme p4 5g mediatek dimensity 7400 octa-core processor",
+              "value": 200
+            },
+            {
+              "query": "vermeer bale processor",
+              "value": 180
+            },
+            {
+              "query": "nothing 4c processor",
+              "value": 110
+            },
+            {
+              "query": "smartphone processor",
+              "value": 90
+            },
+            {
+              "query": "loan processor",
+              "value": 80
+            },
+            {
+              "query": "ninja detect power blender & processor pro tb401uk",
+              "value": 70
+            },
+            {
+              "query": "gestalt language processor",
+              "value": 70
+            },
+            {
+              "query": "specimen processor jobs",
+              "value": 60
+            },
+            {
+              "query": "lava agni 4 5g metal body mtk dimensity 8350 processor",
+              "value": 60
+            },
+            {
+              "query": "loan processor jobs",
+              "value": 40
+            }
+          ]
+        }
+      ],
+      "missing_keywords": [
+        "Translator",
+        "Generator",
+        "Example",
+        "Convert",
+        "Online",
+        "Downloader",
+        "Maker"
+      ],
+      "configured_keywords": 10,
+      "successful_keywords": 3
+    },
+    {
+      "name": "Design And Delivery",
+      "slug": "design-and-delivery",
+      "snapshots": [],
+      "missing_keywords": [
+        "Designer",
+        "Compiler",
+        "Analyzer",
+        "Evaluator",
+        "Sender",
+        "Receiver",
+        "Interpreter",
+        "Uploader",
+        "Calculator",
+        "Sample"
+      ],
+      "configured_keywords": 10,
+      "successful_keywords": 0
+    },
+    {
+      "name": "Templates And Discovery",
+      "slug": "templates-and-discovery",
+      "snapshots": [],
+      "missing_keywords": [
+        "Template",
+        "Format",
+        "Builder",
+        "Scheme",
+        "Pattern",
+        "Checker",
+        "Detector",
+        "Scraper",
+        "Manager",
+        "Explorer"
+      ],
+      "configured_keywords": 10,
+      "successful_keywords": 0
+    },
+    {
+      "name": "Planning And Tracking",
+      "slug": "planning-and-tracking",
+      "snapshots": [],
+      "missing_keywords": [
+        "Dashboard",
+        "Planner",
+        "Tracker",
+        "Recorder",
+        "Optimizer"
+      ],
+      "configured_keywords": 5,
+      "successful_keywords": 0
+    },
+    {
+      "name": "Automation And Monitoring",
+      "slug": "automation-and-monitoring",
+      "snapshots": [],
+      "missing_keywords": [
+        "Scheduler",
+        "Converter",
+        "Viewer",
+        "Extractor",
+        "Monitor",
+        "Notifier",
+        "Verifier",
+        "Simulator",
+        "Assistant",
+        "Constructor"
+      ],
+      "configured_keywords": 10,
+      "successful_keywords": 0
+    },
+    {
+      "name": "Navigation And Response",
+      "slug": "navigation-and-response",
+      "snapshots": [],
+      "missing_keywords": [
+        "Comparator",
+        "Navigator",
+        "Syncer",
+        "Connector",
+        "Cataloger",
+        "Responder"
+      ],
+      "configured_keywords": 6,
+      "successful_keywords": 0
+    }
+  ],
+  "high_rising_trends": [
+    {
+      "keyword": "Creator",
+      "query": "machu picchu creator",
+      "value": 1600
+    },
+    {
+      "keyword": "Processor",
+      "query": "death star stadium",
+      "value": 17200
+    },
+    {
+      "keyword": "Processor",
+      "query": "stadium named after smartphone processor",
+      "value": 12650
+    },
+    {
+      "keyword": "Processor",
+      "query": "panterla film processor",
+      "value": 3300
+    }
+  ],
+  "summary": {
+    "configured_keywords": 51,
+    "successful_keywords": 3,
+    "failed_keywords": 48,
+    "high_rising_count": 4
+  },
+  "files": {
+    "csv": "data/20261231/daily_report_20261231.csv",
+    "json": "data/20261231/snapshot.json",
+    "history": "data/history.json",
+    "assets": [
+      "data/20261231/daily_report_20261231.csv",
+      "data/20261231/related_queries_Creator_20261231_074501.json",
+      "data/20261231/related_queries_Editor_20261231_074501.json",
+      "data/20261231/related_queries_Processor_20261231_074501.json"
+    ]
+  }
+}
