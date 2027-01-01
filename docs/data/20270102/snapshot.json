@@ -1,0 +1,1731 @@
+{
+  "date": "20270102",
+  "generated_at": "2027-01-02 06:09:45",
+  "requested_timeframe": "last-3-d",
+  "resolved_timeframe": "2026-12-30 2027-01-02",
+  "region": "Global",
+  "source_directory": "data_20270102",
+  "snapshots": [
+    {
+      "keyword": "Online",
+      "timestamp": "2027-01-02 05:47:23",
+      "filename": "related_queries_Online_20270102_054723.json",
+      "top": [
+        {
+          "query": "online casino",
+          "value": 100
+        },
+        {
+          "query": "game online",
+          "value": 18
+        },
+        {
+          "query": "online games",
+          "value": 16
+        },
+        {
+          "query": "online banking",
+          "value": 16
+        },
+        {
+          "query": "online casinos",
+          "value": 13
+        },
+        {
+          "query": "sabarimala online",
+          "value": 10
+        },
+        {
+          "query": "kamal yojana apply online",
+          "value": 7
+        },
+        {
+          "query": "sabarimala online booking",
+          "value": 6
+        },
+        {
+          "query": "cm kamal yojana apply online",
+          "value": 6
+        },
+        {
+          "query": "mega da virada online",
+          "value": 5
+        },
+        {
+          "query": "sbi online",
+          "value": 5
+        },
+        {
+          "query": "online sbi",
+          "value": 5
+        },
+        {
+          "query": "nv casino",
+          "value": 5
+        },
+        {
+          "query": "radio online",
+          "value": 5
+        },
+        {
+          "query": "free online games",
+          "value": 4
+        },
+        {
+          "query": "loterias online",
+          "value": 4
+        },
+        {
+          "query": "gta 6 online",
+          "value": 4
+        },
+        {
+          "query": "casino 🇮🇹 www.ororeale.blog",
+          "value": 4
+        },
+        {
+          "query": "mail online",
+          "value": 4
+        },
+        {
+          "query": "online casino swissora.blog 🇨🇭",
+          "value": 3
+        },
+        {
+          "query": "online casino 🇩🇪 spielreich.blog",
+          "value": 2
+        },
+        {
+          "query": "online casino 🇩🇪 bonuswaage.blog",
+          "value": 2
+        },
+        {
+          "query": "online casino österreich 🇦🇹 edelspiel.blog",
+          "value": 1
+        },
+        {
+          "query": "casino online austria 🇦🇹 edelspiel.blog",
+          "value": 1
+        },
+        {
+          "query": "online casino österreich www.edelspiel.blog",
+          "value": 1
+        }
+      ],
+      "rising": [
+        {
+          "query": "casino 🇮🇹 www.ororeale.blog",
+          "value": 41350
+        },
+        {
+          "query": "online casino swissora.blog 🇨🇭",
+          "value": 37800
+        },
+        {
+          "query": "online casino 🇩🇪 spielreich.blog",
+          "value": 22750
+        },
+        {
+          "query": "online casino 🇩🇪 bonuswaage.blog",
+          "value": 16950
+        },
+        {
+          "query": "online casino österreich 🇦🇹 edelspiel.blog",
+          "value": 14350
+        },
+        {
+          "query": "casino online austria 🇦🇹 edelspiel.blog",
+          "value": 14250
+        },
+        {
+          "query": "online casino österreich www.edelspiel.blog",
+          "value": 14100
+        },
+        {
+          "query": "casino online austria www.edelspiel.blog",
+          "value": 14000
+        },
+        {
+          "query": "casino austria online www.edelspiel.blog",
+          "value": 13500
+        },
+        {
+          "query": "mega da virada online",
+          "value": 1200
+        },
+        {
+          "query": "loterias online",
+          "value": 800
+        }
+      ]
+    },
+    {
+      "keyword": "Downloader",
+      "timestamp": "2027-01-02 05:47:23",
+      "filename": "related_queries_Downloader_20270102_054723.json",
+      "top": [
+        {
+          "query": "video downloader",
+          "value": 100
+        },
+        {
+          "query": "video",
+          "value": 93
+        },
+        {
+          "query": "youtube downloader",
+          "value": 34
+        },
+        {
+          "query": "instagram downloader",
+          "value": 33
+        },
+        {
+          "query": "downloader instagram",
+          "value": 33
+        },
+        {
+          "query": "downloader tiktok",
+          "value": 25
+        },
+        {
+          "query": "facebook downloader",
+          "value": 19
+        },
+        {
+          "query": "download",
+          "value": 18
+        },
+        {
+          "query": "video downloader youtube",
+          "value": 16
+        },
+        {
+          "query": "mp3",
+          "value": 13
+        },
+        {
+          "query": "mp3 downloader",
+          "value": 13
+        },
+        {
+          "query": "pinterest downloader",
+          "value": 12
+        },
+        {
+          "query": "video downloader tiktok",
+          "value": 12
+        },
+        {
+          "query": "facebook downloader video",
+          "value": 12
+        },
+        {
+          "query": "pinterest video downloader",
+          "value": 9
+        },
+        {
+          "query": "download video",
+          "value": 9
+        },
+        {
+          "query": "download video downloader",
+          "value": 9
+        },
+        {
+          "query": "twitter downloader",
+          "value": 9
+        },
+        {
+          "query": "online downloader",
+          "value": 8
+        },
+        {
+          "query": "music downloader",
+          "value": 8
+        },
+        {
+          "query": "downloader app",
+          "value": 7
+        },
+        {
+          "query": "video downloader without watermark",
+          "value": 6
+        },
+        {
+          "query": "yt downloader",
+          "value": 6
+        },
+        {
+          "query": "video downloader online",
+          "value": 6
+        },
+        {
+          "query": "video downloader free",
+          "value": 5
+        }
+      ],
+      "rising": [
+        {
+          "query": "open source media downloader maglev",
+          "value": 6400
+        },
+        {
+          "query": "insta downloader free",
+          "value": 250
+        },
+        {
+          "query": "instagram downloader video free without watermark",
+          "value": 130
+        },
+        {
+          "query": "threads video downloader without watermark",
+          "value": 40
+        },
+        {
+          "query": "instagram video downloader application",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "keyword": "Maker",
+      "timestamp": "2027-01-02 05:47:23",
+      "filename": "related_queries_Maker_20270102_054723.json",
+      "top": [
+        {
+          "query": "coffee maker",
+          "value": 100
+        },
+        {
+          "query": "the maker",
+          "value": 82
+        },
+        {
+          "query": "ice maker",
+          "value": 80
+        },
+        {
+          "query": "video maker",
+          "value": 41
+        },
+        {
+          "query": "ninja",
+          "value": 27
+        },
+        {
+          "query": "ice cream maker",
+          "value": 23
+        },
+        {
+          "query": "bread maker",
+          "value": 22
+        },
+        {
+          "query": "maker world",
+          "value": 20
+        },
+        {
+          "query": "waffle maker",
+          "value": 18
+        },
+        {
+          "query": "game maker",
+          "value": 16
+        },
+        {
+          "query": "ninja coffee maker",
+          "value": 12
+        },
+        {
+          "query": "gif maker",
+          "value": 12
+        },
+        {
+          "query": "cricut",
+          "value": 11
+        },
+        {
+          "query": "cricut maker",
+          "value": 11
+        },
+        {
+          "query": "app maker",
+          "value": 11
+        },
+        {
+          "query": "keurig coffee maker",
+          "value": 11
+        },
+        {
+          "query": "collage maker",
+          "value": 11
+        },
+        {
+          "query": "video maker ai",
+          "value": 11
+        },
+        {
+          "query": "espresso maker",
+          "value": 10
+        },
+        {
+          "query": "instagram video download without water maker",
+          "value": 10
+        },
+        {
+          "query": "label maker",
+          "value": 10
+        },
+        {
+          "query": "pdf maker",
+          "value": 9
+        },
+        {
+          "query": "soup maker",
+          "value": 9
+        },
+        {
+          "query": "logo maker",
+          "value": 9
+        },
+        {
+          "query": "tier maker",
+          "value": 8
+        }
+      ],
+      "rising": [
+        {
+          "query": "high end italian shoe maker",
+          "value": 52850
+        },
+        {
+          "query": "italian shoe maker",
+          "value": 20500
+        },
+        {
+          "query": "erudite",
+          "value": 14550
+        },
+        {
+          "query": "pack of interconnected puzzles",
+          "value": 9400
+        },
+        {
+          "query": "erudite nyt",
+          "value": 8350
+        },
+        {
+          "query": "pack of interconnected puzzles nyt",
+          "value": 6800
+        },
+        {
+          "query": "haaland new mexico",
+          "value": 6450
+        },
+        {
+          "query": "common pho garnish",
+          "value": 5300
+        },
+        {
+          "query": "hello in portuguese",
+          "value": 5250
+        },
+        {
+          "query": "brown pelican for louisiana",
+          "value": 4300
+        },
+        {
+          "query": "erudite meaning",
+          "value": 4100
+        },
+        {
+          "query": "evoo",
+          "value": 3000
+        },
+        {
+          "query": "alpha damien's trouble maker",
+          "value": 1600
+        },
+        {
+          "query": "the scandal maker has returned 46",
+          "value": 400
+        },
+        {
+          "query": "bingo card maker",
+          "value": 350
+        },
+        {
+          "query": "bingo maker",
+          "value": 200
+        },
+        {
+          "query": "instagram collage maker",
+          "value": 180
+        },
+        {
+          "query": "tarpapel maker",
+          "value": 170
+        },
+        {
+          "query": "vision board maker",
+          "value": 140
+        },
+        {
+          "query": "collage maker",
+          "value": 90
+        },
+        {
+          "query": "the rain maker",
+          "value": 90
+        },
+        {
+          "query": "photo collage maker",
+          "value": 90
+        },
+        {
+          "query": "free collage maker",
+          "value": 80
+        },
+        {
+          "query": "rain maker",
+          "value": 70
+        },
+        {
+          "query": "collage maker online",
+          "value": 70
+        }
+      ]
+    },
+    {
+      "keyword": "Creator",
+      "timestamp": "2027-01-02 05:47:23",
+      "filename": "related_queries_Creator_20270102_054723.json",
+      "top": [
+        {
+          "query": "the creator",
+          "value": 100
+        },
+        {
+          "query": "content creator",
+          "value": 43
+        },
+        {
+          "query": "tyler the creator",
+          "value": 25
+        },
+        {
+          "query": "ai creator",
+          "value": 24
+        },
+        {
+          "query": "roblox creator",
+          "value": 21
+        },
+        {
+          "query": "video creator",
+          "value": 18
+        },
+        {
+          "query": "youtube creator",
+          "value": 15
+        },
+        {
+          "query": "veni creator",
+          "value": 15
+        },
+        {
+          "query": "lego creator",
+          "value": 15
+        },
+        {
+          "query": "tiktok creator",
+          "value": 13
+        },
+        {
+          "query": "creator 5 pro",
+          "value": 10
+        },
+        {
+          "query": "creator studio",
+          "value": 10
+        },
+        {
+          "query": "ugc creator",
+          "value": 9
+        },
+        {
+          "query": "game creator",
+          "value": 9
+        },
+        {
+          "query": "image creator",
+          "value": 9
+        },
+        {
+          "query": "character creator",
+          "value": 9
+        },
+        {
+          "query": "creator hub",
+          "value": 8
+        },
+        {
+          "query": "flashforge creator 5",
+          "value": 8
+        },
+        {
+          "query": "app creator",
+          "value": 7
+        },
+        {
+          "query": "digital creator",
+          "value": 7
+        },
+        {
+          "query": "veni creator spiritus",
+          "value": 6
+        },
+        {
+          "query": "facebook creator",
+          "value": 6
+        },
+        {
+          "query": "avatar creator",
+          "value": 6
+        },
+        {
+          "query": "roblox creator hub",
+          "value": 6
+        },
+        {
+          "query": "walmart creator",
+          "value": 6
+        }
+      ],
+      "rising": [
+        {
+          "query": "content creator byu football wager",
+          "value": 8100
+        },
+        {
+          "query": "te deum prayer",
+          "value": 6150
+        },
+        {
+          "query": "veni creator prayer",
+          "value": 3300
+        },
+        {
+          "query": "living creator tumbler",
+          "value": 2200
+        },
+        {
+          "query": "himno veni creator",
+          "value": 1850
+        },
+        {
+          "query": "te deum letra",
+          "value": 1750
+        },
+        {
+          "query": "veni creator spiritus prayer",
+          "value": 1650
+        },
+        {
+          "query": "veni creator oração",
+          "value": 1450
+        },
+        {
+          "query": "veni creator en español",
+          "value": 1400
+        },
+        {
+          "query": "veni creator letra",
+          "value": 1350
+        },
+        {
+          "query": "veni creator",
+          "value": 1200
+        },
+        {
+          "query": "te deum",
+          "value": 1050
+        },
+        {
+          "query": "veni creator spiritus",
+          "value": 1000
+        },
+        {
+          "query": "veni creator spiritus lyrics",
+          "value": 950
+        },
+        {
+          "query": "veni creator spiritus letra",
+          "value": 900
+        },
+        {
+          "query": "veni creator spiritus testo",
+          "value": 800
+        },
+        {
+          "query": "veni creator spiritus testo latino e italiano",
+          "value": 450
+        },
+        {
+          "query": "creator of genesis",
+          "value": 350
+        },
+        {
+          "query": "wallace and gromit creator",
+          "value": 350
+        },
+        {
+          "query": "lidl near me",
+          "value": 170
+        },
+        {
+          "query": "james bond creator",
+          "value": 140
+        },
+        {
+          "query": "vision board creator",
+          "value": 110
+        },
+        {
+          "query": "dj drop creator",
+          "value": 70
+        },
+        {
+          "query": "collage creator",
+          "value": 60
+        }
+      ]
+    }
+  ],
+  "grouped_snapshots": [
+    {
+      "name": "Translation And Creation",
+      "slug": "translation-and-creation",
+      "snapshots": [
+        {
+          "keyword": "Online",
+          "timestamp": "2027-01-02 05:47:23",
+          "filename": "related_queries_Online_20270102_054723.json",
+          "top": [
+            {
+              "query": "online casino",
+              "value": 100
+            },
+            {
+              "query": "game online",
+              "value": 18
+            },
+            {
+              "query": "online games",
+              "value": 16
+            },
+            {
+              "query": "online banking",
+              "value": 16
+            },
+            {
+              "query": "online casinos",
+              "value": 13
+            },
+            {
+              "query": "sabarimala online",
+              "value": 10
+            },
+            {
+              "query": "kamal yojana apply online",
+              "value": 7
+            },
+            {
+              "query": "sabarimala online booking",
+              "value": 6
+            },
+            {
+              "query": "cm kamal yojana apply online",
+              "value": 6
+            },
+            {
+              "query": "mega da virada online",
+              "value": 5
+            },
+            {
+              "query": "sbi online",
+              "value": 5
+            },
+            {
+              "query": "online sbi",
+              "value": 5
+            },
+            {
+              "query": "nv casino",
+              "value": 5
+            },
+            {
+              "query": "radio online",
+              "value": 5
+            },
+            {
+              "query": "free online games",
+              "value": 4
+            },
+            {
+              "query": "loterias online",
+              "value": 4
+            },
+            {
+              "query": "gta 6 online",
+              "value": 4
+            },
+            {
+              "query": "casino 🇮🇹 www.ororeale.blog",
+              "value": 4
+            },
+            {
+              "query": "mail online",
+              "value": 4
+            },
+            {
+              "query": "online casino swissora.blog 🇨🇭",
+              "value": 3
+            },
+            {
+              "query": "online casino 🇩🇪 spielreich.blog",
+              "value": 2
+            },
+            {
+              "query": "online casino 🇩🇪 bonuswaage.blog",
+              "value": 2
+            },
+            {
+              "query": "online casino österreich 🇦🇹 edelspiel.blog",
+              "value": 1
+            },
+            {
+              "query": "casino online austria 🇦🇹 edelspiel.blog",
+              "value": 1
+            },
+            {
+              "query": "online casino österreich www.edelspiel.blog",
+              "value": 1
+            }
+          ],
+          "rising": [
+            {
+              "query": "casino 🇮🇹 www.ororeale.blog",
+              "value": 41350
+            },
+            {
+              "query": "online casino swissora.blog 🇨🇭",
+              "value": 37800
+            },
+            {
+              "query": "online casino 🇩🇪 spielreich.blog",
+              "value": 22750
+            },
+            {
+              "query": "online casino 🇩🇪 bonuswaage.blog",
+              "value": 16950
+            },
+            {
+              "query": "online casino österreich 🇦🇹 edelspiel.blog",
+              "value": 14350
+            },
+            {
+              "query": "casino online austria 🇦🇹 edelspiel.blog",
+              "value": 14250
+            },
+            {
+              "query": "online casino österreich www.edelspiel.blog",
+              "value": 14100
+            },
+            {
+              "query": "casino online austria www.edelspiel.blog",
+              "value": 14000
+            },
+            {
+              "query": "casino austria online www.edelspiel.blog",
+              "value": 13500
+            },
+            {
+              "query": "mega da virada online",
+              "value": 1200
+            },
+            {
+              "query": "loterias online",
+              "value": 800
+            }
+          ]
+        },
+        {
+          "keyword": "Downloader",
+          "timestamp": "2027-01-02 05:47:23",
+          "filename": "related_queries_Downloader_20270102_054723.json",
+          "top": [
+            {
+              "query": "video downloader",
+              "value": 100
+            },
+            {
+              "query": "video",
+              "value": 93
+            },
+            {
+              "query": "youtube downloader",
+              "value": 34
+            },
+            {
+              "query": "instagram downloader",
+              "value": 33
+            },
+            {
+              "query": "downloader instagram",
+              "value": 33
+            },
+            {
+              "query": "downloader tiktok",
+              "value": 25
+            },
+            {
+              "query": "facebook downloader",
+              "value": 19
+            },
+            {
+              "query": "download",
+              "value": 18
+            },
+            {
+              "query": "video downloader youtube",
+              "value": 16
+            },
+            {
+              "query": "mp3",
+              "value": 13
+            },
+            {
+              "query": "mp3 downloader",
+              "value": 13
+            },
+            {
+              "query": "pinterest downloader",
+              "value": 12
+            },
+            {
+              "query": "video downloader tiktok",
+              "value": 12
+            },
+            {
+              "query": "facebook downloader video",
+              "value": 12
+            },
+            {
+              "query": "pinterest video downloader",
+              "value": 9
+            },
+            {
+              "query": "download video",
+              "value": 9
+            },
+            {
+              "query": "download video downloader",
+              "value": 9
+            },
+            {
+              "query": "twitter downloader",
+              "value": 9
+            },
+            {
+              "query": "online downloader",
+              "value": 8
+            },
+            {
+              "query": "music downloader",
+              "value": 8
+            },
+            {
+              "query": "downloader app",
+              "value": 7
+            },
+            {
+              "query": "video downloader without watermark",
+              "value": 6
+            },
+            {
+              "query": "yt downloader",
+              "value": 6
+            },
+            {
+              "query": "video downloader online",
+              "value": 6
+            },
+            {
+              "query": "video downloader free",
+              "value": 5
+            }
+          ],
+          "rising": [
+            {
+              "query": "open source media downloader maglev",
+              "value": 6400
+            },
+            {
+              "query": "insta downloader free",
+              "value": 250
+            },
+            {
+              "query": "instagram downloader video free without watermark",
+              "value": 130
+            },
+            {
+              "query": "threads video downloader without watermark",
+              "value": 40
+            },
+            {
+              "query": "instagram video downloader application",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "keyword": "Maker",
+          "timestamp": "2027-01-02 05:47:23",
+          "filename": "related_queries_Maker_20270102_054723.json",
+          "top": [
+            {
+              "query": "coffee maker",
+              "value": 100
+            },
+            {
+              "query": "the maker",
+              "value": 82
+            },
+            {
+              "query": "ice maker",
+              "value": 80
+            },
+            {
+              "query": "video maker",
+              "value": 41
+            },
+            {
+              "query": "ninja",
+              "value": 27
+            },
+            {
+              "query": "ice cream maker",
+              "value": 23
+            },
+            {
+              "query": "bread maker",
+              "value": 22
+            },
+            {
+              "query": "maker world",
+              "value": 20
+            },
+            {
+              "query": "waffle maker",
+              "value": 18
+            },
+            {
+              "query": "game maker",
+              "value": 16
+            },
+            {
+              "query": "ninja coffee maker",
+              "value": 12
+            },
+            {
+              "query": "gif maker",
+              "value": 12
+            },
+            {
+              "query": "cricut",
+              "value": 11
+            },
+            {
+              "query": "cricut maker",
+              "value": 11
+            },
+            {
+              "query": "app maker",
+              "value": 11
+            },
+            {
+              "query": "keurig coffee maker",
+              "value": 11
+            },
+            {
+              "query": "collage maker",
+              "value": 11
+            },
+            {
+              "query": "video maker ai",
+              "value": 11
+            },
+            {
+              "query": "espresso maker",
+              "value": 10
+            },
+            {
+              "query": "instagram video download without water maker",
+              "value": 10
+            },
+            {
+              "query": "label maker",
+              "value": 10
+            },
+            {
+              "query": "pdf maker",
+              "value": 9
+            },
+            {
+              "query": "soup maker",
+              "value": 9
+            },
+            {
+              "query": "logo maker",
+              "value": 9
+            },
+            {
+              "query": "tier maker",
+              "value": 8
+            }
+          ],
+          "rising": [
+            {
+              "query": "high end italian shoe maker",
+              "value": 52850
+            },
+            {
+              "query": "italian shoe maker",
+              "value": 20500
+            },
+            {
+              "query": "erudite",
+              "value": 14550
+            },
+            {
+              "query": "pack of interconnected puzzles",
+              "value": 9400
+            },
+            {
+              "query": "erudite nyt",
+              "value": 8350
+            },
+            {
+              "query": "pack of interconnected puzzles nyt",
+              "value": 6800
+            },
+            {
+              "query": "haaland new mexico",
+              "value": 6450
+            },
+            {
+              "query": "common pho garnish",
+              "value": 5300
+            },
+            {
+              "query": "hello in portuguese",
+              "value": 5250
+            },
+            {
+              "query": "brown pelican for louisiana",
+              "value": 4300
+            },
+            {
+              "query": "erudite meaning",
+              "value": 4100
+            },
+            {
+              "query": "evoo",
+              "value": 3000
+            },
+            {
+              "query": "alpha damien's trouble maker",
+              "value": 1600
+            },
+            {
+              "query": "the scandal maker has returned 46",
+              "value": 400
+            },
+            {
+              "query": "bingo card maker",
+              "value": 350
+            },
+            {
+              "query": "bingo maker",
+              "value": 200
+            },
+            {
+              "query": "instagram collage maker",
+              "value": 180
+            },
+            {
+              "query": "tarpapel maker",
+              "value": 170
+            },
+            {
+              "query": "vision board maker",
+              "value": 140
+            },
+            {
+              "query": "collage maker",
+              "value": 90
+            },
+            {
+              "query": "the rain maker",
+              "value": 90
+            },
+            {
+              "query": "photo collage maker",
+              "value": 90
+            },
+            {
+              "query": "free collage maker",
+              "value": 80
+            },
+            {
+              "query": "rain maker",
+              "value": 70
+            },
+            {
+              "query": "collage maker online",
+              "value": 70
+            }
+          ]
+        },
+        {
+          "keyword": "Creator",
+          "timestamp": "2027-01-02 05:47:23",
+          "filename": "related_queries_Creator_20270102_054723.json",
+          "top": [
+            {
+              "query": "the creator",
+              "value": 100
+            },
+            {
+              "query": "content creator",
+              "value": 43
+            },
+            {
+              "query": "tyler the creator",
+              "value": 25
+            },
+            {
+              "query": "ai creator",
+              "value": 24
+            },
+            {
+              "query": "roblox creator",
+              "value": 21
+            },
+            {
+              "query": "video creator",
+              "value": 18
+            },
+            {
+              "query": "youtube creator",
+              "value": 15
+            },
+            {
+              "query": "veni creator",
+              "value": 15
+            },
+            {
+              "query": "lego creator",
+              "value": 15
+            },
+            {
+              "query": "tiktok creator",
+              "value": 13
+            },
+            {
+              "query": "creator 5 pro",
+              "value": 10
+            },
+            {
+              "query": "creator studio",
+              "value": 10
+            },
+            {
+              "query": "ugc creator",
+              "value": 9
+            },
+            {
+              "query": "game creator",
+              "value": 9
+            },
+            {
+              "query": "image creator",
+              "value": 9
+            },
+            {
+              "query": "character creator",
+              "value": 9
+            },
+            {
+              "query": "creator hub",
+              "value": 8
+            },
+            {
+              "query": "flashforge creator 5",
+              "value": 8
+            },
+            {
+              "query": "app creator",
+              "value": 7
+            },
+            {
+              "query": "digital creator",
+              "value": 7
+            },
+            {
+              "query": "veni creator spiritus",
+              "value": 6
+            },
+            {
+              "query": "facebook creator",
+              "value": 6
+            },
+            {
+              "query": "avatar creator",
+              "value": 6
+            },
+            {
+              "query": "roblox creator hub",
+              "value": 6
+            },
+            {
+              "query": "walmart creator",
+              "value": 6
+            }
+          ],
+          "rising": [
+            {
+              "query": "content creator byu football wager",
+              "value": 8100
+            },
+            {
+              "query": "te deum prayer",
+              "value": 6150
+            },
+            {
+              "query": "veni creator prayer",
+              "value": 3300
+            },
+            {
+              "query": "living creator tumbler",
+              "value": 2200
+            },
+            {
+              "query": "himno veni creator",
+              "value": 1850
+            },
+            {
+              "query": "te deum letra",
+              "value": 1750
+            },
+            {
+              "query": "veni creator spiritus prayer",
+              "value": 1650
+            },
+            {
+              "query": "veni creator oração",
+              "value": 1450
+            },
+            {
+              "query": "veni creator en español",
+              "value": 1400
+            },
+            {
+              "query": "veni creator letra",
+              "value": 1350
+            },
+            {
+              "query": "veni creator",
+              "value": 1200
+            },
+            {
+              "query": "te deum",
+              "value": 1050
+            },
+            {
+              "query": "veni creator spiritus",
+              "value": 1000
+            },
+            {
+              "query": "veni creator spiritus lyrics",
+              "value": 950
+            },
+            {
+              "query": "veni creator spiritus letra",
+              "value": 900
+            },
+            {
+              "query": "veni creator spiritus testo",
+              "value": 800
+            },
+            {
+              "query": "veni creator spiritus testo latino e italiano",
+              "value": 450
+            },
+            {
+              "query": "creator of genesis",
+              "value": 350
+            },
+            {
+              "query": "wallace and gromit creator",
+              "value": 350
+            },
+            {
+              "query": "lidl near me",
+              "value": 170
+            },
+            {
+              "query": "james bond creator",
+              "value": 140
+            },
+            {
+              "query": "vision board creator",
+              "value": 110
+            },
+            {
+              "query": "dj drop creator",
+              "value": 70
+            },
+            {
+              "query": "collage creator",
+              "value": 60
+            }
+          ]
+        }
+      ],
+      "missing_keywords": [
+        "Translator",
+        "Generator",
+        "Example",
+        "Convert",
+        "Editor",
+        "Processor"
+      ],
+      "configured_keywords": 10,
+      "successful_keywords": 4
+    },
+    {
+      "name": "Design And Delivery",
+      "slug": "design-and-delivery",
+      "snapshots": [],
+      "missing_keywords": [
+        "Designer",
+        "Compiler",
+        "Analyzer",
+        "Evaluator",
+        "Sender",
+        "Receiver",
+        "Interpreter",
+        "Uploader",
+        "Calculator",
+        "Sample"
+      ],
+      "configured_keywords": 10,
+      "successful_keywords": 0
+    },
+    {
+      "name": "Templates And Discovery",
+      "slug": "templates-and-discovery",
+      "snapshots": [],
+      "missing_keywords": [
+        "Template",
+        "Format",
+        "Builder",
+        "Scheme",
+        "Pattern",
+        "Checker",
+        "Detector",
+        "Scraper",
+        "Manager",
+        "Explorer"
+      ],
+      "configured_keywords": 10,
+      "successful_keywords": 0
+    },
+    {
+      "name": "Planning And Tracking",
+      "slug": "planning-and-tracking",
+      "snapshots": [],
+      "missing_keywords": [
+        "Dashboard",
+        "Planner",
+        "Tracker",
+        "Recorder",
+        "Optimizer"
+      ],
+      "configured_keywords": 5,
+      "successful_keywords": 0
+    },
+    {
+      "name": "Automation And Monitoring",
+      "slug": "automation-and-monitoring",
+      "snapshots": [],
+      "missing_keywords": [
+        "Scheduler",
+        "Converter",
+        "Viewer",
+        "Extractor",
+        "Monitor",
+        "Notifier",
+        "Verifier",
+        "Simulator",
+        "Assistant",
+        "Constructor"
+      ],
+      "configured_keywords": 10,
+      "successful_keywords": 0
+    },
+    {
+      "name": "Navigation And Response",
+      "slug": "navigation-and-response",
+      "snapshots": [],
+      "missing_keywords": [
+        "Comparator",
+        "Navigator",
+        "Syncer",
+        "Connector",
+        "Cataloger",
+        "Responder"
+      ],
+      "configured_keywords": 6,
+      "successful_keywords": 0
+    }
+  ],
+  "high_rising_trends": [
+    {
+      "keyword": "Online",
+      "query": "casino 🇮🇹 www.ororeale.blog",
+      "value": 41350
+    },
+    {
+      "keyword": "Online",
+      "query": "online casino swissora.blog 🇨🇭",
+      "value": 37800
+    },
+    {
+      "keyword": "Online",
+      "query": "online casino 🇩🇪 spielreich.blog",
+      "value": 22750
+    },
+    {
+      "keyword": "Online",
+      "query": "online casino 🇩🇪 bonuswaage.blog",
+      "value": 16950
+    },
+    {
+      "keyword": "Online",
+      "query": "online casino österreich 🇦🇹 edelspiel.blog",
+      "value": 14350
+    },
+    {
+      "keyword": "Online",
+      "query": "casino online austria 🇦🇹 edelspiel.blog",
+      "value": 14250
+    },
+    {
+      "keyword": "Online",
+      "query": "online casino österreich www.edelspiel.blog",
+      "value": 14100
+    },
+    {
+      "keyword": "Online",
+      "query": "casino online austria www.edelspiel.blog",
+      "value": 14000
+    },
+    {
+      "keyword": "Online",
+      "query": "casino austria online www.edelspiel.blog",
+      "value": 13500
+    },
+    {
+      "keyword": "Online",
+      "query": "mega da virada online",
+      "value": 1200
+    },
+    {
+      "keyword": "Online",
+      "query": "loterias online",
+      "value": 800
+    },
+    {
+      "keyword": "Downloader",
+      "query": "open source media downloader maglev",
+      "value": 6400
+    },
+    {
+      "keyword": "Maker",
+      "query": "high end italian shoe maker",
+      "value": 52850
+    },
+    {
+      "keyword": "Maker",
+      "query": "italian shoe maker",
+      "value": 20500
+    },
+    {
+      "keyword": "Maker",
+      "query": "erudite",
+      "value": 14550
+    },
+    {
+      "keyword": "Maker",
+      "query": "pack of interconnected puzzles",
+      "value": 9400
+    },
+    {
+      "keyword": "Maker",
+      "query": "erudite nyt",
+      "value": 8350
+    },
+    {
+      "keyword": "Maker",
+      "query": "pack of interconnected puzzles nyt",
+      "value": 6800
+    },
+    {
+      "keyword": "Maker",
+      "query": "haaland new mexico",
+      "value": 6450
+    },
+    {
+      "keyword": "Maker",
+      "query": "common pho garnish",
+      "value": 5300
+    },
+    {
+      "keyword": "Maker",
+      "query": "hello in portuguese",
+      "value": 5250
+    },
+    {
+      "keyword": "Maker",
+      "query": "brown pelican for louisiana",
+      "value": 4300
+    },
+    {
+      "keyword": "Maker",
+      "query": "erudite meaning",
+      "value": 4100
+    },
+    {
+      "keyword": "Maker",
+      "query": "evoo",
+      "value": 3000
+    },
+    {
+      "keyword": "Maker",
+      "query": "alpha damien's trouble maker",
+      "value": 1600
+    },
+    {
+      "keyword": "Creator",
+      "query": "content creator byu football wager",
+      "value": 8100
+    },
+    {
+      "keyword": "Creator",
+      "query": "te deum prayer",
+      "value": 6150
+    },
+    {
+      "keyword": "Creator",
+      "query": "veni creator prayer",
+      "value": 3300
+    },
+    {
+      "keyword": "Creator",
+      "query": "living creator tumbler",
+      "value": 2200
+    },
+    {
+      "keyword": "Creator",
+      "query": "himno veni creator",
+      "value": 1850
+    },
+    {
+      "keyword": "Creator",
+      "query": "te deum letra",
+      "value": 1750
+    },
+    {
+      "keyword": "Creator",
+      "query": "veni creator spiritus prayer",
+      "value": 1650
+    },
+    {
+      "keyword": "Creator",
+      "query": "veni creator oração",
+      "value": 1450
+    },
+    {
+      "keyword": "Creator",
+      "query": "veni creator en español",
+      "value": 1400
+    },
+    {
+      "keyword": "Creator",
+      "query": "veni creator letra",
+      "value": 1350
+    },
+    {
+      "keyword": "Creator",
+      "query": "veni creator",
+      "value": 1200
+    },
+    {
+      "keyword": "Creator",
+      "query": "te deum",
+      "value": 1050
+    },
+    {
+      "keyword": "Creator",
+      "query": "veni creator spiritus",
+      "value": 1000
+    },
+    {
+      "keyword": "Creator",
+      "query": "veni creator spiritus lyrics",
+      "value": 950
+    },
+    {
+      "keyword": "Creator",
+      "query": "veni creator spiritus letra",
+      "value": 900
+    },
+    {
+      "keyword": "Creator",
+      "query": "veni creator spiritus testo",
+      "value": 800
+    }
+  ],
+  "summary": {
+    "configured_keywords": 51,
+    "successful_keywords": 4,
+    "failed_keywords": 47,
+    "high_rising_count": 41
+  },
+  "files": {
+    "csv": "data/20270102/daily_report_20270102.csv",
+    "json": "data/20270102/snapshot.json",
+    "history": "data/history.json",
+    "assets": [
+      "data/20270102/daily_report_20270102.csv",
+      "data/20270102/related_queries_Creator_20270102_054723.json",
+      "data/20270102/related_queries_Downloader_20270102_054723.json",
+      "data/20270102/related_queries_Maker_20270102_054723.json",
+      "data/20270102/related_queries_Online_20270102_054723.json"
+    ]
+  }
+}
