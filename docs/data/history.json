@@ -1,5 +1,10 @@
 [
   {
+    "date": "20270103",
+    "relative_dir": "data/20270103",
+    "summary": "7 successful keywords, 24 alerts"
+  },
+  {
     "date": "20270102",
     "relative_dir": "data/20270102",
     "summary": "4 successful keywords, 41 alerts"

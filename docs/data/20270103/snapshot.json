@@ -1,0 +1,2549 @@
+{
+  "date": "20270103",
+  "generated_at": "2027-01-03 04:23:27",
+  "requested_timeframe": "last-3-d",
+  "resolved_timeframe": "2026-12-31 2027-01-03",
+  "region": "Global",
+  "source_directory": "data_20270103",
+  "snapshots": [
+    {
+      "keyword": "Maker",
+      "timestamp": "2027-01-03 04:04:50",
+      "filename": "related_queries_Maker_20270103_040450.json",
+      "top": [
+        {
+          "query": "coffee maker",
+          "value": 100
+        },
+        {
+          "query": "the maker",
+          "value": 85
+        },
+        {
+          "query": "ice maker",
+          "value": 85
+        },
+        {
+          "query": "video maker",
+          "value": 39
+        },
+        {
+          "query": "ninja",
+          "value": 28
+        },
+        {
+          "query": "ice cream maker",
+          "value": 24
+        },
+        {
+          "query": "bread maker",
+          "value": 23
+        },
+        {
+          "query": "world maker",
+          "value": 21
+        },
+        {
+          "query": "waffle maker",
+          "value": 19
+        },
+        {
+          "query": "game maker",
+          "value": 18
+        },
+        {
+          "query": "ninja coffee maker",
+          "value": 13
+        },
+        {
+          "query": "cuisinart",
+          "value": 12
+        },
+        {
+          "query": "cricut",
+          "value": 12
+        },
+        {
+          "query": "gif",
+          "value": 12
+        },
+        {
+          "query": "gif maker",
+          "value": 12
+        },
+        {
+          "query": "cricut maker",
+          "value": 12
+        },
+        {
+          "query": "keurig coffee maker",
+          "value": 11
+        },
+        {
+          "query": "collage maker",
+          "value": 11
+        },
+        {
+          "query": "espresso maker",
+          "value": 11
+        },
+        {
+          "query": "soup maker",
+          "value": 11
+        },
+        {
+          "query": "ai video maker",
+          "value": 11
+        },
+        {
+          "query": "instagram video download without water maker",
+          "value": 10
+        },
+        {
+          "query": "label maker",
+          "value": 10
+        },
+        {
+          "query": "pdf maker",
+          "value": 9
+        },
+        {
+          "query": "tier maker",
+          "value": 9
+        }
+      ],
+      "rising": [
+        {
+          "query": "cola ride ice maker flask",
+          "value": 2200
+        },
+        {
+          "query": "bingo card maker",
+          "value": 250
+        },
+        {
+          "query": "the scandal maker has returned 46",
+          "value": 200
+        },
+        {
+          "query": "bingo maker",
+          "value": 160
+        },
+        {
+          "query": "instagram collage maker",
+          "value": 160
+        },
+        {
+          "query": "alpha damien's trouble maker",
+          "value": 150
+        },
+        {
+          "query": "tarpapel maker",
+          "value": 140
+        },
+        {
+          "query": "makur maker",
+          "value": 110
+        },
+        {
+          "query": "chai maker",
+          "value": 100
+        },
+        {
+          "query": "rpg maker u2u",
+          "value": 90
+        },
+        {
+          "query": "vision board maker",
+          "value": 80
+        },
+        {
+          "query": "free collage maker",
+          "value": 70
+        },
+        {
+          "query": "photo collage maker",
+          "value": 70
+        },
+        {
+          "query": "collage maker",
+          "value": 60
+        },
+        {
+          "query": "online collage maker",
+          "value": 60
+        },
+        {
+          "query": "instagram video download without water maker hd",
+          "value": 50
+        },
+        {
+          "query": "rain maker",
+          "value": 50
+        }
+      ]
+    },
+    {
+      "keyword": "Creator",
+      "timestamp": "2027-01-03 04:04:50",
+      "filename": "related_queries_Creator_20270103_040450.json",
+      "top": [
+        {
+          "query": "the creator",
+          "value": 100
+        },
+        {
+          "query": "content creator",
+          "value": 41
+        },
+        {
+          "query": "tyler the creator",
+          "value": 22
+        },
+        {
+          "query": "ai creator",
+          "value": 22
+        },
+        {
+          "query": "creator roblox",
+          "value": 20
+        },
+        {
+          "query": "veni creator",
+          "value": 18
+        },
+        {
+          "query": "video creator",
+          "value": 17
+        },
+        {
+          "query": "lego creator",
+          "value": 16
+        },
+        {
+          "query": "youtube creator",
+          "value": 15
+        },
+        {
+          "query": "tiktok creator",
+          "value": 12
+        },
+        {
+          "query": "creator 5 pro",
+          "value": 9
+        },
+        {
+          "query": "ugc",
+          "value": 9
+        },
+        {
+          "query": "game creator",
+          "value": 9
+        },
+        {
+          "query": "ugc creator",
+          "value": 9
+        },
+        {
+          "query": "creator studio",
+          "value": 9
+        },
+        {
+          "query": "flashforge",
+          "value": 8
+        },
+        {
+          "query": "veni creator spiritus",
+          "value": 8
+        },
+        {
+          "query": "image creator",
+          "value": 8
+        },
+        {
+          "query": "character creator",
+          "value": 8
+        },
+        {
+          "query": "creator hub",
+          "value": 8
+        },
+        {
+          "query": "flashforge creator 5",
+          "value": 7
+        },
+        {
+          "query": "app creator",
+          "value": 7
+        },
+        {
+          "query": "digital creator",
+          "value": 7
+        },
+        {
+          "query": "facebook creator",
+          "value": 6
+        },
+        {
+          "query": "avatar creator",
+          "value": 6
+        }
+      ],
+      "rising": [
+        {
+          "query": "lego creator harry potter et la chambre des secrets",
+          "value": 46950
+        },
+        {
+          "query": "living creator tumbler",
+          "value": 10550
+        },
+        {
+          "query": "content creator byu football wager",
+          "value": 7500
+        },
+        {
+          "query": "1988 john carpenter movie",
+          "value": 3150
+        },
+        {
+          "query": "south park co creator",
+          "value": 2350
+        },
+        {
+          "query": "veni creator prayer",
+          "value": 1700
+        },
+        {
+          "query": "himno veni creator",
+          "value": 1200
+        },
+        {
+          "query": "oração veni creator",
+          "value": 1000
+        },
+        {
+          "query": "veni creator latim",
+          "value": 950
+        },
+        {
+          "query": "veni creator en español",
+          "value": 950
+        },
+        {
+          "query": "veni creator",
+          "value": 950
+        },
+        {
+          "query": "veni creator spiritus prayer",
+          "value": 900
+        },
+        {
+          "query": "veni creator spiritus",
+          "value": 900
+        },
+        {
+          "query": "veni creator spiritus lyrics",
+          "value": 850
+        },
+        {
+          "query": "te deum prayer",
+          "value": 850
+        },
+        {
+          "query": "veni creator spiritus latim",
+          "value": 750
+        },
+        {
+          "query": "veni creator letra",
+          "value": 700
+        },
+        {
+          "query": "veni creator spiritus letra",
+          "value": 550
+        },
+        {
+          "query": "vení creator",
+          "value": 550
+        },
+        {
+          "query": "veni creator spiritus testo latino e italiano",
+          "value": 450
+        },
+        {
+          "query": "te deum",
+          "value": 450
+        },
+        {
+          "query": "veni creator spiritus português",
+          "value": 400
+        },
+        {
+          "query": "veni creator spiritus testo",
+          "value": 400
+        },
+        {
+          "query": "wallace and gromit creator",
+          "value": 350
+        },
+        {
+          "query": "creator of genesis",
+          "value": 300
+        }
+      ]
+    },
+    {
+      "keyword": "Editor",
+      "timestamp": "2027-01-03 04:04:50",
+      "filename": "related_queries_Editor_20270103_040450.json",
+      "top": [
+        {
+          "query": "editor video",
+          "value": 100
+        },
+        {
+          "query": "editor pdf",
+          "value": 85
+        },
+        {
+          "query": "pdf",
+          "value": 85
+        },
+        {
+          "query": "ai editor",
+          "value": 83
+        },
+        {
+          "query": "photo editor",
+          "value": 75
+        },
+        {
+          "query": "online editor",
+          "value": 63
+        },
+        {
+          "query": "ai photo",
+          "value": 38
+        },
+        {
+          "query": "photo ai editor",
+          "value": 37
+        },
+        {
+          "query": "image editor",
+          "value": 28
+        },
+        {
+          "query": "pdf online editor",
+          "value": 22
+        },
+        {
+          "query": "vs editor",
+          "value": 21
+        },
+        {
+          "query": "free ai editor",
+          "value": 20
+        },
+        {
+          "query": "save editor",
+          "value": 19
+        },
+        {
+          "query": "video editor ai",
+          "value": 17
+        },
+        {
+          "query": "free video editor",
+          "value": 17
+        },
+        {
+          "query": "pdf editor free",
+          "value": 17
+        },
+        {
+          "query": "free pdf editor",
+          "value": 17
+        },
+        {
+          "query": "photo editor free",
+          "value": 15
+        },
+        {
+          "query": "ai image editor",
+          "value": 14
+        },
+        {
+          "query": "text editor",
+          "value": 14
+        },
+        {
+          "query": "roy editor",
+          "value": 13
+        },
+        {
+          "query": "capcut editor",
+          "value": 13
+        },
+        {
+          "query": "capcut",
+          "value": 13
+        },
+        {
+          "query": "vn editor",
+          "value": 11
+        },
+        {
+          "query": "online video editor",
+          "value": 10
+        }
+      ],
+      "rising": [
+        {
+          "query": "editing max",
+          "value": 1950
+        },
+        {
+          "query": "roy editor video",
+          "value": 200
+        },
+        {
+          "query": "royal editor video",
+          "value": 200
+        },
+        {
+          "query": "winc editor",
+          "value": 110
+        },
+        {
+          "query": "vi editor in",
+          "value": 60
+        },
+        {
+          "query": "ai editor rsp editing",
+          "value": 60
+        },
+        {
+          "query": "roy editor",
+          "value": 60
+        },
+        {
+          "query": "royal editor",
+          "value": 60
+        },
+        {
+          "query": "mera prompt",
+          "value": 50
+        },
+        {
+          "query": "youcam online editor",
+          "value": 50
+        },
+        {
+          "query": "gemini photo editor",
+          "value": 40
+        },
+        {
+          "query": "ai photo editor anup sagar",
+          "value": 40
+        },
+        {
+          "query": "vi editor",
+          "value": 40
+        },
+        {
+          "query": "html editor online",
+          "value": 40
+        },
+        {
+          "query": "hemingway editor",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "keyword": "Processor",
+      "timestamp": "2027-01-03 04:04:50",
+      "filename": "related_queries_Processor_20270103_040450.json",
+      "top": [
+        {
+          "query": "food processor",
+          "value": 100
+        },
+        {
+          "query": "best processor",
+          "value": 32
+        },
+        {
+          "query": "intel",
+          "value": 31
+        },
+        {
+          "query": "intel processor",
+          "value": 30
+        },
+        {
+          "query": "amd processor",
+          "value": 23
+        },
+        {
+          "query": "amd",
+          "value": 23
+        },
+        {
+          "query": "ryzen processor",
+          "value": 23
+        },
+        {
+          "query": "laptop",
+          "value": 21
+        },
+        {
+          "query": "ninja processor",
+          "value": 14
+        },
+        {
+          "query": "ninja",
+          "value": 14
+        },
+        {
+          "query": "snapdragon processor",
+          "value": 14
+        },
+        {
+          "query": "i5 processor",
+          "value": 14
+        },
+        {
+          "query": "snapdragon",
+          "value": 13
+        },
+        {
+          "query": "blender",
+          "value": 13
+        },
+        {
+          "query": "ninja food processor",
+          "value": 12
+        },
+        {
+          "query": "blender food processor",
+          "value": 11
+        },
+        {
+          "query": "food blender",
+          "value": 11
+        },
+        {
+          "query": "ryzen 5",
+          "value": 10
+        },
+        {
+          "query": "i7 processor",
+          "value": 9
+        },
+        {
+          "query": "cpu",
+          "value": 8
+        },
+        {
+          "query": "cuisinart",
+          "value": 8
+        },
+        {
+          "query": "amd ryzen 5",
+          "value": 8
+        },
+        {
+          "query": "cuisinart food processor",
+          "value": 8
+        },
+        {
+          "query": "ssd",
+          "value": 8
+        },
+        {
+          "query": "asus",
+          "value": 7
+        }
+      ],
+      "rising": [
+        {
+          "query": "vivo t4 pro 5g 6500 mah battery 7 gen 4 processor",
+          "value": 2800
+        },
+        {
+          "query": "amd ryzen 7 9850x3d 8-core processor",
+          "value": 200
+        },
+        {
+          "query": "pcpartpicker",
+          "value": 70
+        },
+        {
+          "query": "asus v16 16 2k gaming laptop intel core 5 processor 210h with nvidia geforce rtx 3050",
+          "value": 60
+        },
+        {
+          "query": "best phone under 35000 with best processor",
+          "value": 60
+        },
+        {
+          "query": "one plus nord 6",
+          "value": 60
+        }
+      ]
+    },
+    {
+      "keyword": "Designer",
+      "timestamp": "2027-01-03 04:10:38",
+      "filename": "related_queries_Designer_20270103_041038.json",
+      "top": [
+        {
+          "query": "the designer",
+          "value": 100
+        },
+        {
+          "query": "designer outlet",
+          "value": 63
+        },
+        {
+          "query": "designer bag",
+          "value": 62
+        },
+        {
+          "query": "designer bags",
+          "value": 49
+        },
+        {
+          "query": "interior designer",
+          "value": 43
+        },
+        {
+          "query": "graphic designer",
+          "value": 42
+        },
+        {
+          "query": "fashion designer",
+          "value": 40
+        },
+        {
+          "query": "designer sale",
+          "value": 39
+        },
+        {
+          "query": "shoes",
+          "value": 30
+        },
+        {
+          "query": "designer shoes",
+          "value": 29
+        },
+        {
+          "query": "designer dress",
+          "value": 23
+        },
+        {
+          "query": "website designer",
+          "value": 19
+        },
+        {
+          "query": "designer brands",
+          "value": 19
+        },
+        {
+          "query": "designer shirt",
+          "value": 19
+        },
+        {
+          "query": "designer clothes",
+          "value": 19
+        },
+        {
+          "query": "web designer",
+          "value": 16
+        },
+        {
+          "query": "gucci",
+          "value": 15
+        },
+        {
+          "query": "coach",
+          "value": 14
+        },
+        {
+          "query": "house designer",
+          "value": 12
+        },
+        {
+          "query": "chanel",
+          "value": 12
+        },
+        {
+          "query": "louis vuitton",
+          "value": 12
+        },
+        {
+          "query": "ux designer",
+          "value": 12
+        },
+        {
+          "query": "day designer",
+          "value": 11
+        },
+        {
+          "query": "designer boots",
+          "value": 11
+        },
+        {
+          "query": "dior",
+          "value": 11
+        }
+      ],
+      "rising": [
+        {
+          "query": "claude 3d designer review",
+          "value": 34450
+        },
+        {
+          "query": "2027 designer it bags",
+          "value": 4100
+        },
+        {
+          "query": "used designer handbags",
+          "value": 300
+        },
+        {
+          "query": "lidl near me",
+          "value": 60
+        },
+        {
+          "query": "landscape designer",
+          "value": 50
+        },
+        {
+          "query": "designer outlet noventa di piave",
+          "value": 50
+        },
+        {
+          "query": "designer outlet kraków",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "keyword": "Compiler",
+      "timestamp": "2027-01-03 04:10:38",
+      "filename": "related_queries_Compiler_20270103_041038.json",
+      "top": [
+        {
+          "query": "online",
+          "value": 100
+        },
+        {
+          "query": "online compiler",
+          "value": 99
+        },
+        {
+          "query": "python compiler",
+          "value": 48
+        },
+        {
+          "query": "python",
+          "value": 47
+        },
+        {
+          "query": "online python compiler",
+          "value": 31
+        },
+        {
+          "query": "python online",
+          "value": 31
+        },
+        {
+          "query": "online compiler python",
+          "value": 30
+        },
+        {
+          "query": "java",
+          "value": 20
+        },
+        {
+          "query": "compiler java",
+          "value": 20
+        },
+        {
+          "query": "c online compiler",
+          "value": 17
+        },
+        {
+          "query": "c++",
+          "value": 17
+        },
+        {
+          "query": "compiler c++",
+          "value": 17
+        },
+        {
+          "query": "online compiler java",
+          "value": 13
+        },
+        {
+          "query": "html",
+          "value": 10
+        },
+        {
+          "query": "html compiler",
+          "value": 10
+        },
+        {
+          "query": "c++ online compiler",
+          "value": 9
+        },
+        {
+          "query": "one compiler",
+          "value": 9
+        },
+        {
+          "query": "code compiler",
+          "value": 7
+        },
+        {
+          "query": "programiz",
+          "value": 5
+        },
+        {
+          "query": "what is compiler",
+          "value": 5
+        },
+        {
+          "query": "gdb compiler",
+          "value": 4
+        },
+        {
+          "query": "html online compiler",
+          "value": 4
+        },
+        {
+          "query": "gdb",
+          "value": 4
+        },
+        {
+          "query": "sql compiler",
+          "value": 4
+        },
+        {
+          "query": "sql",
+          "value": 4
+        }
+      ],
+      "rising": [
+        {
+          "query": "jiohotstar",
+          "value": 300
+        },
+        {
+          "query": "emu8086 online compiler",
+          "value": 200
+        },
+        {
+          "query": "online html editor",
+          "value": 150
+        },
+        {
+          "query": "online latex compiler",
+          "value": 90
+        },
+        {
+          "query": "onlinegdb c++ compiler",
+          "value": 80
+        },
+        {
+          "query": "c compiler online free",
+          "value": 80
+        },
+        {
+          "query": "py compiler",
+          "value": 60
+        },
+        {
+          "query": "whatsapp login",
+          "value": 50
+        },
+        {
+          "query": "onlinegdb c compiler",
+          "value": 50
+        },
+        {
+          "query": "replit",
+          "value": 50
+        },
+        {
+          "query": "programiz java compiler",
+          "value": 40
+        },
+        {
+          "query": "online gdb c compiler",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "keyword": "Analyzer",
+      "timestamp": "2027-01-03 04:10:38",
+      "filename": "related_queries_Analyzer_20270103_041038.json",
+      "top": [
+        {
+          "query": "trade analyzer",
+          "value": 100
+        },
+        {
+          "query": "ai analyzer",
+          "value": 78
+        },
+        {
+          "query": "fantasy analyzer",
+          "value": 78
+        },
+        {
+          "query": "spectrum analyzer",
+          "value": 76
+        },
+        {
+          "query": "chess analyzer",
+          "value": 76
+        },
+        {
+          "query": "fantasy trade analyzer",
+          "value": 62
+        },
+        {
+          "query": "wifi analyzer",
+          "value": 45
+        },
+        {
+          "query": "gas analyzer",
+          "value": 41
+        },
+        {
+          "query": "faceit",
+          "value": 35
+        },
+        {
+          "query": "faceit analyzer",
+          "value": 35
+        },
+        {
+          "query": "logic analyzer",
+          "value": 33
+        },
+        {
+          "query": "website analyzer",
+          "value": 30
+        },
+        {
+          "query": "seo analyzer",
+          "value": 30
+        },
+        {
+          "query": "breath analyzer",
+          "value": 29
+        },
+        {
+          "query": "hematology analyzer",
+          "value": 29
+        },
+        {
+          "query": "nba trade analyzer",
+          "value": 28
+        },
+        {
+          "query": "audio analyzer",
+          "value": 26
+        },
+        {
+          "query": "body analyzer",
+          "value": 25
+        },
+        {
+          "query": "chess game analyzer",
+          "value": 24
+        },
+        {
+          "query": "power analyzer",
+          "value": 24
+        },
+        {
+          "query": "network analyzer",
+          "value": 23
+        },
+        {
+          "query": "face analyzer",
+          "value": 23
+        },
+        {
+          "query": "video analyzer",
+          "value": 22
+        },
+        {
+          "query": "basketball trade analyzer",
+          "value": 22
+        },
+        {
+          "query": "nba fantasy trade analyzer",
+          "value": 20
+        }
+      ],
+      "rising": [
+        {
+          "query": "loudness penalty analyzer",
+          "value": 350
+        },
+        {
+          "query": "the analyzer sfc twitter",
+          "value": 170
+        },
+        {
+          "query": "mr sinha twitter",
+          "value": 140
+        },
+        {
+          "query": "balatro seed analyzer",
+          "value": 120
+        },
+        {
+          "query": "fantasy start sit analyzer",
+          "value": 110
+        },
+        {
+          "query": "exjw analyzer",
+          "value": 110
+        },
+        {
+          "query": "youtube channel analyzer",
+          "value": 110
+        },
+        {
+          "query": "panic full analyzer",
+          "value": 110
+        },
+        {
+          "query": "alcohol breath analyzer",
+          "value": 100
+        },
+        {
+          "query": "breath analyzer",
+          "value": 100
+        },
+        {
+          "query": "megh updates twitter",
+          "value": 100
+        },
+        {
+          "query": "seo web page analyzer",
+          "value": 100
+        },
+        {
+          "query": "start sit analyzer fantasy football",
+          "value": 90
+        },
+        {
+          "query": "chess game analyzer",
+          "value": 40
+        }
+      ]
+    }
+  ],
+  "grouped_snapshots": [
+    {
+      "name": "Translation And Creation",
+      "slug": "translation-and-creation",
+      "snapshots": [
+        {
+          "keyword": "Maker",
+          "timestamp": "2027-01-03 04:04:50",
+          "filename": "related_queries_Maker_20270103_040450.json",
+          "top": [
+            {
+              "query": "coffee maker",
+              "value": 100
+            },
+            {
+              "query": "the maker",
+              "value": 85
+            },
+            {
+              "query": "ice maker",
+              "value": 85
+            },
+            {
+              "query": "video maker",
+              "value": 39
+            },
+            {
+              "query": "ninja",
+              "value": 28
+            },
+            {
+              "query": "ice cream maker",
+              "value": 24
+            },
+            {
+              "query": "bread maker",
+              "value": 23
+            },
+            {
+              "query": "world maker",
+              "value": 21
+            },
+            {
+              "query": "waffle maker",
+              "value": 19
+            },
+            {
+              "query": "game maker",
+              "value": 18
+            },
+            {
+              "query": "ninja coffee maker",
+              "value": 13
+            },
+            {
+              "query": "cuisinart",
+              "value": 12
+            },
+            {
+              "query": "cricut",
+              "value": 12
+            },
+            {
+              "query": "gif",
+              "value": 12
+            },
+            {
+              "query": "gif maker",
+              "value": 12
+            },
+            {
+              "query": "cricut maker",
+              "value": 12
+            },
+            {
+              "query": "keurig coffee maker",
+              "value": 11
+            },
+            {
+              "query": "collage maker",
+              "value": 11
+            },
+            {
+              "query": "espresso maker",
+              "value": 11
+            },
+            {
+              "query": "soup maker",
+              "value": 11
+            },
+            {
+              "query": "ai video maker",
+              "value": 11
+            },
+            {
+              "query": "instagram video download without water maker",
+              "value": 10
+            },
+            {
+              "query": "label maker",
+              "value": 10
+            },
+            {
+              "query": "pdf maker",
+              "value": 9
+            },
+            {
+              "query": "tier maker",
+              "value": 9
+            }
+          ],
+          "rising": [
+            {
+              "query": "cola ride ice maker flask",
+              "value": 2200
+            },
+            {
+              "query": "bingo card maker",
+              "value": 250
+            },
+            {
+              "query": "the scandal maker has returned 46",
+              "value": 200
+            },
+            {
+              "query": "bingo maker",
+              "value": 160
+            },
+            {
+              "query": "instagram collage maker",
+              "value": 160
+            },
+            {
+              "query": "alpha damien's trouble maker",
+              "value": 150
+            },
+            {
+              "query": "tarpapel maker",
+              "value": 140
+            },
+            {
+              "query": "makur maker",
+              "value": 110
+            },
+            {
+              "query": "chai maker",
+              "value": 100
+            },
+            {
+              "query": "rpg maker u2u",
+              "value": 90
+            },
+            {
+              "query": "vision board maker",
+              "value": 80
+            },
+            {
+              "query": "free collage maker",
+              "value": 70
+            },
+            {
+              "query": "photo collage maker",
+              "value": 70
+            },
+            {
+              "query": "collage maker",
+              "value": 60
+            },
+            {
+              "query": "online collage maker",
+              "value": 60
+            },
+            {
+              "query": "instagram video download without water maker hd",
+              "value": 50
+            },
+            {
+              "query": "rain maker",
+              "value": 50
+            }
+          ]
+        },
+        {
+          "keyword": "Creator",
+          "timestamp": "2027-01-03 04:04:50",
+          "filename": "related_queries_Creator_20270103_040450.json",
+          "top": [
+            {
+              "query": "the creator",
+              "value": 100
+            },
+            {
+              "query": "content creator",
+              "value": 41
+            },
+            {
+              "query": "tyler the creator",
+              "value": 22
+            },
+            {
+              "query": "ai creator",
+              "value": 22
+            },
+            {
+              "query": "creator roblox",
+              "value": 20
+            },
+            {
+              "query": "veni creator",
+              "value": 18
+            },
+            {
+              "query": "video creator",
+              "value": 17
+            },
+            {
+              "query": "lego creator",
+              "value": 16
+            },
+            {
+              "query": "youtube creator",
+              "value": 15
+            },
+            {
+              "query": "tiktok creator",
+              "value": 12
+            },
+            {
+              "query": "creator 5 pro",
+              "value": 9
+            },
+            {
+              "query": "ugc",
+              "value": 9
+            },
+            {
+              "query": "game creator",
+              "value": 9
+            },
+            {
+              "query": "ugc creator",
+              "value": 9
+            },
+            {
+              "query": "creator studio",
+              "value": 9
+            },
+            {
+              "query": "flashforge",
+              "value": 8
+            },
+            {
+              "query": "veni creator spiritus",
+              "value": 8
+            },
+            {
+              "query": "image creator",
+              "value": 8
+            },
+            {
+              "query": "character creator",
+              "value": 8
+            },
+            {
+              "query": "creator hub",
+              "value": 8
+            },
+            {
+              "query": "flashforge creator 5",
+              "value": 7
+            },
+            {
+              "query": "app creator",
+              "value": 7
+            },
+            {
+              "query": "digital creator",
+              "value": 7
+            },
+            {
+              "query": "facebook creator",
+              "value": 6
+            },
+            {
+              "query": "avatar creator",
+              "value": 6
+            }
+          ],
+          "rising": [
+            {
+              "query": "lego creator harry potter et la chambre des secrets",
+              "value": 46950
+            },
+            {
+              "query": "living creator tumbler",
+              "value": 10550
+            },
+            {
+              "query": "content creator byu football wager",
+              "value": 7500
+            },
+            {
+              "query": "1988 john carpenter movie",
+              "value": 3150
+            },
+            {
+              "query": "south park co creator",
+              "value": 2350
+            },
+            {
+              "query": "veni creator prayer",
+              "value": 1700
+            },
+            {
+              "query": "himno veni creator",
+              "value": 1200
+            },
+            {
+              "query": "oração veni creator",
+              "value": 1000
+            },
+            {
+              "query": "veni creator latim",
+              "value": 950
+            },
+            {
+              "query": "veni creator en español",
+              "value": 950
+            },
+            {
+              "query": "veni creator",
+              "value": 950
+            },
+            {
+              "query": "veni creator spiritus prayer",
+              "value": 900
+            },
+            {
+              "query": "veni creator spiritus",
+              "value": 900
+            },
+            {
+              "query": "veni creator spiritus lyrics",
+              "value": 850
+            },
+            {
+              "query": "te deum prayer",
+              "value": 850
+            },
+            {
+              "query": "veni creator spiritus latim",
+              "value": 750
+            },
+            {
+              "query": "veni creator letra",
+              "value": 700
+            },
+            {
+              "query": "veni creator spiritus letra",
+              "value": 550
+            },
+            {
+              "query": "vení creator",
+              "value": 550
+            },
+            {
+              "query": "veni creator spiritus testo latino e italiano",
+              "value": 450
+            },
+            {
+              "query": "te deum",
+              "value": 450
+            },
+            {
+              "query": "veni creator spiritus português",
+              "value": 400
+            },
+            {
+              "query": "veni creator spiritus testo",
+              "value": 400
+            },
+            {
+              "query": "wallace and gromit creator",
+              "value": 350
+            },
+            {
+              "query": "creator of genesis",
+              "value": 300
+            }
+          ]
+        },
+        {
+          "keyword": "Editor",
+          "timestamp": "2027-01-03 04:04:50",
+          "filename": "related_queries_Editor_20270103_040450.json",
+          "top": [
+            {
+              "query": "editor video",
+              "value": 100
+            },
+            {
+              "query": "editor pdf",
+              "value": 85
+            },
+            {
+              "query": "pdf",
+              "value": 85
+            },
+            {
+              "query": "ai editor",
+              "value": 83
+            },
+            {
+              "query": "photo editor",
+              "value": 75
+            },
+            {
+              "query": "online editor",
+              "value": 63
+            },
+            {
+              "query": "ai photo",
+              "value": 38
+            },
+            {
+              "query": "photo ai editor",
+              "value": 37
+            },
+            {
+              "query": "image editor",
+              "value": 28
+            },
+            {
+              "query": "pdf online editor",
+              "value": 22
+            },
+            {
+              "query": "vs editor",
+              "value": 21
+            },
+            {
+              "query": "free ai editor",
+              "value": 20
+            },
+            {
+              "query": "save editor",
+              "value": 19
+            },
+            {
+              "query": "video editor ai",
+              "value": 17
+            },
+            {
+              "query": "free video editor",
+              "value": 17
+            },
+            {
+              "query": "pdf editor free",
+              "value": 17
+            },
+            {
+              "query": "free pdf editor",
+              "value": 17
+            },
+            {
+              "query": "photo editor free",
+              "value": 15
+            },
+            {
+              "query": "ai image editor",
+              "value": 14
+            },
+            {
+              "query": "text editor",
+              "value": 14
+            },
+            {
+              "query": "roy editor",
+              "value": 13
+            },
+            {
+              "query": "capcut editor",
+              "value": 13
+            },
+            {
+              "query": "capcut",
+              "value": 13
+            },
+            {
+              "query": "vn editor",
+              "value": 11
+            },
+            {
+              "query": "online video editor",
+              "value": 10
+            }
+          ],
+          "rising": [
+            {
+              "query": "editing max",
+              "value": 1950
+            },
+            {
+              "query": "roy editor video",
+              "value": 200
+            },
+            {
+              "query": "royal editor video",
+              "value": 200
+            },
+            {
+              "query": "winc editor",
+              "value": 110
+            },
+            {
+              "query": "vi editor in",
+              "value": 60
+            },
+            {
+              "query": "ai editor rsp editing",
+              "value": 60
+            },
+            {
+              "query": "roy editor",
+              "value": 60
+            },
+            {
+              "query": "royal editor",
+              "value": 60
+            },
+            {
+              "query": "mera prompt",
+              "value": 50
+            },
+            {
+              "query": "youcam online editor",
+              "value": 50
+            },
+            {
+              "query": "gemini photo editor",
+              "value": 40
+            },
+            {
+              "query": "ai photo editor anup sagar",
+              "value": 40
+            },
+            {
+              "query": "vi editor",
+              "value": 40
+            },
+            {
+              "query": "html editor online",
+              "value": 40
+            },
+            {
+              "query": "hemingway editor",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "keyword": "Processor",
+          "timestamp": "2027-01-03 04:04:50",
+          "filename": "related_queries_Processor_20270103_040450.json",
+          "top": [
+            {
+              "query": "food processor",
+              "value": 100
+            },
+            {
+              "query": "best processor",
+              "value": 32
+            },
+            {
+              "query": "intel",
+              "value": 31
+            },
+            {
+              "query": "intel processor",
+              "value": 30
+            },
+            {
+              "query": "amd processor",
+              "value": 23
+            },
+            {
+              "query": "amd",
+              "value": 23
+            },
+            {
+              "query": "ryzen processor",
+              "value": 23
+            },
+            {
+              "query": "laptop",
+              "value": 21
+            },
+            {
+              "query": "ninja processor",
+              "value": 14
+            },
+            {
+              "query": "ninja",
+              "value": 14
+            },
+            {
+              "query": "snapdragon processor",
+              "value": 14
+            },
+            {
+              "query": "i5 processor",
+              "value": 14
+            },
+            {
+              "query": "snapdragon",
+              "value": 13
+            },
+            {
+              "query": "blender",
+              "value": 13
+            },
+            {
+              "query": "ninja food processor",
+              "value": 12
+            },
+            {
+              "query": "blender food processor",
+              "value": 11
+            },
+            {
+              "query": "food blender",
+              "value": 11
+            },
+            {
+              "query": "ryzen 5",
+              "value": 10
+            },
+            {
+              "query": "i7 processor",
+              "value": 9
+            },
+            {
+              "query": "cpu",
+              "value": 8
+            },
+            {
+              "query": "cuisinart",
+              "value": 8
+            },
+            {
+              "query": "amd ryzen 5",
+              "value": 8
+            },
+            {
+              "query": "cuisinart food processor",
+              "value": 8
+            },
+            {
+              "query": "ssd",
+              "value": 8
+            },
+            {
+              "query": "asus",
+              "value": 7
+            }
+          ],
+          "rising": [
+            {
+              "query": "vivo t4 pro 5g 6500 mah battery 7 gen 4 processor",
+              "value": 2800
+            },
+            {
+              "query": "amd ryzen 7 9850x3d 8-core processor",
+              "value": 200
+            },
+            {
+              "query": "pcpartpicker",
+              "value": 70
+            },
+            {
+              "query": "asus v16 16 2k gaming laptop intel core 5 processor 210h with nvidia geforce rtx 3050",
+              "value": 60
+            },
+            {
+              "query": "best phone under 35000 with best processor",
+              "value": 60
+            },
+            {
+              "query": "one plus nord 6",
+              "value": 60
+            }
+          ]
+        }
+      ],
+      "missing_keywords": [
+        "Translator",
+        "Generator",
+        "Example",
+        "Convert",
+        "Online",
+        "Downloader"
+      ],
+      "configured_keywords": 10,
+      "successful_keywords": 4
+    },
+    {
+      "name": "Design And Delivery",
+      "slug": "design-and-delivery",
+      "snapshots": [
+        {
+          "keyword": "Designer",
+          "timestamp": "2027-01-03 04:10:38",
+          "filename": "related_queries_Designer_20270103_041038.json",
+          "top": [
+            {
+              "query": "the designer",
+              "value": 100
+            },
+            {
+              "query": "designer outlet",
+              "value": 63
+            },
+            {
+              "query": "designer bag",
+              "value": 62
+            },
+            {
+              "query": "designer bags",
+              "value": 49
+            },
+            {
+              "query": "interior designer",
+              "value": 43
+            },
+            {
+              "query": "graphic designer",
+              "value": 42
+            },
+            {
+              "query": "fashion designer",
+              "value": 40
+            },
+            {
+              "query": "designer sale",
+              "value": 39
+            },
+            {
+              "query": "shoes",
+              "value": 30
+            },
+            {
+              "query": "designer shoes",
+              "value": 29
+            },
+            {
+              "query": "designer dress",
+              "value": 23
+            },
+            {
+              "query": "website designer",
+              "value": 19
+            },
+            {
+              "query": "designer brands",
+              "value": 19
+            },
+            {
+              "query": "designer shirt",
+              "value": 19
+            },
+            {
+              "query": "designer clothes",
+              "value": 19
+            },
+            {
+              "query": "web designer",
+              "value": 16
+            },
+            {
+              "query": "gucci",
+              "value": 15
+            },
+            {
+              "query": "coach",
+              "value": 14
+            },
+            {
+              "query": "house designer",
+              "value": 12
+            },
+            {
+              "query": "chanel",
+              "value": 12
+            },
+            {
+              "query": "louis vuitton",
+              "value": 12
+            },
+            {
+              "query": "ux designer",
+              "value": 12
+            },
+            {
+              "query": "day designer",
+              "value": 11
+            },
+            {
+              "query": "designer boots",
+              "value": 11
+            },
+            {
+              "query": "dior",
+              "value": 11
+            }
+          ],
+          "rising": [
+            {
+              "query": "claude 3d designer review",
+              "value": 34450
+            },
+            {
+              "query": "2027 designer it bags",
+              "value": 4100
+            },
+            {
+              "query": "used designer handbags",
+              "value": 300
+            },
+            {
+              "query": "lidl near me",
+              "value": 60
+            },
+            {
+              "query": "landscape designer",
+              "value": 50
+            },
+            {
+              "query": "designer outlet noventa di piave",
+              "value": 50
+            },
+            {
+              "query": "designer outlet kraków",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "keyword": "Compiler",
+          "timestamp": "2027-01-03 04:10:38",
+          "filename": "related_queries_Compiler_20270103_041038.json",
+          "top": [
+            {
+              "query": "online",
+              "value": 100
+            },
+            {
+              "query": "online compiler",
+              "value": 99
+            },
+            {
+              "query": "python compiler",
+              "value": 48
+            },
+            {
+              "query": "python",
+              "value": 47
+            },
+            {
+              "query": "online python compiler",
+              "value": 31
+            },
+            {
+              "query": "python online",
+              "value": 31
+            },
+            {
+              "query": "online compiler python",
+              "value": 30
+            },
+            {
+              "query": "java",
+              "value": 20
+            },
+            {
+              "query": "compiler java",
+              "value": 20
+            },
+            {
+              "query": "c online compiler",
+              "value": 17
+            },
+            {
+              "query": "c++",
+              "value": 17
+            },
+            {
+              "query": "compiler c++",
+              "value": 17
+            },
+            {
+              "query": "online compiler java",
+              "value": 13
+            },
+            {
+              "query": "html",
+              "value": 10
+            },
+            {
+              "query": "html compiler",
+              "value": 10
+            },
+            {
+              "query": "c++ online compiler",
+              "value": 9
+            },
+            {
+              "query": "one compiler",
+              "value": 9
+            },
+            {
+              "query": "code compiler",
+              "value": 7
+            },
+            {
+              "query": "programiz",
+              "value": 5
+            },
+            {
+              "query": "what is compiler",
+              "value": 5
+            },
+            {
+              "query": "gdb compiler",
+              "value": 4
+            },
+            {
+              "query": "html online compiler",
+              "value": 4
+            },
+            {
+              "query": "gdb",
+              "value": 4
+            },
+            {
+              "query": "sql compiler",
+              "value": 4
+            },
+            {
+              "query": "sql",
+              "value": 4
+            }
+          ],
+          "rising": [
+            {
+              "query": "jiohotstar",
+              "value": 300
+            },
+            {
+              "query": "emu8086 online compiler",
+              "value": 200
+            },
+            {
+              "query": "online html editor",
+              "value": 150
+            },
+            {
+              "query": "online latex compiler",
+              "value": 90
+            },
+            {
+              "query": "onlinegdb c++ compiler",
+              "value": 80
+            },
+            {
+              "query": "c compiler online free",
+              "value": 80
+            },
+            {
+              "query": "py compiler",
+              "value": 60
+            },
+            {
+              "query": "whatsapp login",
+              "value": 50
+            },
+            {
+              "query": "onlinegdb c compiler",
+              "value": 50
+            },
+            {
+              "query": "replit",
+              "value": 50
+            },
+            {
+              "query": "programiz java compiler",
+              "value": 40
+            },
+            {
+              "query": "online gdb c compiler",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "keyword": "Analyzer",
+          "timestamp": "2027-01-03 04:10:38",
+          "filename": "related_queries_Analyzer_20270103_041038.json",
+          "top": [
+            {
+              "query": "trade analyzer",
+              "value": 100
+            },
+            {
+              "query": "ai analyzer",
+              "value": 78
+            },
+            {
+              "query": "fantasy analyzer",
+              "value": 78
+            },
+            {
+              "query": "spectrum analyzer",
+              "value": 76
+            },
+            {
+              "query": "chess analyzer",
+              "value": 76
+            },
+            {
+              "query": "fantasy trade analyzer",
+              "value": 62
+            },
+            {
+              "query": "wifi analyzer",
+              "value": 45
+            },
+            {
+              "query": "gas analyzer",
+              "value": 41
+            },
+            {
+              "query": "faceit",
+              "value": 35
+            },
+            {
+              "query": "faceit analyzer",
+              "value": 35
+            },
+            {
+              "query": "logic analyzer",
+              "value": 33
+            },
+            {
+              "query": "website analyzer",
+              "value": 30
+            },
+            {
+              "query": "seo analyzer",
+              "value": 30
+            },
+            {
+              "query": "breath analyzer",
+              "value": 29
+            },
+            {
+              "query": "hematology analyzer",
+              "value": 29
+            },
+            {
+              "query": "nba trade analyzer",
+              "value": 28
+            },
+            {
+              "query": "audio analyzer",
+              "value": 26
+            },
+            {
+              "query": "body analyzer",
+              "value": 25
+            },
+            {
+              "query": "chess game analyzer",
+              "value": 24
+            },
+            {
+              "query": "power analyzer",
+              "value": 24
+            },
+            {
+              "query": "network analyzer",
+              "value": 23
+            },
+            {
+              "query": "face analyzer",
+              "value": 23
+            },
+            {
+              "query": "video analyzer",
+              "value": 22
+            },
+            {
+              "query": "basketball trade analyzer",
+              "value": 22
+            },
+            {
+              "query": "nba fantasy trade analyzer",
+              "value": 20
+            }
+          ],
+          "rising": [
+            {
+              "query": "loudness penalty analyzer",
+              "value": 350
+            },
+            {
+              "query": "the analyzer sfc twitter",
+              "value": 170
+            },
+            {
+              "query": "mr sinha twitter",
+              "value": 140
+            },
+            {
+              "query": "balatro seed analyzer",
+              "value": 120
+            },
+            {
+              "query": "fantasy start sit analyzer",
+              "value": 110
+            },
+            {
+              "query": "exjw analyzer",
+              "value": 110
+            },
+            {
+              "query": "youtube channel analyzer",
+              "value": 110
+            },
+            {
+              "query": "panic full analyzer",
+              "value": 110
+            },
+            {
+              "query": "alcohol breath analyzer",
+              "value": 100
+            },
+            {
+              "query": "breath analyzer",
+              "value": 100
+            },
+            {
+              "query": "megh updates twitter",
+              "value": 100
+            },
+            {
+              "query": "seo web page analyzer",
+              "value": 100
+            },
+            {
+              "query": "start sit analyzer fantasy football",
+              "value": 90
+            },
+            {
+              "query": "chess game analyzer",
+              "value": 40
+            }
+          ]
+        }
+      ],
+      "missing_keywords": [
+        "Evaluator",
+        "Sender",
+        "Receiver",
+        "Interpreter",
+        "Uploader",
+        "Calculator",
+        "Sample"
+      ],
+      "configured_keywords": 10,
+      "successful_keywords": 3
+    },
+    {
+      "name": "Templates And Discovery",
+      "slug": "templates-and-discovery",
+      "snapshots": [],
+      "missing_keywords": [
+        "Template",
+        "Format",
+        "Builder",
+        "Scheme",
+        "Pattern",
+        "Checker",
+        "Detector",
+        "Scraper",
+        "Manager",
+        "Explorer"
+      ],
+      "configured_keywords": 10,
+      "successful_keywords": 0
+    },
+    {
+      "name": "Planning And Tracking",
+      "slug": "planning-and-tracking",
+      "snapshots": [],
+      "missing_keywords": [
+        "Dashboard",
+        "Planner",
+        "Tracker",
+        "Recorder",
+        "Optimizer"
+      ],
+      "configured_keywords": 5,
+      "successful_keywords": 0
+    },
+    {
+      "name": "Automation And Monitoring",
+      "slug": "automation-and-monitoring",
+      "snapshots": [],
+      "missing_keywords": [
+        "Scheduler",
+        "Converter",
+        "Viewer",
+        "Extractor",
+        "Monitor",
+        "Notifier",
+        "Verifier",
+        "Simulator",
+        "Assistant",
+        "Constructor"
+      ],
+      "configured_keywords": 10,
+      "successful_keywords": 0
+    },
+    {
+      "name": "Navigation And Response",
+      "slug": "navigation-and-response",
+      "snapshots": [],
+      "missing_keywords": [
+        "Comparator",
+        "Navigator",
+        "Syncer",
+        "Connector",
+        "Cataloger",
+        "Responder"
+      ],
+      "configured_keywords": 6,
+      "successful_keywords": 0
+    }
+  ],
+  "high_rising_trends": [
+    {
+      "keyword": "Maker",
+      "query": "cola ride ice maker flask",
+      "value": 2200
+    },
+    {
+      "keyword": "Creator",
+      "query": "lego creator harry potter et la chambre des secrets",
+      "value": 46950
+    },
+    {
+      "keyword": "Creator",
+      "query": "living creator tumbler",
+      "value": 10550
+    },
+    {
+      "keyword": "Creator",
+      "query": "content creator byu football wager",
+      "value": 7500
+    },
+    {
+      "keyword": "Creator",
+      "query": "1988 john carpenter movie",
+      "value": 3150
+    },
+    {
+      "keyword": "Creator",
+      "query": "south park co creator",
+      "value": 2350
+    },
+    {
+      "keyword": "Creator",
+      "query": "veni creator prayer",
+      "value": 1700
+    },
+    {
+      "keyword": "Creator",
+      "query": "himno veni creator",
+      "value": 1200
+    },
+    {
+      "keyword": "Creator",
+      "query": "oração veni creator",
+      "value": 1000
+    },
+    {
+      "keyword": "Creator",
+      "query": "veni creator latim",
+      "value": 950
+    },
+    {
+      "keyword": "Creator",
+      "query": "veni creator en español",
+      "value": 950
+    },
+    {
+      "keyword": "Creator",
+      "query": "veni creator",
+      "value": 950
+    },
+    {
+      "keyword": "Creator",
+      "query": "veni creator spiritus prayer",
+      "value": 900
+    },
+    {
+      "keyword": "Creator",
+      "query": "veni creator spiritus",
+      "value": 900
+    },
+    {
+      "keyword": "Creator",
+      "query": "veni creator spiritus lyrics",
+      "value": 850
+    },
+    {
+      "keyword": "Creator",
+      "query": "te deum prayer",
+      "value": 850
+    },
+    {
+      "keyword": "Creator",
+      "query": "veni creator spiritus latim",
+      "value": 750
+    },
+    {
+      "keyword": "Creator",
+      "query": "veni creator letra",
+      "value": 700
+    },
+    {
+      "keyword": "Creator",
+      "query": "veni creator spiritus letra",
+      "value": 550
+    },
+    {
+      "keyword": "Creator",
+      "query": "vení creator",
+      "value": 550
+    },
+    {
+      "keyword": "Editor",
+      "query": "editing max",
+      "value": 1950
+    },
+    {
+      "keyword": "Processor",
+      "query": "vivo t4 pro 5g 6500 mah battery 7 gen 4 processor",
+      "value": 2800
+    },
+    {
+      "keyword": "Designer",
+      "query": "claude 3d designer review",
+      "value": 34450
+    },
+    {
+      "keyword": "Designer",
+      "query": "2027 designer it bags",
+      "value": 4100
+    }
+  ],
+  "summary": {
+    "configured_keywords": 51,
+    "successful_keywords": 7,
+    "failed_keywords": 44,
+    "high_rising_count": 24
+  },
+  "files": {
+    "csv": "data/20270103/daily_report_20270103.csv",
+    "json": "data/20270103/snapshot.json",
+    "history": "data/history.json",
+    "assets": [
+      "data/20270103/daily_report_20270103.csv",
+      "data/20270103/related_queries_Analyzer_20270103_041038.json",
+      "data/20270103/related_queries_Compiler_20270103_041038.json",
+      "data/20270103/related_queries_Creator_20270103_040450.json",
+      "data/20270103/related_queries_Designer_20270103_041038.json",
+      "data/20270103/related_queries_Editor_20270103_040450.json",
+      "data/20270103/related_queries_Maker_20270103_040450.json",
+      "data/20270103/related_queries_Processor_20270103_040450.json"
+    ]
+  }
+}
